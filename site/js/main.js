@@ -1,7 +1,7 @@
 import { loadAtlas, loadFacts } from './data.js';
 import { createMap } from './map.js';
 import { createSheet } from './sheet.js';
-import { cityCard, countryCard, renderFacts } from './card.js';
+import { cityCard, countryCard, renderFacts, renderSights } from './card.js';
 import { createSearch } from './search.js';
 
 const $ = (id) => document.getElementById(id);
@@ -50,7 +50,11 @@ async function start() {
     const { country, city } = places.get(hash);
     const facts = await loadFacts(country.id);
     // Another card may have been opened while the file was loading.
-    if (hash === current) $('card-body').append(...renderFacts((city ? facts?.cities?.[city.id] : facts?.country) ?? []));
+    if (!facts || hash !== current) return;
+    $('card-body').append(
+      ...renderSights(city ? facts.citySights?.[city.id] : facts.sights),
+      ...renderFacts(city ? facts.cities?.[city.id] : facts.country),
+    );
   }
 
   function close() {
@@ -61,8 +65,18 @@ async function start() {
     location.hash = '';
   }
 
+  /** Shows the flag or the arms large: quizzes ask about their details. */
+  function openViewer(event) {
+    const image = event.target.closest('.media button')?.firstChild;
+    if (!image) return;
+    $('viewer-image').replaceChildren(image.cloneNode());
+    $('viewer-caption').textContent = image.alt;
+    $('viewer').showModal();
+  }
+
   /** Links inside the cards are plain anchors and come through here as well. */
   function followHash() {
+    $('viewer').close(); // the card under the picture is about to change
     const hash = location.hash.slice(1);
     if (hash === current) return; // the hash was set by open() or close()
     if (places.has(hash)) openAndFly(hash);
@@ -72,7 +86,10 @@ async function start() {
   addEventListener('hashchange', followHash);
   addEventListener('resize', () => current && map.setInsets(sheet.insets()));
   $('sheet-close').addEventListener('click', close);
-  addEventListener('keydown', (event) => event.key === 'Escape' && current && close());
+  $('card-body').addEventListener('click', openViewer);
+  $('viewer').addEventListener('click', () => $('viewer').close());
+  // The viewer closes on Escape by itself, and the card has to stay.
+  addEventListener('keydown', (event) => event.key === 'Escape' && current && !$('viewer').open && close());
 
   $('status').remove();
   followHash();

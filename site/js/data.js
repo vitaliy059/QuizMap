@@ -25,7 +25,8 @@
  *
  * @typedef {{ country: Country, city?: City }} Place something with a card of its own
  * @typedef {{ text: string, source: string, topic?: string }} Fact source is for checking, the card does not show it
- * @typedef {{ country?: Fact[], cities?: Record<string, Fact[]> }} Facts
+ * @typedef {{ name: string, wiki?: string, note?: string }} Sight wiki is the title of the Russian article
+ * @typedef {{ country?: Fact[], cities?: Record<string, Fact[]>, sights?: Sight[], citySights?: Record<string, Sight[]> }} Facts
  * @typedef {{ flag?: string, arms?: string }} Media
  */
 

@@ -29,11 +29,19 @@
         <p id="card-subtitle"></p>
       </div>
       <a id="card-wiki" target="_blank" rel="noopener" aria-label="Статья в Википедии" title="Статья в Википедии"><span class="wiki-icon">W</span></a>
-      <button id="sheet-close" type="button" aria-label="Закрыть карточку">
+      <button id="sheet-close" class="close" type="button" aria-label="Закрыть карточку">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
     </header>
     <div id="card-body"></div>
   </section>
+
+  <dialog id="viewer" aria-labelledby="viewer-caption">
+    <button class="close" type="button" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div id="viewer-image"></div>
+    <p id="viewer-caption"></p>
+  </dialog>
 </body>
 </html>

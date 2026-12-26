@@ -57,7 +57,9 @@ export function countryCard(country, sovereign, media, cities) {
   const images = [['flag', 'Флаг'], ['arms', 'Герб']].filter(([key]) => media[key]);
   if (images.length) {
     body.push(el('div', { className: 'media' },
-      ...images.map(([key, label]) => el('img', { src: media[key], alt: `${label}: ${name}` }))));
+      // Not draggable: the browser's own image drag would swallow the click of a slightly moving mouse.
+      ...images.map(([key, label]) => el('button', { type: 'button' },
+        el('img', { className: key, src: media[key], alt: `${label}: ${name}`, draggable: false })))));
   }
   body.push(renderProps([
     ['Столица', capital],
@@ -79,37 +81,56 @@ export function countryCard(country, sovereign, media, cities) {
 // [[article]] or [[article|the word as it stands in the sentence]]
 const TERM = /\[\[([^[\]|]*[^[\]|\s][^[\]|]*)(?:\|([^[\]|]*[^[\]|\s][^[\]|]*))?\]\]/g;
 
+/** The word and the small icon after it are one link. */
+const wikiLink = (article, word) => el(
+  'a',
+  {
+    className: 'term',
+    href: `https://ru.wikipedia.org/wiki/${encodeURIComponent(article.trim().replaceAll(' ', '_'))}`,
+    target: '_blank',
+    rel: 'noopener',
+  },
+  el('u', {}, word),
+  el('span', { className: 'wiki-icon', ariaHidden: 'true' }, 'W'),
+);
+
 /** Turns marked terms into Wikipedia links; broken markup stays in the text as it is. */
 function renderText(text) {
   const nodes = [];
   let end = 0;
   for (const { 0: markup, 1: article, 2: word = article, index } of text.matchAll(TERM)) {
-    nodes.push(text.slice(end, index), el(
-      'a',
-      {
-        className: 'term',
-        href: `https://ru.wikipedia.org/wiki/${encodeURIComponent(article.trim().replaceAll(' ', '_'))}`,
-        target: '_blank',
-        rel: 'noopener',
-      },
-      el('u', {}, word),
-      el('span', { className: 'wiki-icon', ariaHidden: 'true' }, 'W'),
-    ));
+    nodes.push(text.slice(end, index), wikiLink(article, word));
     end = index + markup.length;
   }
   return [...nodes, text.slice(end)];
 }
 
 /**
- * @param {import('./data.js').Fact[]} facts
+ * @param {import('./data.js').Sight[]} [sights]
  * @returns {Node[]}
  */
-export function renderFacts(facts) {
+export function renderSights(sights = []) {
+  if (!sights.length) return [];
+  return [
+    el('h2', {}, 'Достопримечательности'),
+    el('ul', { className: 'sights' }, ...sights.map(({ name, wiki, note }) => el('li', {},
+      wiki ? wikiLink(wiki, name) : name,
+      ...(note ? [el('small', {}, ` — ${note}`)] : [])))),
+  ];
+}
+
+/**
+ * Grouped by topic, topics in the order they first appear in the file; facts of cities have no topic.
+ * @param {import('./data.js').Fact[]} [facts]
+ * @returns {Node[]}
+ */
+export function renderFacts(facts = []) {
   if (!facts.length) return [];
   return [
     el('h2', {}, 'Факты'),
-    el('ul', { className: 'facts' }, ...facts.map(({ text, topic }) => el('li', {},
-      el('p', {}, ...renderText(text)),
-      ...(topic ? [el('small', {}, topic)] : [])))),
+    ...[...Map.groupBy(facts, (fact) => fact.topic)].flatMap(([topic, group]) => [
+      ...(topic ? [el('h3', {}, topic)] : []),
+      el('ul', { className: 'facts' }, ...group.map(({ text }) => el('li', {}, ...renderText(text)))),
+    ]),
   ];
 }
