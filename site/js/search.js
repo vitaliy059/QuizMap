@@ -4,12 +4,16 @@ const normalize = (text) => text.toLowerCase().replaceAll('ё', 'е').replace(/[
 
 /**
  * @param {{ input: HTMLInputElement, list: HTMLElement, root: HTMLElement }} elements
- * @param {Iterable<import('./data.js').Country>} countries
- * @param {(id: string) => void} onPick
+ * @param {Map<string, import('./data.js').Place>} places
+ * @param {(hash: string) => void} onPick
  */
-export function createSearch({ input, list, root }, countries, onPick) {
-  const entries = Array.from(countries, ({ id, name }) => ({ id, name, key: normalize(name) }))
-    .sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+export function createSearch({ input, list, root }, places, onPick) {
+  // Countries first, then cities by importance: equally good matches keep this order.
+  const entries = Array.from(places, ([hash, { country, city }]) => {
+    const { name } = city ?? country;
+    const type = country.kind === 'dependency' ? 'территория' : 'страна';
+    return { hash, name, key: normalize(name), order: city?.rank ?? 0, detail: city ? `город · ${country.name}` : type };
+  }).sort((a, b) => a.order - b.order || a.name.localeCompare(b.name, 'ru'));
 
   function find(query) {
     // 0 — the name starts with the query, 1 — one of its words does, 2 — it is somewhere inside
@@ -17,22 +21,24 @@ export function createSearch({ input, list, root }, countries, onPick) {
     return entries.filter(({ key }) => key.includes(query)).sort((a, b) => rank(a) - rank(b)).slice(0, LIMIT);
   }
 
-  function pick(id) {
+  function pick(hash) {
     input.value = '';
     list.hidden = true;
     input.blur(); // hides the on-screen keyboard
-    onPick(id);
+    onPick(hash);
   }
 
   function update() {
     const query = normalize(input.value);
     list.hidden = !query;
     if (!query) return;
-    const items = find(query).map(({ id, name }) => {
+    const items = find(query).map(({ hash, name, detail }) => {
       const button = document.createElement('button');
+      const note = document.createElement('small');
+      note.textContent = detail;
       button.type = 'button';
-      button.textContent = name;
-      button.addEventListener('click', () => pick(id));
+      button.append(name, ' ', note);
+      button.addEventListener('click', () => pick(hash));
       return button;
     });
     if (!items.length) {

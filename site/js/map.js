@@ -7,9 +7,16 @@ const LAT_RANGE = [-72, 84]; // Mercator blows up towards the poles; cuts most o
 const MAX_SCALE = 120; // px per world unit: Luxembourg gets ~200 px across
 const MAX_FLY_SCALE = 30; // closer than this a small country loses its surroundings
 const TAP_TARGET = 24; // px: shapes smaller than this get a marker
-const MARKER_RADIUS = 4.5;
 const MARKER_REACH = 14; // px: how far from a marker's centre a tap still counts
-const MARKER_GAP = 13; // px: closer markers would merge into a blob
+const MARKER_GAP = 14; // px: closer markers would merge into a blob
+const OUTLINE_WIDTH = [1.5, 3.5]; // px; a small country would drown in the full width
+const SEARCH_BAR = 64; // px at the top that a country should not be hidden under
+const CITY_SCALES = { 1: 0, 2: 2, 3: 6 }; // px per world unit from which a city of this rank is visible
+const CITY_FLY_SCALE = 14; // close enough for every rank, with some surroundings left
+const CITY_REACH = [12, 22]; // px, see pick()
+const LABEL_OFFSET = 8; // px from the centre of the marker
+const LABEL_HEIGHT = 14;
+const RELAYOUT_STEP = 1.1; // zoom ratio after which labels are placed again in the middle of a gesture
 const TINTS = 5;
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
@@ -30,10 +37,10 @@ function project([lon, lat]) {
 /**
  * @param {SVGSVGElement} element
  * @param {object} world TopoJSON
- * @param {Map<string, import('./data.js').Country>} countries
- * @param {(id: string, point: [number, number]) => void} onSelect
+ * @param {Map<string, import('./data.js').Place>} places
+ * @param {(hash: string, point: [number, number]) => void} onSelect
  */
-export function createMap(element, world, countries, onSelect) {
+export function createMap(element, world, places, onSelect) {
   const path = d3.geoPath(d3.geoTransform({
     point(lon, lat) { this.stream.point(...project([lon, lat])); },
   }));
@@ -49,26 +56,45 @@ export function createMap(element, world, countries, onSelect) {
   const svg = d3.select(element);
   const root = svg.append('g');
   const paths = root.append('g').selectAll('path').data(shapes).join('path')
-    .attr('class', (shape) => (countries.has(shape.id) ? 'country' : 'country inert'))
+    .attr('class', (shape) => (places.has(shape.id) ? 'country' : 'country inert'))
     .attr('data-tint', (shape) => shape.tint)
     .attr('d', (shape) => shape.d);
+  // A path of its own above all countries, or the neighbours' borders would cut into it.
+  const outline = root.append('path').attr('class', 'outline');
   // Larger countries first: they win the place when markers collide.
-  const markers = root.append('g').selectAll('circle')
-    .data(shapes.filter((shape) => countries.has(shape.id)).sort((a, b) => b.size - a.size))
-    .join('circle')
+  const markers = root.append('g').selectAll('rect')
+    .data(shapes.filter((shape) => places.has(shape.id)).sort((a, b) => b.size - a.size))
+    .join('rect')
     .attr('class', 'marker')
-    .attr('cx', (shape) => shape.center[0])
-    .attr('cy', (shape) => shape.center[1]);
+    .attr('data-tint', (shape) => shape.tint)
+    .attr('x', -4).attr('y', -4).attr('width', 8).attr('height', 8).attr('rx', 2);
   for (const selection of [paths, markers]) {
-    selection.append('title').text((shape) => countries.get(shape.id)?.name ?? '');
+    selection.append('title').text((shape) => places.get(shape.id)?.country.name ?? '');
   }
+
+  // Most important first: this is the order in which cities claim room for their labels.
+  const dots = Array.from(places)
+    .filter(([, { city }]) => city)
+    .map(([hash, { city }]) => ({ hash, city, center: project([city.lon, city.lat]), shown: true, labelled: true }))
+    .sort((a, b) => a.city.rank - b.city.rank
+      || b.city.capital - a.city.capital
+      || (b.city.population?.value ?? 0) - (a.city.population?.value ?? 0));
+  const cities = root.append('g').selectAll('g').data(dots.toReversed()).join('g')
+    .attr('class', ({ city }) => (city.capital ? 'city capital' : 'city'))
+    .each(function (dot) { dot.node = this; });
+  cities.append('circle').attr('r', ({ city }) => (city.capital ? 2.7 : 2) + (city.rank === 1 ? 0.5 : 0));
+  cities.append('text').attr('x', LABEL_OFFSET).attr('dy', '.35em').text(({ city }) => city.name)
+    .each(function (dot) { dot.labelWidth = this.getComputedTextLength(); });
+  cities.append('title').text(({ city }) => city.name);
+  const ring = d3.create('svg:circle').attr('class', 'ring').attr('r', 6);
 
   let width = 0;
   let height = 0;
   let insets = { left: 0, bottom: 0 }; // screen area covered by the card
-  let selectedId = null;
+  let selected = null;
   let visibleMarkers = [];
   let drawnScale = 0;
+  let labelScale = 0; // the scale the labels were last placed for
 
   /** Keeps the world inside the part of the screen the card leaves free. */
   function constrain({ k, x, y }) {
@@ -83,18 +109,57 @@ export function createMap(element, world, countries, onSelect) {
       .scale(k);
   }
 
+  /** Undoes the zoom of the map for a marker, so that it stays the same on the screen. */
+  function keepSize(node, { center }, k) {
+    node.setAttribute('transform', `translate(${center}) scale(${1 / k})`);
+  }
+
   function updateMarkers(k) {
     visibleMarkers = [];
     markers.each(function (shape) {
       const [x, y] = shape.center;
-      const visible = shape.size * k < TAP_TARGET && (shape.id === selectedId
+      const visible = shape.size * k < TAP_TARGET && (shape.id === selected
         || visibleMarkers.every((other) => Math.hypot(other.center[0] - x, other.center[1] - y) * k > MARKER_GAP));
       if (visible) {
         visibleMarkers.push(shape);
-        this.setAttribute('r', MARKER_RADIUS / k);
+        keepSize(this, shape, k);
       }
       this.style.display = visible ? '' : 'none';
     });
+  }
+
+  /**
+   * Decides which cities and labels are visible. Works on the whole world rather than on the
+   * screen, so the result depends on the scale alone and panning costs nothing.
+   */
+  function placeCities(k) {
+    labelScale = k;
+    const taken = [];
+    const isFree = ([x0, y0, x1, y1]) => taken.every((box) => x1 < box[0] || x0 > box[2] || y1 < box[1] || y0 > box[3]);
+    for (const dot of d3.sort(dots, (dot) => dot.hash !== selected)) {
+      const shown = k >= CITY_SCALES[dot.city.rank] || dot.hash === selected;
+      let labelled = false;
+      if (shown) {
+        const [x, y] = dot.center.map((value) => value * k);
+        const label = [x + LABEL_OFFSET, y - LABEL_HEIGHT / 2, x + LABEL_OFFSET + dot.labelWidth, y + LABEL_HEIGHT / 2];
+        labelled = isFree(label);
+        if (labelled) taken.push(label);
+        taken.push([x - 3, y - 3, x + 3, y + 3]);
+      }
+      if (shown !== dot.shown) dot.node.style.display = shown ? '' : 'none';
+      if (labelled !== dot.labelled) dot.node.classList.toggle('unlabelled', !labelled);
+      Object.assign(dot, { shown, labelled });
+    }
+    scaleCities(k);
+  }
+
+  function scaleCities(k) {
+    for (const dot of dots) if (dot.shown) keepSize(dot.node, dot, k);
+  }
+
+  function scaleOutline(k) {
+    const size = shapeById.get(selected)?.size ?? 0;
+    outline.attr('stroke-width', clamp(size * k / 10, ...OUTLINE_WIDTH) / k);
   }
 
   function draw({ transform }) {
@@ -103,22 +168,43 @@ export function createMap(element, world, countries, onSelect) {
     drawnScale = transform.k;
     // Cheaper than vector-effect: non-scaling-stroke, which slows down every repaint.
     root.attr('stroke-width', 0.7 / transform.k);
+    scaleOutline(transform.k);
     updateMarkers(transform.k);
+    if (Math.max(drawnScale / labelScale, labelScale / drawnScale) > RELAYOUT_STEP) placeCities(drawnScale);
+    else scaleCities(drawnScale);
   }
 
   const zoom = d3.zoom()
     .extent(() => [[0, 0], [width, height]])
     .constrain(constrain)
     .clickDistance(6)
-    .on('zoom', draw);
+    .on('zoom', draw)
+    .on('end', () => labelScale !== drawnScale && placeCities(drawnScale));
+
+  /** @returns {string | undefined} anchor of what was tapped */
+  function pick(target, point) {
+    const datum = d3.select(target).datum();
+    const [x, y] = d3.zoomTransform(element).invert(point);
+    const distance = ({ center }) => Math.hypot(center[0] - x, center[1] - y) * drawnScale;
+    // A capital that sits on the marker of its own country leaves the tap to the country:
+    // the city still has its label and its place in the country card.
+    const isCovered = (dot) => visibleMarkers.some(({ id, center }) => id === dot.city.country
+      && Math.hypot(center[0] - dot.center[0], center[1] - dot.center[1]) * drawnScale < MARKER_REACH);
+    // In a small country a finger-sized city would leave no room to tap the country itself,
+    // and a long label would lose its far end to the cities around it.
+    const reach = datum ? clamp((datum.size ?? 0) * drawnScale / 5, ...CITY_REACH) : CITY_REACH[1];
+    const nearest = d3.least([
+      ...visibleMarkers.filter((shape) => distance(shape) <= MARKER_REACH),
+      ...dots.filter((dot) => dot.shown && distance(dot) <= reach && !isCovered(dot)),
+    ], distance);
+    const hit = nearest ?? datum;
+    return hit?.hash ?? hit?.id;
+  }
 
   svg.call(zoom).on('click', (event) => {
     const point = d3.pointer(event, element);
-    const [x, y] = d3.zoomTransform(element).invert(point);
-    const distance = (shape) => Math.hypot(shape.center[0] - x, shape.center[1] - y) * drawnScale;
-    const nearest = d3.least(visibleMarkers, distance);
-    const id = nearest && distance(nearest) <= MARKER_REACH ? nearest.id : d3.select(event.target).datum()?.id;
-    if (countries.has(id)) onSelect(id, point);
+    const hash = pick(event.target, point);
+    if (places.has(hash)) onSelect(hash, point);
   });
 
   function moveTo(transform, duration = 600) {
@@ -129,14 +215,28 @@ export function createMap(element, world, countries, onSelect) {
   /** Puts a world point into the middle of the free part of the screen. */
   function centerOn([x, y], k) {
     moveTo(d3.zoomIdentity
-      .translate((insets.left + width) / 2 - x * k, (height - insets.bottom) / 2 - y * k)
+      .translate((insets.left + width) / 2 - x * k, (SEARCH_BAR + height - insets.bottom) / 2 - y * k)
       .scale(k));
+  }
+
+  function flyTo(hash) {
+    const dot = dots.find((other) => other.hash === hash);
+    if (dot) {
+      centerOn(dot.center, Math.max(drawnScale, CITY_FLY_SCALE));
+      return;
+    }
+    const shape = shapeById.get(hash);
+    if (!shape) return;
+    const [[x0, y0], [x1, y1]] = shape.bounds;
+    const fit = 0.75 * Math.min((width - insets.left) / (x1 - x0), (height - insets.bottom - SEARCH_BAR) / (y1 - y0));
+    centerOn([(x0 + x1) / 2, (y0 + y1) / 2], clamp(fit, width / WORLD_WIDTH, MAX_FLY_SCALE));
   }
 
   function resize() {
     // The observer also fires right after observe(); redrawing then would cut off the opening flight.
     if (width === element.clientWidth && height === element.clientHeight) return;
     const first = !width;
+    const turned = width !== element.clientWidth; // the height alone changes with the address bar
     const center = first ? project([15, 35]) : d3.zoomTransform(element).invert([width / 2, height / 2]);
     width = element.clientWidth;
     height = element.clientHeight;
@@ -147,32 +247,33 @@ export function createMap(element, world, countries, onSelect) {
     svg.call(zoom.transform, constrain(d3.zoomIdentity
       .translate(width / 2 - center[0] * k, height / 2 - center[1] * k)
       .scale(k)));
+    if (turned && selected) flyTo(selected);
   }
   resize();
   new ResizeObserver(resize).observe(element);
 
   return {
-    /** @param {string | null} id */
-    select(id) {
-      selectedId = id;
-      paths.classed('selected', (shape) => shape.id === id).filter('.selected').raise();
-      markers.classed('selected', (shape) => shape.id === id);
+    /** @param {string | null} hash */
+    select(hash) {
+      selected = hash;
+      for (const selection of [paths, markers]) selection.classed('selected', (shape) => shape.id === hash);
+      outline.attr('d', shapeById.get(hash)?.d ?? null);
+      scaleOutline(drawnScale);
+      ring.remove();
+      cities.filter((dot) => dot.hash === hash).raise().append(() => ring.node());
       updateMarkers(drawnScale);
+      placeCities(drawnScale);
     },
 
     /** @param {{ left: number, bottom: number }} value */
     setInsets(value) {
+      // Moving anyway would cut off a flight that is under way.
+      if (value.left === insets.left && value.bottom === insets.bottom) return;
       insets = value;
       moveTo(d3.zoomTransform(element), 300);
     },
 
-    flyTo(id) {
-      const shape = shapeById.get(id);
-      if (!shape) return;
-      const [[x0, y0], [x1, y1]] = shape.bounds;
-      const fit = 0.75 * Math.min((width - insets.left) / (x1 - x0), (height - insets.bottom) / (y1 - y0));
-      centerOn([(x0 + x1) / 2, (y0 + y1) / 2], clamp(fit, width / WORLD_WIDTH, MAX_FLY_SCALE));
-    },
+    flyTo,
 
     /** Pans only when the tapped point ends up under the card. */
     reveal([x, y]) {
@@ -186,15 +287,23 @@ export function createMap(element, world, countries, onSelect) {
 /**
  * Size and position come from the largest polygon: for archipelagos and countries with
  * overseas parts the overall box says nothing about how easy the shape is to hit.
+ * Bounds, which the map flies to, also take in the islands nearby but not the far ones:
+ * Tierra del Fuego belongs in the picture of Chile, French Guiana would ruin that of France.
  */
 function measure(feature, path) {
   const { type, coordinates } = feature.geometry;
   const polygons = (type === 'Polygon' ? [coordinates] : coordinates)
     .map((polygon) => ({ type: 'Polygon', coordinates: polygon }));
   const main = d3.greatest(polygons, (polygon) => path.area(polygon));
-  const bounds = path.bounds(main);
-  const [[x0, y0], [x1, y1]] = bounds;
-  return { bounds, center: path.centroid(main), size: Math.max(x1 - x0, y1 - y0) };
+  const [[x0, y0], [x1, y1]] = path.bounds(main);
+  const size = Math.max(x1 - x0, y1 - y0);
+  const nearby = polygons.map((polygon) => path.bounds(polygon)).filter(([[left, top], [right, bottom]]) => (
+    Math.hypot(Math.max(0, left - x1, x0 - right), Math.max(0, top - y1, y0 - bottom)) < size / 2));
+  const bounds = [
+    [d3.min(nearby, (box) => box[0][0]), d3.min(nearby, (box) => box[0][1])],
+    [d3.max(nearby, (box) => box[1][0]), d3.max(nearby, (box) => box[1][1])],
+  ];
+  return { bounds, center: path.centroid(main), size };
 }
 
 /** Greedy colouring: neighbours differ, and the choice is spread evenly over the palette. */

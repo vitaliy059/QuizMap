@@ -2,7 +2,7 @@ const DRAG_THRESHOLD = 6; // px
 const FLING_SPEED = 0.5; // px/ms
 const STATES = ['full', 'half', 'closed']; // from top to bottom
 
-export const isWide = matchMedia('(min-width: 800px)');
+const isWide = matchMedia('(min-width: 800px)');
 
 /**
  * Bottom sheet with three positions. The positions themselves live in CSS (data-state);
@@ -24,6 +24,7 @@ export function createSheet(sheet, { header, body, onClose }) {
     || (body.scrollTop <= 0 && dy > 0);
 
   sheet.addEventListener('pointerdown', (event) => {
+    if (header.contains(event.target) && event.target.closest('a, button')) return;
     // A mouse drag over the text should select it, so the mouse only grabs the header.
     if (isWide.matches || !event.isPrimary || (event.pointerType === 'mouse' && !header.contains(event.target))) return;
     gesture = { startY: event.clientY, target: event.target, dragging: false, speed: 0, lastY: event.clientY, lastTime: event.timeStamp };

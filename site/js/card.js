@@ -1,12 +1,20 @@
+import { cityHash } from './data.js';
+
 const KINDS = {
   un: 'Государство — член ООН',
   observer: 'Государство — наблюдатель при ООН',
   partial: 'Частично признанное государство',
   dependency: 'Зависимая территория',
 };
+const UNITS = [[1e9, '\u00a0млрд'], [1e6, 'М'], [1e3, 'К'], [1, '']];
 
-const number = new Intl.NumberFormat('ru-RU');
-const dollars = new Intl.NumberFormat('ru-RU', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+/** 85М, 5,4М, 612К: a digit after the comma only below ten. */
+function compact(value) {
+  // Slightly below the unit already rounds up to it: 999 700 is 1М, not 1000К.
+  const [unit, suffix] = UNITS.find(([size]) => value >= size * 0.9995);
+  const scaled = value / unit;
+  return scaled.toLocaleString('ru-RU', { maximumFractionDigits: scaled < 10 ? 1 : 0 }) + suffix;
+}
 
 /** Creates an element; string children become text nodes, so data never turns into markup. */
 function el(tag, props = {}, ...children) {
@@ -15,43 +23,81 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
-export function kindLabel(country, countries) {
-  const sovereign = countries.get(country.sovereign);
-  return sovereign ? `${KINDS[country.kind]} · ${sovereign.name}` : KINDS[country.kind];
+/** @param {[string, string | undefined][]} rows those without a value are left out */
+const renderProps = (rows) => el('dl', { className: 'props' }, ...rows
+  .filter(([, value]) => value)
+  .map(([label, value]) => el('div', {}, el('dt', {}, label), el('dd', {}, value))));
+
+/**
+ * @typedef {{ title: string, subtitle: (Node | string)[], body: Node[] }} Card
+ *
+ * @param {import('./data.js').City} city
+ * @param {import('./data.js').Country} country
+ * @returns {Card}
+ */
+export function cityCard({ name, capital, population }, country) {
+  return {
+    title: name,
+    // Not draggable: the browser's own link drag would fight with moving the card by its header.
+    subtitle: [capital ? 'Столица · ' : 'Город · ', el('a', { href: `#${country.id}`, draggable: false }, country.name)],
+    body: population ? [renderProps([['Население', compact(population.value)]])] : [],
+  };
 }
 
 /**
  * @param {import('./data.js').Country} country
+ * @param {import('./data.js').Country | undefined} sovereign
  * @param {import('./data.js').Media} media
  * @param {import('./data.js').City[]} cities cities of this country
- * @returns {Node[]}
+ * @returns {Card}
  */
-export function renderCard(country, media, cities) {
-  const { capital, currency, population, gdpPerCapita } = country;
-  const stat = ({ value, year }, format) => [`${format.format(value)} `, el('small', {}, `${year} г.`)];
-  const rows = [
-    ['Столица', capital && [capital]],
-    ['Валюта', currency && [currency.code ? `${currency.name} (${currency.code})` : currency.name]],
-    ['Население', population && stat(population, number)],
-    ['ВВП на душу', gdpPerCapita && stat(gdpPerCapita, dollars)],
-  ].filter(([, value]) => value);
-
-  const blocks = [];
+export function countryCard(country, sovereign, media, cities) {
+  const { name, kind, capital, currency, population, gdpPerCapita } = country;
+  const body = [];
   const images = [['flag', 'Флаг'], ['arms', 'Герб']].filter(([key]) => media[key]);
   if (images.length) {
-    blocks.push(el('div', { className: 'media' },
-      ...images.map(([key, label]) => el('img', { src: media[key], alt: `${label}: ${country.name}` }))));
+    body.push(el('div', { className: 'media' },
+      ...images.map(([key, label]) => el('img', { src: media[key], alt: `${label}: ${name}` }))));
   }
-  blocks.push(el('dl', { className: 'props' },
-    ...rows.map(([label, value]) => el('div', {}, el('dt', {}, label), el('dd', {}, ...value)))));
+  body.push(renderProps([
+    ['Столица', capital],
+    ['Валюта', currency && (currency.code ? `${currency.name} (${currency.code})` : currency.name)],
+    ['Население', population && compact(population.value)],
+    ['ВВП на душу', gdpPerCapita && `$${compact(gdpPerCapita.value)}`],
+  ]));
   if (cities.length) {
-    const sorted = cities.toSorted((a, b) => a.rank - b.rank || a.name.localeCompare(b.name, 'ru'));
-    blocks.push(
+    const sorted = cities.toSorted((a, b) => b.capital - a.capital || a.rank - b.rank || a.name.localeCompare(b.name, 'ru'));
+    body.push(
       el('h2', {}, 'Города'),
-      el('ul', { className: 'cities' }, ...sorted.map((city) => el('li', {}, city.name))),
+      el('ul', { className: 'cities' }, ...sorted.map((city) => el('li', {},
+        el('a', { href: `#${cityHash(city)}`, className: city.capital ? 'capital' : '' }, city.name)))),
     );
   }
-  return blocks;
+  return { title: name, subtitle: [sovereign ? `${KINDS[kind]} · ${sovereign.name}` : KINDS[kind]], body };
+}
+
+// [[article]] or [[article|the word as it stands in the sentence]]
+const TERM = /\[\[([^[\]|]*[^[\]|\s][^[\]|]*)(?:\|([^[\]|]*[^[\]|\s][^[\]|]*))?\]\]/g;
+
+/** Turns marked terms into Wikipedia links; broken markup stays in the text as it is. */
+function renderText(text) {
+  const nodes = [];
+  let end = 0;
+  for (const { 0: markup, 1: article, 2: word = article, index } of text.matchAll(TERM)) {
+    nodes.push(text.slice(end, index), el(
+      'a',
+      {
+        className: 'term',
+        href: `https://ru.wikipedia.org/wiki/${encodeURIComponent(article.trim().replaceAll(' ', '_'))}`,
+        target: '_blank',
+        rel: 'noopener',
+      },
+      el('u', {}, word),
+      el('span', { className: 'wiki-icon', ariaHidden: 'true' }, 'W'),
+    ));
+    end = index + markup.length;
+  }
+  return [...nodes, text.slice(end)];
 }
 
 /**
@@ -62,8 +108,8 @@ export function renderFacts(facts) {
   if (!facts.length) return [];
   return [
     el('h2', {}, 'Факты'),
-    el('ul', { className: 'facts' }, ...facts.map(({ text, source, topic }) => el('li', {},
-      el('p', {}, text),
-      el('small', {}, topic ? `${topic} · ` : '', el('a', { href: source }, 'источник'))))),
+    el('ul', { className: 'facts' }, ...facts.map(({ text, topic }) => el('li', {},
+      el('p', {}, ...renderText(text)),
+      ...(topic ? [el('small', {}, topic)] : [])))),
   ];
 }

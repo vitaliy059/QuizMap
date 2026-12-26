@@ -1,74 +1,78 @@
 import { loadAtlas, loadFacts } from './data.js';
 import { createMap } from './map.js';
-import { createSheet, isWide } from './sheet.js';
-import { kindLabel, renderCard, renderFacts } from './card.js';
+import { createSheet } from './sheet.js';
+import { cityCard, countryCard, renderFacts } from './card.js';
 import { createSearch } from './search.js';
 
 const $ = (id) => document.getElementById(id);
 
 async function start() {
-  const { world, countries, cities, media } = await loadAtlas();
-  let currentId = null;
+  const { world, places, media } = await loadAtlas();
+  let current = ''; // anchor of the open card
 
   const sheet = createSheet($('sheet'), { header: $('sheet-header'), body: $('card-body'), onClose: close });
-  const map = createMap($('map'), world, countries, (id, point) => {
-    open(id);
+  const map = createMap($('map'), world, places, (hash, point) => {
+    open(hash);
     map.reveal(point);
   });
-  createSearch(
-    { root: $('search'), input: $('search-input'), list: $('search-results') },
-    countries.values(),
-    (id) => {
-      open(id);
-      map.flyTo(id);
-    },
-  );
+  createSearch({ root: $('search'), input: $('search-input'), list: $('search-results') }, places, openAndFly);
 
-  function open(id) {
-    if (id === currentId) return;
-    currentId = id;
-    const country = countries.get(id);
-    $('card-name').textContent = country.name;
-    $('card-kind').textContent = kindLabel(country, countries);
-    $('card-body').replaceChildren(
-      ...renderCard(country, media[id] ?? {}, cities.filter((city) => city.country === id)),
+  function open(hash) {
+    if (hash === current) return;
+    current = hash;
+    const { country, city } = places.get(hash);
+    const { title, subtitle, body } = city ? cityCard(city, country) : countryCard(
+      country,
+      places.get(country.sovereign)?.country,
+      media[country.id] ?? {},
+      [...places.values()].filter((place) => place.city && place.country === country).map((place) => place.city),
     );
+    $('card-name').textContent = title;
+    $('card-subtitle').replaceChildren(...subtitle);
+    $('card-body').replaceChildren(...body);
+    // Wikidata redirects to the Russian article, so the data needs no titles.
+    const { wikidata } = city ?? country;
+    $('card-wiki').hidden = !wikidata;
+    $('card-wiki').href = `https://www.wikidata.org/wiki/Special:GoToLinkedPage/ruwiki/${wikidata}`;
     sheet.open();
-    map.select(id);
+    map.select(hash);
     map.setInsets(sheet.insets());
-    location.hash = id;
-    showFacts(id);
+    location.hash = hash;
+    showFacts(hash);
   }
 
-  async function showFacts(id) {
-    const facts = await loadFacts(id);
-    // Another country may have been opened while the file was loading.
-    if (facts?.country && id === currentId) $('card-body').append(...renderFacts(facts.country));
+  function openAndFly(hash) {
+    open(hash);
+    map.flyTo(hash);
+  }
+
+  async function showFacts(hash) {
+    const { country, city } = places.get(hash);
+    const facts = await loadFacts(country.id);
+    // Another card may have been opened while the file was loading.
+    if (hash === current) $('card-body').append(...renderFacts((city ? facts?.cities?.[city.id] : facts?.country) ?? []));
   }
 
   function close() {
-    currentId = null;
+    current = '';
     sheet.close();
     map.select(null);
     map.setInsets({ left: 0, bottom: 0 });
     location.hash = '';
   }
 
+  /** Links inside the cards are plain anchors and come through here as well. */
   function followHash() {
-    const id = location.hash.slice(1);
-    if (id === (currentId ?? '')) return; // the hash was set by open() or close()
-    if (countries.has(id)) {
-      open(id);
-      map.flyTo(id);
-    } else if (currentId) {
-      close();
-    }
+    const hash = location.hash.slice(1);
+    if (hash === current) return; // the hash was set by open() or close()
+    if (places.has(hash)) openAndFly(hash);
+    else if (current) close();
   }
 
   addEventListener('hashchange', followHash);
-  isWide.addEventListener('change', () => currentId && map.setInsets(sheet.insets()));
+  addEventListener('resize', () => current && map.setInsets(sheet.insets()));
   $('sheet-close').addEventListener('click', close);
-  addEventListener('keydown', (event) => event.key === 'Escape' && currentId && close());
+  addEventListener('keydown', (event) => event.key === 'Escape' && current && close());
 
   $('status').remove();
   followHash();

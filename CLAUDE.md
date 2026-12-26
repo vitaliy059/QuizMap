@@ -53,9 +53,9 @@ site/                 # публикуется как артефакт как е
   index.html
   css/style.css
   js/                 # main (связка, якорь), data (загрузка, типы), map, sheet (панель), card, search
-  data/               # world.topo.json, countries.json, media.json — всё сгенерировано
+  data/               # world.topo.json, countries.json, cities.json, media.json — всё сгенерировано
 content/cities.csv    # отобранный руками список городов
-tools/                # uv-проект: build_geo, build_countries, check_data, overrides.json
+tools/                # uv-проект: build_geo, build_countries, build_cities, check_data, overrides.json
 _docs/Plan.md         # план, форматы данных, разделение файлов между агентами
 _docs/Interface.md    # решения по интерфейсу
 ```
@@ -65,8 +65,8 @@ _docs/Interface.md    # решения по интерфейсу
 ## Запуск
 
 - Просмотр: конфигурация `quizmap` из `.claude/launch.json` (в git не идёт) либо `uv run --no-project python -m http.server 8137 --directory site`, затем http://localhost:8137. Системный `python` на этой машине — заглушка Windows Store, всё запускается через `uv`.
-- Данные, из корня репозитория: `uv run --directory tools build_geo.py`, `build_countries.py`, `check_data.py`. Проверка данных — основной «тест» проекта, гоняется перед публикацией.
-- Ответы источников кэшируются в `tools/_cache/`; чтобы обновить цифры, удалить оттуда `wikidata_*` и `worldbank_*`.
+- Данные, из корня репозитория: `uv run --directory tools build_geo.py`, `build_countries.py`, `build_cities.py`, `check_data.py`. Проверка данных — основной «тест» проекта, гоняется перед публикацией.
+- Ответы источников кэшируются в `tools/_cache/`; чтобы обновить цифры, удалить оттуда `wikidata_*`, `worldbank_*` и `cities_*`.
 - `tools/overrides.json` — ручные поправки поверх источников (привычные названия, выбор из нескольких столиц или валют), каждая с причиной.
 - Артефакт: https://claude.ai/artifact/L8tW8j2u4xLkFPR9v7T3gm (slug `9af79491-a912-41f2-bd49-5037f116b7da`). Новые версии кладутся в него же, второй артефакт не заводим.
 

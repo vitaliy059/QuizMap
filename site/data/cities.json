@@ -1,0 +1,7686 @@
+{
+ "cities": [
+  {
+   "id": "andorra-la-vella",
+   "name": "Андорра-ла-Велья",
+   "country": "ad",
+   "lat": 42.5072,
+   "lon": 1.5222,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 24042,
+    "year": 2023
+   },
+   "wikidata": "Q1863"
+  },
+  {
+   "id": "abu-dhabi",
+   "name": "Абу-Даби",
+   "country": "ae",
+   "lat": 24.4511,
+   "lon": 54.3969,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1570000,
+    "year": 2023
+   },
+   "wikidata": "Q1519"
+  },
+  {
+   "id": "dubai",
+   "name": "Дубай",
+   "country": "ae",
+   "lat": 25.2697,
+   "lon": 55.3094,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 3944751,
+    "year": 2025
+   },
+   "wikidata": "Q612"
+  },
+  {
+   "id": "kabul",
+   "name": "Кабул",
+   "country": "af",
+   "lat": 34.5328,
+   "lon": 69.1658,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 5333284,
+    "year": 2025
+   },
+   "wikidata": "Q5838"
+  },
+  {
+   "id": "kandahar",
+   "name": "Кандагар",
+   "country": "af",
+   "lat": 31.6207,
+   "lon": 65.7159,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 614254,
+    "year": 2020
+   },
+   "wikidata": "Q45604"
+  },
+  {
+   "id": "bamyan",
+   "name": "Бамиан",
+   "country": "af",
+   "lat": 34.8167,
+   "lon": 67.8167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 14700,
+    "year": 2020
+   },
+   "wikidata": "Q214495"
+  },
+  {
+   "id": "st-johns",
+   "name": "Сент-Джонс",
+   "country": "ag",
+   "lat": 17.1211,
+   "lon": -61.8447,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 21394,
+    "year": 2025
+   },
+   "wikidata": "Q36262"
+  },
+  {
+   "id": "tirana",
+   "name": "Тирана",
+   "country": "al",
+   "lat": 41.3283,
+   "lon": 19.8181,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 389323,
+    "year": 2023
+   },
+   "wikidata": "Q19689"
+  },
+  {
+   "id": "yerevan",
+   "name": "Ереван",
+   "country": "am",
+   "lat": 40.1814,
+   "lon": 44.5144,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1106300,
+    "year": 2024
+   },
+   "wikidata": "Q1953"
+  },
+  {
+   "id": "gyumri",
+   "name": "Гюмри",
+   "country": "am",
+   "lat": 40.7833,
+   "lon": 43.8333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 121976,
+    "year": 2011
+   },
+   "wikidata": "Q199500"
+  },
+  {
+   "id": "vagharshapat",
+   "name": "Вагаршапат",
+   "country": "am",
+   "lat": 40.1728,
+   "lon": 44.2925,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 46540,
+    "year": 2011
+   },
+   "wikidata": "Q183394"
+  },
+  {
+   "id": "luanda",
+   "name": "Луанда",
+   "country": "ao",
+   "lat": -8.815,
+   "lon": 13.23,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2487444,
+    "year": 2018
+   },
+   "wikidata": "Q3897"
+  },
+  {
+   "id": "buenos-aires",
+   "name": "Буэнос-Айрес",
+   "country": "ar",
+   "lat": -34.5997,
+   "lon": -58.3819,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 3121707,
+    "year": 2022
+   },
+   "wikidata": "Q1486"
+  },
+  {
+   "id": "cordoba-ar",
+   "name": "Кордова",
+   "country": "ar",
+   "lat": -31.4167,
+   "lon": -64.1833,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1505250,
+    "year": 2022
+   },
+   "wikidata": "Q44210"
+  },
+  {
+   "id": "ushuaia",
+   "name": "Ушуая",
+   "country": "ar",
+   "lat": -54.8072,
+   "lon": -68.3081,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 82615,
+    "year": 2022
+   },
+   "wikidata": "Q44254"
+  },
+  {
+   "id": "vienna",
+   "name": "Вена",
+   "country": "at",
+   "lat": 48.2083,
+   "lon": 16.3725,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2028289,
+    "year": 2025
+   },
+   "wikidata": "Q1741"
+  },
+  {
+   "id": "salzburg",
+   "name": "Зальцбург",
+   "country": "at",
+   "lat": 47.8,
+   "lon": 13.045,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 157834,
+    "year": 2026
+   },
+   "wikidata": "Q34713"
+  },
+  {
+   "id": "innsbruck",
+   "name": "Инсбрук",
+   "country": "at",
+   "lat": 47.2683,
+   "lon": 11.3933,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 132499,
+    "year": 2025
+   },
+   "wikidata": "Q1735"
+  },
+  {
+   "id": "canberra",
+   "name": "Канберра",
+   "country": "au",
+   "lat": -35.2931,
+   "lon": 149.1269,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 473855,
+    "year": 2024
+   },
+   "wikidata": "Q3114"
+  },
+  {
+   "id": "sydney",
+   "name": "Сидней",
+   "country": "au",
+   "lat": -33.8678,
+   "lon": 151.21,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 5450496,
+    "year": 2023
+   },
+   "wikidata": "Q3130"
+  },
+  {
+   "id": "perth",
+   "name": "Перт",
+   "country": "au",
+   "lat": -31.9558,
+   "lon": 115.8597,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 2059484,
+    "year": 2018
+   },
+   "wikidata": "Q3183"
+  },
+  {
+   "id": "melbourne",
+   "name": "Мельбурн",
+   "country": "au",
+   "lat": -37.8142,
+   "lon": 144.9631,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 5350705,
+    "year": 2024
+   },
+   "wikidata": "Q3141"
+  },
+  {
+   "id": "brisbane",
+   "name": "Брисбен",
+   "country": "au",
+   "lat": -27.4678,
+   "lon": 153.0278,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2706966,
+    "year": 2023
+   },
+   "wikidata": "Q34932"
+  },
+  {
+   "id": "adelaide",
+   "name": "Аделаида",
+   "country": "au",
+   "lat": -34.9275,
+   "lon": 138.6,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1295714,
+    "year": 2016
+   },
+   "wikidata": "Q5112"
+  },
+  {
+   "id": "darwin",
+   "name": "Дарвин",
+   "country": "au",
+   "lat": -12.4381,
+   "lon": 130.8411,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 136828,
+    "year": 2016
+   },
+   "wikidata": "Q11568"
+  },
+  {
+   "id": "hobart",
+   "name": "Хобарт",
+   "country": "au",
+   "lat": -42.8833,
+   "lon": 147.3167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 222356,
+    "year": 2016
+   },
+   "wikidata": "Q40191"
+  },
+  {
+   "id": "alice-springs",
+   "name": "Алис-Спрингс",
+   "country": "au",
+   "lat": -23.7,
+   "lon": 133.8667,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 31120,
+    "year": 2020
+   },
+   "wikidata": "Q17872"
+  },
+  {
+   "id": "baku",
+   "name": "Баку",
+   "country": "az",
+   "lat": 40.3667,
+   "lon": 49.8352,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2300500,
+    "year": 2021
+   },
+   "wikidata": "Q9248"
+  },
+  {
+   "id": "ganja",
+   "name": "Гянджа",
+   "country": "az",
+   "lat": 40.6828,
+   "lon": 46.3606,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 328800,
+    "year": 2019
+   },
+   "wikidata": "Q131290"
+  },
+  {
+   "id": "stepanakert",
+   "name": "Ханкенди (Степанакерт)",
+   "country": "az",
+   "lat": 39.8153,
+   "lon": 46.7519,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 53400,
+    "year": 2011
+   },
+   "wikidata": "Q129352"
+  },
+  {
+   "id": "sarajevo",
+   "name": "Сараево",
+   "country": "ba",
+   "lat": 43.8564,
+   "lon": 18.4131,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 275524,
+    "year": 2013
+   },
+   "wikidata": "Q11194"
+  },
+  {
+   "id": "mostar",
+   "name": "Мостар",
+   "country": "ba",
+   "lat": 43.3436,
+   "lon": 17.8075,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 105448,
+    "year": 2003
+   },
+   "wikidata": "Q93347"
+  },
+  {
+   "id": "bridgetown",
+   "name": "Бриджтаун",
+   "country": "bb",
+   "lat": 13.0975,
+   "lon": -59.6167,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 98511,
+    "year": 2025
+   },
+   "wikidata": "Q36168"
+  },
+  {
+   "id": "dhaka",
+   "name": "Дакка",
+   "country": "bd",
+   "lat": 23.7289,
+   "lon": 90.3944,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 16800000,
+    "year": 2017
+   },
+   "wikidata": "Q1354"
+  },
+  {
+   "id": "brussels",
+   "name": "Брюссель",
+   "country": "be",
+   "lat": 50.8467,
+   "lon": 4.3525,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1255795,
+    "year": 2025
+   },
+   "wikidata": "Q240"
+  },
+  {
+   "id": "antwerp",
+   "name": "Антверпен",
+   "country": "be",
+   "lat": 51.2211,
+   "lon": 4.3997,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 536079,
+    "year": 2023
+   },
+   "wikidata": "Q12892"
+  },
+  {
+   "id": "bruges",
+   "name": "Брюгге",
+   "country": "be",
+   "lat": 51.2089,
+   "lon": 3.2242,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 118509,
+    "year": 2022
+   },
+   "wikidata": "Q12994"
+  },
+  {
+   "id": "ypres",
+   "name": "Ипр",
+   "country": "be",
+   "lat": 50.8508,
+   "lon": 2.885,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 35039,
+    "year": 2022
+   },
+   "wikidata": "Q102728"
+  },
+  {
+   "id": "waterloo",
+   "name": "Ватерлоо",
+   "country": "be",
+   "lat": 50.7167,
+   "lon": 4.3833,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 31375,
+    "year": 2026
+   },
+   "wikidata": "Q179034"
+  },
+  {
+   "id": "ouagadougou",
+   "name": "Уагадугу",
+   "country": "bf",
+   "lat": 12.3686,
+   "lon": -1.5275,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2453496,
+    "year": 2019
+   },
+   "wikidata": "Q3777"
+  },
+  {
+   "id": "sofia",
+   "name": "София",
+   "country": "bg",
+   "lat": 42.6979,
+   "lon": 23.3217,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1213134,
+    "year": 2025
+   },
+   "wikidata": "Q472"
+  },
+  {
+   "id": "plovdiv",
+   "name": "Пловдив",
+   "country": "bg",
+   "lat": 42.1421,
+   "lon": 24.7415,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 333994,
+    "year": 2025
+   },
+   "wikidata": "Q459"
+  },
+  {
+   "id": "manama",
+   "name": "Манама",
+   "country": "bh",
+   "lat": 26.2167,
+   "lon": 50.5833,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 297502,
+    "year": 2012
+   },
+   "wikidata": "Q3882"
+  },
+  {
+   "id": "gitega",
+   "name": "Гитега",
+   "country": "bi",
+   "lat": -3.4283,
+   "lon": 29.925,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 135467,
+    "year": 2020
+   },
+   "wikidata": "Q167551"
+  },
+  {
+   "id": "bujumbura",
+   "name": "Бужумбура",
+   "country": "bi",
+   "lat": -3.3825,
+   "lon": 29.3611,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 658859,
+    "year": 2014
+   },
+   "wikidata": "Q3854"
+  },
+  {
+   "id": "porto-novo",
+   "name": "Порто-Ново",
+   "country": "bj",
+   "lat": 6.4833,
+   "lon": 2.6167,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 234168,
+    "year": 2025
+   },
+   "wikidata": "Q3799"
+  },
+  {
+   "id": "cotonou",
+   "name": "Котону",
+   "country": "bj",
+   "lat": 6.3667,
+   "lon": 2.4167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 780000,
+    "year": 2025
+   },
+   "wikidata": "Q43595"
+  },
+  {
+   "id": "hamilton",
+   "name": "Гамильтон",
+   "country": "bm",
+   "lat": 32.295,
+   "lon": -64.7831,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 3686,
+    "year": 2010
+   },
+   "wikidata": "Q30985"
+  },
+  {
+   "id": "bandar-seri-begawan",
+   "name": "Бандар-Сери-Бегаван",
+   "country": "bn",
+   "lat": 4.9167,
+   "lon": 114.9167,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 50000,
+    "year": 2015
+   },
+   "wikidata": "Q9279"
+  },
+  {
+   "id": "sucre",
+   "name": "Сукре",
+   "country": "bo",
+   "lat": -19.0475,
+   "lon": -65.26,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 360544,
+    "year": 2021
+   },
+   "wikidata": "Q2907"
+  },
+  {
+   "id": "la-paz",
+   "name": "Ла-Пас",
+   "country": "bo",
+   "lat": -16.4958,
+   "lon": -68.1333,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 755732,
+    "year": 2024
+   },
+   "wikidata": "Q1491"
+  },
+  {
+   "id": "santa-cruz-de-la-sierra",
+   "name": "Санта-Крус-де-ла-Сьерра",
+   "country": "bo",
+   "lat": -17.7892,
+   "lon": -63.1975,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 3122605,
+    "year": 2024
+   },
+   "wikidata": "Q170688"
+  },
+  {
+   "id": "potosi",
+   "name": "Потоси",
+   "country": "bo",
+   "lat": -19.5892,
+   "lon": -65.7533,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 189652,
+    "year": 2012
+   },
+   "wikidata": "Q35045"
+  },
+  {
+   "id": "brasilia",
+   "name": "Бразилиа",
+   "country": "br",
+   "lat": -15.7939,
+   "lon": -47.8828,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 2996899,
+    "year": 2025
+   },
+   "wikidata": "Q2844"
+  },
+  {
+   "id": "rio-de-janeiro",
+   "name": "Рио-де-Жанейро",
+   "country": "br",
+   "lat": -22.9111,
+   "lon": -43.2056,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 6730729,
+    "year": 2025
+   },
+   "wikidata": "Q8678"
+  },
+  {
+   "id": "sao-paulo",
+   "name": "Сан-Паулу",
+   "country": "br",
+   "lat": -23.5504,
+   "lon": -46.6339,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 11904961,
+    "year": 2025
+   },
+   "wikidata": "Q174"
+  },
+  {
+   "id": "salvador",
+   "name": "Салвадор",
+   "country": "br",
+   "lat": -12.9831,
+   "lon": -38.4928,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2564204,
+    "year": 2025
+   },
+   "wikidata": "Q36947"
+  },
+  {
+   "id": "manaus",
+   "name": "Манаус",
+   "country": "br",
+   "lat": -3.1189,
+   "lon": -60.0217,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2303732,
+    "year": 2025
+   },
+   "wikidata": "Q40236"
+  },
+  {
+   "id": "nassau",
+   "name": "Нассау",
+   "country": "bs",
+   "lat": 25.0781,
+   "lon": -77.3386,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 227940,
+    "year": 2025
+   },
+   "wikidata": "Q2467"
+  },
+  {
+   "id": "thimphu",
+   "name": "Тхимпху",
+   "country": "bt",
+   "lat": 27.4714,
+   "lon": 89.6337,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 114551,
+    "year": 2017
+   },
+   "wikidata": "Q9270"
+  },
+  {
+   "id": "gaborone",
+   "name": "Габороне",
+   "country": "bw",
+   "lat": -24.6569,
+   "lon": 25.9086,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 246325,
+    "year": 2022
+   },
+   "wikidata": "Q3919"
+  },
+  {
+   "id": "minsk",
+   "name": "Минск",
+   "country": "by",
+   "lat": 53.9022,
+   "lon": 27.5618,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1995091,
+    "year": 2026
+   },
+   "wikidata": "Q2280"
+  },
+  {
+   "id": "brest",
+   "name": "Брест",
+   "country": "by",
+   "lat": 52.0847,
+   "lon": 23.6569,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 347138,
+    "year": 2026
+   },
+   "wikidata": "Q140147"
+  },
+  {
+   "id": "vitebsk",
+   "name": "Витебск",
+   "country": "by",
+   "lat": 55.1833,
+   "lon": 30.1667,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 357899,
+    "year": 2026
+   },
+   "wikidata": "Q102217"
+  },
+  {
+   "id": "belmopan",
+   "name": "Бельмопан",
+   "country": "bz",
+   "lat": 17.25,
+   "lon": -88.7675,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 20754,
+    "year": 2022
+   },
+   "wikidata": "Q3043"
+  },
+  {
+   "id": "ottawa",
+   "name": "Оттава",
+   "country": "ca",
+   "lat": 45.4247,
+   "lon": -75.695,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1017449,
+    "year": 2021
+   },
+   "wikidata": "Q1930"
+  },
+  {
+   "id": "vancouver",
+   "name": "Ванкувер",
+   "country": "ca",
+   "lat": 49.2608,
+   "lon": -123.1139,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 662248,
+    "year": 2021
+   },
+   "wikidata": "Q24639"
+  },
+  {
+   "id": "toronto",
+   "name": "Торонто",
+   "country": "ca",
+   "lat": 43.6703,
+   "lon": -79.3867,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2794356,
+    "year": 2021
+   },
+   "wikidata": "Q172"
+  },
+  {
+   "id": "montreal",
+   "name": "Монреаль",
+   "country": "ca",
+   "lat": 45.5033,
+   "lon": -73.5868,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1895211,
+    "year": 2024
+   },
+   "wikidata": "Q340"
+  },
+  {
+   "id": "calgary",
+   "name": "Калгари",
+   "country": "ca",
+   "lat": 51.0475,
+   "lon": -114.0625,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1306784,
+    "year": 2021
+   },
+   "wikidata": "Q36312"
+  },
+  {
+   "id": "quebec-city",
+   "name": "Квебек",
+   "country": "ca",
+   "lat": 46.8161,
+   "lon": -71.2242,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 574482,
+    "year": 2024
+   },
+   "wikidata": "Q2145"
+  },
+  {
+   "id": "kinshasa",
+   "name": "Киншаса",
+   "country": "cd",
+   "lat": -4.3219,
+   "lon": 15.3119,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 14565700,
+    "year": 2020
+   },
+   "wikidata": "Q3838"
+  },
+  {
+   "id": "lubumbashi",
+   "name": "Лубумбаши",
+   "country": "cd",
+   "lat": -11.6642,
+   "lon": 27.4828,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1786397,
+    "year": 2012
+   },
+   "wikidata": "Q187593"
+  },
+  {
+   "id": "bangui",
+   "name": "Банги",
+   "country": "cf",
+   "lat": 4.3732,
+   "lon": 18.5628,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 889231,
+    "year": 2020
+   },
+   "wikidata": "Q3832"
+  },
+  {
+   "id": "brazzaville",
+   "name": "Браззавиль",
+   "country": "cg",
+   "lat": -4.2694,
+   "lon": 15.2711,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 2145783,
+    "year": 2023
+   },
+   "wikidata": "Q3844"
+  },
+  {
+   "id": "bern",
+   "name": "Берн",
+   "country": "ch",
+   "lat": 46.948,
+   "lon": 7.4474,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 138562,
+    "year": 2025
+   },
+   "wikidata": "Q70"
+  },
+  {
+   "id": "geneva",
+   "name": "Женева",
+   "country": "ch",
+   "lat": 46.2,
+   "lon": 6.15,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 211152,
+    "year": 2025
+   },
+   "wikidata": "Q71"
+  },
+  {
+   "id": "zurich",
+   "name": "Цюрих",
+   "country": "ch",
+   "lat": 47.3744,
+   "lon": 8.5411,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 440935,
+    "year": 2025
+   },
+   "wikidata": "Q72"
+  },
+  {
+   "id": "lausanne",
+   "name": "Лозанна",
+   "country": "ch",
+   "lat": 46.5333,
+   "lon": 6.6333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 145596,
+    "year": 2025
+   },
+   "wikidata": "Q807"
+  },
+  {
+   "id": "davos",
+   "name": "Давос",
+   "country": "ch",
+   "lat": 46.8091,
+   "lon": 9.8398,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 10738,
+    "year": 2025
+   },
+   "wikidata": "Q68097"
+  },
+  {
+   "id": "yamoussoukro",
+   "name": "Ямусукро",
+   "country": "ci",
+   "lat": 6.8161,
+   "lon": -5.2742,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 340234,
+    "year": 2021
+   },
+   "wikidata": "Q3768"
+  },
+  {
+   "id": "abidjan",
+   "name": "Абиджан",
+   "country": "ci",
+   "lat": 5.3364,
+   "lon": -4.0267,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 5616633,
+    "year": 2021
+   },
+   "wikidata": "Q1515"
+  },
+  {
+   "id": "santiago",
+   "name": "Сантьяго",
+   "country": "cl",
+   "lat": -33.4375,
+   "lon": -70.65,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 6257516,
+    "year": 2017
+   },
+   "wikidata": "Q2887"
+  },
+  {
+   "id": "valparaiso",
+   "name": "Вальпараисо",
+   "country": "cl",
+   "lat": -33.0461,
+   "lon": -71.6197,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 296655,
+    "year": 2017
+   },
+   "wikidata": "Q33986"
+  },
+  {
+   "id": "yaounde",
+   "name": "Яунде",
+   "country": "cm",
+   "lat": 3.8578,
+   "lon": 11.5181,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2440462,
+    "year": 2012
+   },
+   "wikidata": "Q3808"
+  },
+  {
+   "id": "beijing",
+   "name": "Пекин",
+   "country": "cn",
+   "lat": 39.904,
+   "lon": 116.4075,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 21893095,
+    "year": 2020
+   },
+   "wikidata": "Q956"
+  },
+  {
+   "id": "shanghai",
+   "name": "Шанхай",
+   "country": "cn",
+   "lat": 31.2325,
+   "lon": 121.4692,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 24870895,
+    "year": 2020
+   },
+   "wikidata": "Q8686"
+  },
+  {
+   "id": "guangzhou",
+   "name": "Гуанчжоу",
+   "country": "cn",
+   "lat": 23.13,
+   "lon": 113.26,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 18676605,
+    "year": 2020
+   },
+   "wikidata": "Q16572"
+  },
+  {
+   "id": "chongqing",
+   "name": "Чунцин",
+   "country": "cn",
+   "lat": 29.55,
+   "lon": 106.5069,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 32054159,
+    "year": 2020
+   },
+   "wikidata": "Q11725"
+  },
+  {
+   "id": "chengdu",
+   "name": "Чэнду",
+   "country": "cn",
+   "lat": 30.66,
+   "lon": 104.0633,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 20937757,
+    "year": 2020
+   },
+   "wikidata": "Q30002"
+  },
+  {
+   "id": "xian",
+   "name": "Сиань",
+   "country": "cn",
+   "lat": 34.2611,
+   "lon": 108.9422,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 12952907,
+    "year": 2020
+   },
+   "wikidata": "Q5826"
+  },
+  {
+   "id": "harbin",
+   "name": "Харбин",
+   "country": "cn",
+   "lat": 45.75,
+   "lon": 126.6333,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 10009854,
+    "year": 2020
+   },
+   "wikidata": "Q42956"
+  },
+  {
+   "id": "lhasa",
+   "name": "Лхаса",
+   "country": "cn",
+   "lat": 29.6539,
+   "lon": 91.1175,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 473586,
+    "year": 2020
+   },
+   "wikidata": "Q1026100"
+  },
+  {
+   "id": "urumqi",
+   "name": "Урумчи",
+   "country": "cn",
+   "lat": 43.8225,
+   "lon": 87.6125,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 4054369,
+    "year": 2020
+   },
+   "wikidata": "Q16959"
+  },
+  {
+   "id": "wuhan",
+   "name": "Ухань",
+   "country": "cn",
+   "lat": 30.595,
+   "lon": 114.2975,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 12326518,
+    "year": 2020
+   },
+   "wikidata": "Q11746"
+  },
+  {
+   "id": "shenzhen",
+   "name": "Шэньчжэнь",
+   "country": "cn",
+   "lat": 22.5467,
+   "lon": 114.0544,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 17681600,
+    "year": 2022
+   },
+   "wikidata": "Q15174"
+  },
+  {
+   "id": "nanjing",
+   "name": "Нанкин",
+   "country": "cn",
+   "lat": 32.0608,
+   "lon": 118.7789,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 9314685,
+    "year": 2020
+   },
+   "wikidata": "Q16666"
+  },
+  {
+   "id": "hangzhou",
+   "name": "Ханчжоу",
+   "country": "cn",
+   "lat": 30.25,
+   "lon": 120.1675,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 11936010,
+    "year": 2020
+   },
+   "wikidata": "Q4970"
+  },
+  {
+   "id": "qingdao",
+   "name": "Циндао",
+   "country": "cn",
+   "lat": 36.1167,
+   "lon": 120.4,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 10071722,
+    "year": 2020
+   },
+   "wikidata": "Q170322"
+  },
+  {
+   "id": "dunhuang",
+   "name": "Дуньхуан",
+   "country": "cn",
+   "lat": 40.1411,
+   "lon": 94.6639,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 185231,
+    "year": 2020
+   },
+   "wikidata": "Q319114"
+  },
+  {
+   "id": "kashgar",
+   "name": "Кашгар",
+   "country": "cn",
+   "lat": 39.45,
+   "lon": 75.9833,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 782662,
+    "year": 2020
+   },
+   "wikidata": "Q170521"
+  },
+  {
+   "id": "jingdezhen",
+   "name": "Цзиндэчжэнь",
+   "country": "cn",
+   "lat": 29.2942,
+   "lon": 117.2036,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1618979,
+    "year": 2020
+   },
+   "wikidata": "Q34405"
+  },
+  {
+   "id": "bogota",
+   "name": "Богота",
+   "country": "co",
+   "lat": 4.6097,
+   "lon": -74.0817,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 8034649,
+    "year": 2024
+   },
+   "wikidata": "Q2841"
+  },
+  {
+   "id": "medellin",
+   "name": "Медельин",
+   "country": "co",
+   "lat": 6.2502,
+   "lon": -75.5676,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 2529403,
+    "year": 2018
+   },
+   "wikidata": "Q48278"
+  },
+  {
+   "id": "cartagena",
+   "name": "Картахена",
+   "country": "co",
+   "lat": 10.4236,
+   "lon": -75.5253,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1010995,
+    "year": 2026
+   },
+   "wikidata": "Q657461"
+  },
+  {
+   "id": "san-jose",
+   "name": "Сан-Хосе",
+   "country": "cr",
+   "lat": 9.9327,
+   "lon": -84.0796,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 335007,
+    "year": 2025
+   },
+   "wikidata": "Q3070"
+  },
+  {
+   "id": "havana",
+   "name": "Гавана",
+   "country": "cu",
+   "lat": 23.1367,
+   "lon": -82.3589,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 2492618,
+    "year": 2022
+   },
+   "wikidata": "Q1563"
+  },
+  {
+   "id": "santiago-de-cuba",
+   "name": "Сантьяго-де-Куба",
+   "country": "cu",
+   "lat": 20.0217,
+   "lon": -75.8294,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 506037,
+    "year": 2012
+   },
+   "wikidata": "Q117040"
+  },
+  {
+   "id": "praia",
+   "name": "Прая",
+   "country": "cv",
+   "lat": 14.9177,
+   "lon": -23.5092,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 159050,
+    "year": 2017
+   },
+   "wikidata": "Q3751"
+  },
+  {
+   "id": "willemstad",
+   "name": "Виллемстад",
+   "country": "cw",
+   "lat": 12.108,
+   "lon": -68.935,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 136660,
+    "year": 2011
+   },
+   "wikidata": "Q132679"
+  },
+  {
+   "id": "nicosia",
+   "name": "Никосия",
+   "country": "cy",
+   "lat": 35.1725,
+   "lon": 33.365,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 56848,
+    "year": 2021
+   },
+   "wikidata": "Q3856"
+  },
+  {
+   "id": "paphos",
+   "name": "Пафос",
+   "country": "cy",
+   "lat": 34.7761,
+   "lon": 32.4265,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 35961,
+    "year": 2019
+   },
+   "wikidata": "Q180918"
+  },
+  {
+   "id": "north-nicosia",
+   "name": "Северная Никосия",
+   "country": "cyn",
+   "lat": 35.19,
+   "lon": 33.3636,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 61378,
+    "year": 2011
+   },
+   "wikidata": "Q2762100"
+  },
+  {
+   "id": "prague",
+   "name": "Прага",
+   "country": "cz",
+   "lat": 50.0875,
+   "lon": 14.4214,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1397880,
+    "year": 2025
+   },
+   "wikidata": "Q1085"
+  },
+  {
+   "id": "brno",
+   "name": "Брно",
+   "country": "cz",
+   "lat": 49.1953,
+   "lon": 16.6083,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 402739,
+    "year": 2025
+   },
+   "wikidata": "Q14960"
+  },
+  {
+   "id": "karlovy-vary",
+   "name": "Карловы Вары",
+   "country": "cz",
+   "lat": 50.2306,
+   "lon": 12.8725,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 49073,
+    "year": 2025
+   },
+   "wikidata": "Q384544"
+  },
+  {
+   "id": "berlin",
+   "name": "Берлин",
+   "country": "de",
+   "lat": 52.5167,
+   "lon": 13.3833,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 3700577,
+    "year": 2025
+   },
+   "wikidata": "Q64"
+  },
+  {
+   "id": "hamburg",
+   "name": "Гамбург",
+   "country": "de",
+   "lat": 53.55,
+   "lon": 10.0,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1869473,
+    "year": 2025
+   },
+   "wikidata": "Q1055"
+  },
+  {
+   "id": "munich",
+   "name": "Мюнхен",
+   "country": "de",
+   "lat": 48.1375,
+   "lon": 11.575,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1505036,
+    "year": 2025
+   },
+   "wikidata": "Q1726"
+  },
+  {
+   "id": "frankfurt",
+   "name": "Франкфурт-на-Майне",
+   "country": "de",
+   "lat": 50.1106,
+   "lon": 8.6822,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 760656,
+    "year": 2025
+   },
+   "wikidata": "Q1794"
+  },
+  {
+   "id": "cologne",
+   "name": "Кёльн",
+   "country": "de",
+   "lat": 50.9422,
+   "lon": 6.9578,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1025523,
+    "year": 2025
+   },
+   "wikidata": "Q365"
+  },
+  {
+   "id": "dresden",
+   "name": "Дрезден",
+   "country": "de",
+   "lat": 51.0493,
+   "lon": 13.7381,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 562764,
+    "year": 2025
+   },
+   "wikidata": "Q1731"
+  },
+  {
+   "id": "leipzig",
+   "name": "Лейпциг",
+   "country": "de",
+   "lat": 51.3406,
+   "lon": 12.3747,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 615932,
+    "year": 2025
+   },
+   "wikidata": "Q2079"
+  },
+  {
+   "id": "nuremberg",
+   "name": "Нюрнберг",
+   "country": "de",
+   "lat": 49.4539,
+   "lon": 11.0775,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 531159,
+    "year": 2025
+   },
+   "wikidata": "Q2090"
+  },
+  {
+   "id": "bonn",
+   "name": "Бонн",
+   "country": "de",
+   "lat": 50.7353,
+   "lon": 7.1022,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 323587,
+    "year": 2025
+   },
+   "wikidata": "Q586"
+  },
+  {
+   "id": "weimar",
+   "name": "Веймар",
+   "country": "de",
+   "lat": 50.9811,
+   "lon": 11.3294,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 65566,
+    "year": 2025
+   },
+   "wikidata": "Q3955"
+  },
+  {
+   "id": "heidelberg",
+   "name": "Гейдельберг",
+   "country": "de",
+   "lat": 49.4094,
+   "lon": 8.6947,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 156092,
+    "year": 2025
+   },
+   "wikidata": "Q2966"
+  },
+  {
+   "id": "aachen",
+   "name": "Ахен",
+   "country": "de",
+   "lat": 50.7762,
+   "lon": 6.0838,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 263703,
+    "year": 2025
+   },
+   "wikidata": "Q1017"
+  },
+  {
+   "id": "djibouti-city",
+   "name": "Джибути",
+   "country": "dj",
+   "lat": 11.595,
+   "lon": 43.1481,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 603900,
+    "year": 2018
+   },
+   "wikidata": "Q3604"
+  },
+  {
+   "id": "copenhagen",
+   "name": "Копенгаген",
+   "country": "dk",
+   "lat": 55.6761,
+   "lon": 12.5689,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 667099,
+    "year": 2025
+   },
+   "wikidata": "Q1748"
+  },
+  {
+   "id": "odense",
+   "name": "Оденсе",
+   "country": "dk",
+   "lat": 55.4,
+   "lon": 10.3833,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 185480,
+    "year": 2025
+   },
+   "wikidata": "Q25331"
+  },
+  {
+   "id": "roseau",
+   "name": "Розо",
+   "country": "dm",
+   "lat": 15.3,
+   "lon": -61.3833,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 16571,
+    "year": 2025
+   },
+   "wikidata": "Q36281"
+  },
+  {
+   "id": "santo-domingo",
+   "name": "Санто-Доминго",
+   "country": "do",
+   "lat": 18.4625,
+   "lon": -69.9361,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2201941,
+    "year": 2025
+   },
+   "wikidata": "Q34820"
+  },
+  {
+   "id": "algiers",
+   "name": "Алжир",
+   "country": "dz",
+   "lat": 36.7764,
+   "lon": 3.0586,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 3415811,
+    "year": 2011
+   },
+   "wikidata": "Q3561"
+  },
+  {
+   "id": "tamanrasset",
+   "name": "Таманрассет",
+   "country": "dz",
+   "lat": 22.785,
+   "lon": 5.5228,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 92635,
+    "year": 2008
+   },
+   "wikidata": "Q205792"
+  },
+  {
+   "id": "quito",
+   "name": "Кито",
+   "country": "ec",
+   "lat": -0.22,
+   "lon": -78.5125,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1763275,
+    "year": 2022
+   },
+   "wikidata": "Q2900"
+  },
+  {
+   "id": "guayaquil",
+   "name": "Гуаякиль",
+   "country": "ec",
+   "lat": -2.19,
+   "lon": -79.8875,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 2650288,
+    "year": 2022
+   },
+   "wikidata": "Q43509"
+  },
+  {
+   "id": "tallinn",
+   "name": "Таллин",
+   "country": "ee",
+   "lat": 59.4372,
+   "lon": 24.745,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 457572,
+    "year": 2024
+   },
+   "wikidata": "Q1770"
+  },
+  {
+   "id": "tartu",
+   "name": "Тарту",
+   "country": "ee",
+   "lat": 58.38,
+   "lon": 26.7225,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 97759,
+    "year": 2024
+   },
+   "wikidata": "Q13972"
+  },
+  {
+   "id": "cairo",
+   "name": "Каир",
+   "country": "eg",
+   "lat": 30.0444,
+   "lon": 31.2358,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 9801536,
+    "year": 2023
+   },
+   "wikidata": "Q85"
+  },
+  {
+   "id": "alexandria",
+   "name": "Александрия",
+   "country": "eg",
+   "lat": 31.1975,
+   "lon": 29.8925,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 5362517,
+    "year": 2023
+   },
+   "wikidata": "Q87"
+  },
+  {
+   "id": "aswan",
+   "name": "Асуан",
+   "country": "eg",
+   "lat": 24.0889,
+   "lon": 32.8997,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 401890,
+    "year": 2023
+   },
+   "wikidata": "Q29888"
+  },
+  {
+   "id": "luxor",
+   "name": "Луксор",
+   "country": "eg",
+   "lat": 25.6967,
+   "lon": 32.6444,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 284952,
+    "year": 2023
+   },
+   "wikidata": "Q130514"
+  },
+  {
+   "id": "giza",
+   "name": "Гиза",
+   "country": "eg",
+   "lat": 29.987,
+   "lon": 31.2118,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 4458135,
+    "year": 2023
+   },
+   "wikidata": "Q81788"
+  },
+  {
+   "id": "the-new-capital",
+   "name": "Новая административная столица",
+   "country": "eg",
+   "lat": 30.0337,
+   "lon": 31.7551,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 30000,
+    "year": 2026
+   },
+   "wikidata": "Q19588497"
+  },
+  {
+   "id": "asmara",
+   "name": "Асмэра",
+   "country": "er",
+   "lat": 15.3333,
+   "lon": 38.9167,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 963000,
+    "year": 2020
+   },
+   "wikidata": "Q3642"
+  },
+  {
+   "id": "madrid",
+   "name": "Мадрид",
+   "country": "es",
+   "lat": 40.4169,
+   "lon": -3.7033,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 3486621,
+    "year": 2026
+   },
+   "wikidata": "Q2807"
+  },
+  {
+   "id": "barcelona",
+   "name": "Барселона",
+   "country": "es",
+   "lat": 41.3825,
+   "lon": 2.1769,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1729553,
+    "year": 2026
+   },
+   "wikidata": "Q1492"
+  },
+  {
+   "id": "seville",
+   "name": "Севилья",
+   "country": "es",
+   "lat": 37.3886,
+   "lon": -5.995,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 700722,
+    "year": 2026
+   },
+   "wikidata": "Q8717"
+  },
+  {
+   "id": "valencia",
+   "name": "Валенсия",
+   "country": "es",
+   "lat": 39.47,
+   "lon": -0.3764,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 850520,
+    "year": 2026
+   },
+   "wikidata": "Q8818"
+  },
+  {
+   "id": "bilbao",
+   "name": "Бильбао",
+   "country": "es",
+   "lat": 43.2631,
+   "lon": -2.935,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 354095,
+    "year": 2026
+   },
+   "wikidata": "Q8692"
+  },
+  {
+   "id": "granada",
+   "name": "Гранада",
+   "country": "es",
+   "lat": 37.175,
+   "lon": -3.6,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 239237,
+    "year": 2026
+   },
+   "wikidata": "Q8810"
+  },
+  {
+   "id": "cordoba-es",
+   "name": "Кордова",
+   "country": "es",
+   "lat": 37.89,
+   "lon": -4.78,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 323770,
+    "year": 2026
+   },
+   "wikidata": "Q5818"
+  },
+  {
+   "id": "toledo",
+   "name": "Толедо",
+   "country": "es",
+   "lat": 39.8667,
+   "lon": -4.0333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 87925,
+    "year": 2026
+   },
+   "wikidata": "Q5836"
+  },
+  {
+   "id": "santiago-de-compostela",
+   "name": "Сантьяго-де-Компостела",
+   "country": "es",
+   "lat": 42.8833,
+   "lon": -8.5333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 101694,
+    "year": 2026
+   },
+   "wikidata": "Q14314"
+  },
+  {
+   "id": "pamplona",
+   "name": "Памплона",
+   "country": "es",
+   "lat": 42.8167,
+   "lon": -1.65,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 211402,
+    "year": 2026
+   },
+   "wikidata": "Q10282"
+  },
+  {
+   "id": "addis-ababa",
+   "name": "Аддис-Абеба",
+   "country": "et",
+   "lat": 9.0358,
+   "lon": 38.7525,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 5704000,
+    "year": 2024
+   },
+   "wikidata": "Q3624"
+  },
+  {
+   "id": "lalibela",
+   "name": "Лалибэла",
+   "country": "et",
+   "lat": 12.0356,
+   "lon": 39.0462,
+   "rank": 3,
+   "capital": false,
+   "wikidata": "Q207590"
+  },
+  {
+   "id": "helsinki",
+   "name": "Хельсинки",
+   "country": "fi",
+   "lat": 60.1708,
+   "lon": 24.9375,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 694392,
+    "year": 2025
+   },
+   "wikidata": "Q1757"
+  },
+  {
+   "id": "rovaniemi",
+   "name": "Рованиеми",
+   "country": "fi",
+   "lat": 66.5028,
+   "lon": 25.7285,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 65329,
+    "year": 2024
+   },
+   "wikidata": "Q103717"
+  },
+  {
+   "id": "suva",
+   "name": "Сува",
+   "country": "fj",
+   "lat": -18.1267,
+   "lon": 178.44,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 88271,
+    "year": 2009
+   },
+   "wikidata": "Q38807"
+  },
+  {
+   "id": "stanley",
+   "name": "Порт-Стэнли",
+   "country": "fk",
+   "lat": -51.6939,
+   "lon": -57.8496,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 2538,
+    "year": 2021
+   },
+   "wikidata": "Q12245"
+  },
+  {
+   "id": "palikir",
+   "name": "Паликир",
+   "country": "fm",
+   "lat": 6.9178,
+   "lon": 158.185,
+   "rank": 3,
+   "capital": true,
+   "wikidata": "Q42751"
+  },
+  {
+   "id": "torshavn",
+   "name": "Торсхавн",
+   "country": "fo",
+   "lat": 62.0098,
+   "lon": -6.7713,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 14038,
+    "year": 2024
+   },
+   "wikidata": "Q10704"
+  },
+  {
+   "id": "paris",
+   "name": "Париж",
+   "country": "fr",
+   "lat": 48.8567,
+   "lon": 2.3522,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 2089752,
+    "year": 2025
+   },
+   "wikidata": "Q90"
+  },
+  {
+   "id": "marseille",
+   "name": "Марсель",
+   "country": "fr",
+   "lat": 43.2967,
+   "lon": 5.3764,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 891244,
+    "year": 2025
+   },
+   "wikidata": "Q23482"
+  },
+  {
+   "id": "lyon",
+   "name": "Лион",
+   "country": "fr",
+   "lat": 45.7675,
+   "lon": 4.835,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 518921,
+    "year": 2025
+   },
+   "wikidata": "Q456"
+  },
+  {
+   "id": "bordeaux",
+   "name": "Бордо",
+   "country": "fr",
+   "lat": 44.8378,
+   "lon": -0.5794,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 272596,
+    "year": 2025
+   },
+   "wikidata": "Q1479"
+  },
+  {
+   "id": "strasbourg",
+   "name": "Страсбург",
+   "country": "fr",
+   "lat": 48.5733,
+   "lon": 7.7522,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 295211,
+    "year": 2025
+   },
+   "wikidata": "Q6602"
+  },
+  {
+   "id": "nice",
+   "name": "Ницца",
+   "country": "fr",
+   "lat": 43.7019,
+   "lon": 7.2683,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 360751,
+    "year": 2025
+   },
+   "wikidata": "Q33959"
+  },
+  {
+   "id": "cannes",
+   "name": "Канны",
+   "country": "fr",
+   "lat": 43.5525,
+   "lon": 7.0214,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 75624,
+    "year": 2025
+   },
+   "wikidata": "Q39984"
+  },
+  {
+   "id": "avignon",
+   "name": "Авиньон",
+   "country": "fr",
+   "lat": 43.9486,
+   "lon": 4.8083,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 92825,
+    "year": 2025
+   },
+   "wikidata": "Q6397"
+  },
+  {
+   "id": "reims",
+   "name": "Реймс",
+   "country": "fr",
+   "lat": 49.2653,
+   "lon": 4.0286,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 179079,
+    "year": 2025
+   },
+   "wikidata": "Q41876"
+  },
+  {
+   "id": "versailles",
+   "name": "Версаль",
+   "country": "fr",
+   "lat": 48.805,
+   "lon": 2.135,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 84870,
+    "year": 2025
+   },
+   "wikidata": "Q621"
+  },
+  {
+   "id": "ajaccio",
+   "name": "Аяччо",
+   "country": "fr",
+   "lat": 41.9256,
+   "lon": 8.7364,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 76706,
+    "year": 2025
+   },
+   "wikidata": "Q40104"
+  },
+  {
+   "id": "cayenne",
+   "name": "Кайенна",
+   "country": "fr",
+   "lat": 4.9386,
+   "lon": -52.335,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 61329,
+    "year": 2025
+   },
+   "wikidata": "Q44401"
+  },
+  {
+   "id": "kourou",
+   "name": "Куру",
+   "country": "fr",
+   "lat": 5.1583,
+   "lon": -52.6428,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 26770,
+    "year": 2025
+   },
+   "wikidata": "Q273312"
+  },
+  {
+   "id": "libreville",
+   "name": "Либревиль",
+   "country": "ga",
+   "lat": 0.4078,
+   "lon": 9.4403,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 899000,
+    "year": 2025
+   },
+   "wikidata": "Q3825"
+  },
+  {
+   "id": "london",
+   "name": "Лондон",
+   "country": "gb",
+   "lat": 51.5072,
+   "lon": -0.1275,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 8799728,
+    "year": 2021
+   },
+   "wikidata": "Q84"
+  },
+  {
+   "id": "edinburgh",
+   "name": "Эдинбург",
+   "country": "gb",
+   "lat": 55.9533,
+   "lon": -3.1892,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 488050,
+    "year": 2016
+   },
+   "wikidata": "Q23436"
+  },
+  {
+   "id": "manchester",
+   "name": "Манчестер",
+   "country": "gb",
+   "lat": 53.4794,
+   "lon": -2.2453,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 547627,
+    "year": 2018
+   },
+   "wikidata": "Q18125"
+  },
+  {
+   "id": "belfast",
+   "name": "Белфаст",
+   "country": "gb",
+   "lat": 54.5967,
+   "lon": -5.93,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 345006,
+    "year": 2021
+   },
+   "wikidata": "Q10686"
+  },
+  {
+   "id": "cardiff",
+   "name": "Кардифф",
+   "country": "gb",
+   "lat": 51.4817,
+   "lon": -3.1792,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 383536,
+    "year": 2023
+   },
+   "wikidata": "Q10690"
+  },
+  {
+   "id": "glasgow",
+   "name": "Глазго",
+   "country": "gb",
+   "lat": 55.8611,
+   "lon": -4.25,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 635640,
+    "year": 2020
+   },
+   "wikidata": "Q4093"
+  },
+  {
+   "id": "liverpool",
+   "name": "Ливерпуль",
+   "country": "gb",
+   "lat": 53.4072,
+   "lon": -2.9917,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 513441,
+    "year": 2016
+   },
+   "wikidata": "Q24826"
+  },
+  {
+   "id": "oxford",
+   "name": "Оксфорд",
+   "country": "gb",
+   "lat": 51.7519,
+   "lon": -1.2578,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 147500,
+    "year": 2013
+   },
+   "wikidata": "Q34217"
+  },
+  {
+   "id": "cambridge",
+   "name": "Кембридж",
+   "country": "gb",
+   "lat": 52.2081,
+   "lon": 0.1225,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 123867,
+    "year": 2011
+   },
+   "wikidata": "Q350"
+  },
+  {
+   "id": "stratford-upon-avon",
+   "name": "Стратфорд-на-Эйвоне",
+   "country": "gb",
+   "lat": 52.1928,
+   "lon": -1.7064,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 30495,
+    "year": 2021
+   },
+   "wikidata": "Q189288"
+  },
+  {
+   "id": "gibraltar",
+   "name": "Гибралтар",
+   "country": "gb",
+   "lat": 36.14,
+   "lon": -5.35,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 37936,
+    "year": 2026
+   },
+   "wikidata": "Q1410"
+  },
+  {
+   "id": "birmingham",
+   "name": "Бирмингем",
+   "country": "gb",
+   "lat": 52.48,
+   "lon": -1.9025,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1137100,
+    "year": 2017
+   },
+   "wikidata": "Q2256"
+  },
+  {
+   "id": "st-georges",
+   "name": "Сент-Джорджес",
+   "country": "gd",
+   "lat": 12.0525,
+   "lon": -61.7531,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 33734,
+    "year": 2025
+   },
+   "wikidata": "Q41547"
+  },
+  {
+   "id": "tbilisi",
+   "name": "Тбилиси",
+   "country": "ge",
+   "lat": 41.7225,
+   "lon": 44.7925,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1331485,
+    "year": 2024
+   },
+   "wikidata": "Q994"
+  },
+  {
+   "id": "batumi",
+   "name": "Батуми",
+   "country": "ge",
+   "lat": 41.6458,
+   "lon": 41.6417,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 235668,
+    "year": 2024
+   },
+   "wikidata": "Q25475"
+  },
+  {
+   "id": "kutaisi",
+   "name": "Кутаиси",
+   "country": "ge",
+   "lat": 42.2717,
+   "lon": 42.7056,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 160971,
+    "year": 2024
+   },
+   "wikidata": "Q172415"
+  },
+  {
+   "id": "gori",
+   "name": "Гори",
+   "country": "ge",
+   "lat": 41.9817,
+   "lon": 44.1124,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 44524,
+    "year": 2022
+   },
+   "wikidata": "Q19583"
+  },
+  {
+   "id": "sukhumi",
+   "name": "Сухум",
+   "country": "ge",
+   "lat": 43.0036,
+   "lon": 41.0192,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 65146,
+    "year": 2022
+   },
+   "wikidata": "Q40811"
+  },
+  {
+   "id": "tskhinvali",
+   "name": "Цхинвал",
+   "country": "ge",
+   "lat": 42.2257,
+   "lon": 43.9701,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 32699,
+    "year": 2020
+   },
+   "wikidata": "Q79863"
+  },
+  {
+   "id": "accra",
+   "name": "Аккра",
+   "country": "gh",
+   "lat": 5.556,
+   "lon": -0.1969,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2291352,
+    "year": 2013
+   },
+   "wikidata": "Q3761"
+  },
+  {
+   "id": "nuuk",
+   "name": "Нуук",
+   "country": "gl",
+   "lat": 64.175,
+   "lon": -51.7333,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 18326,
+    "year": 2020
+   },
+   "wikidata": "Q226"
+  },
+  {
+   "id": "banjul",
+   "name": "Банжул",
+   "country": "gm",
+   "lat": 13.4531,
+   "lon": -16.5775,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 31356,
+    "year": 2013
+   },
+   "wikidata": "Q3726"
+  },
+  {
+   "id": "conakry",
+   "name": "Конакри",
+   "country": "gn",
+   "lat": 9.5092,
+   "lon": -13.7122,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1667864,
+    "year": 2014
+   },
+   "wikidata": "Q3733"
+  },
+  {
+   "id": "ciudad-de-la-paz",
+   "name": "Сьюдад-де-ла-Пас",
+   "country": "gq",
+   "lat": 1.5917,
+   "lon": 10.8222,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 2000,
+    "year": 2022
+   },
+   "wikidata": "Q1140136"
+  },
+  {
+   "id": "malabo",
+   "name": "Малабо",
+   "country": "gq",
+   "lat": 3.7521,
+   "lon": 8.7737,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 297000,
+    "year": 2018
+   },
+   "wikidata": "Q3818"
+  },
+  {
+   "id": "athens",
+   "name": "Афины",
+   "country": "gr",
+   "lat": 37.9842,
+   "lon": 23.7281,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 643452,
+    "year": 2021
+   },
+   "wikidata": "Q1524"
+  },
+  {
+   "id": "thessaloniki",
+   "name": "Салоники",
+   "country": "gr",
+   "lat": 40.6403,
+   "lon": 22.9356,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 309617,
+    "year": 2021
+   },
+   "wikidata": "Q17151"
+  },
+  {
+   "id": "sparta",
+   "name": "Спарта",
+   "country": "gr",
+   "lat": 37.0739,
+   "lon": 22.4294,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 16782,
+    "year": 2021
+   },
+   "wikidata": "Q2308046"
+  },
+  {
+   "id": "heraklion",
+   "name": "Ираклион",
+   "country": "gr",
+   "lat": 35.3403,
+   "lon": 25.1344,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 145440,
+    "year": 2021
+   },
+   "wikidata": "Q160544"
+  },
+  {
+   "id": "rhodes",
+   "name": "Родос",
+   "country": "gr",
+   "lat": 36.4333,
+   "lon": 28.2167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 54562,
+    "year": 2021
+   },
+   "wikidata": "Q188731"
+  },
+  {
+   "id": "guatemala-city",
+   "name": "Гватемала",
+   "country": "gt",
+   "lat": 14.6417,
+   "lon": -90.5133,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 994938,
+    "year": 2025
+   },
+   "wikidata": "Q1555"
+  },
+  {
+   "id": "bissau",
+   "name": "Бисау",
+   "country": "gw",
+   "lat": 11.86,
+   "lon": -15.5833,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 492004,
+    "year": 2015
+   },
+   "wikidata": "Q3739"
+  },
+  {
+   "id": "georgetown",
+   "name": "Джорджтаун",
+   "country": "gy",
+   "lat": 6.8058,
+   "lon": -58.1508,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 235017,
+    "year": 2024
+   },
+   "wikidata": "Q10717"
+  },
+  {
+   "id": "hong-kong",
+   "name": "Гонконг",
+   "country": "hk",
+   "lat": 22.2783,
+   "lon": 114.1586,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 7413070,
+    "year": 2021
+   },
+   "wikidata": "Q8646"
+  },
+  {
+   "id": "tegucigalpa",
+   "name": "Тегусигальпа",
+   "country": "hn",
+   "lat": 14.1058,
+   "lon": -87.2047,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 850848,
+    "year": 2025
+   },
+   "wikidata": "Q3238"
+  },
+  {
+   "id": "zagreb",
+   "name": "Загреб",
+   "country": "hr",
+   "lat": 45.8131,
+   "lon": 15.9772,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 767131,
+    "year": 2021
+   },
+   "wikidata": "Q1435"
+  },
+  {
+   "id": "dubrovnik",
+   "name": "Дубровник",
+   "country": "hr",
+   "lat": 42.6403,
+   "lon": 18.1083,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 41562,
+    "year": 2021
+   },
+   "wikidata": "Q1722"
+  },
+  {
+   "id": "split",
+   "name": "Сплит",
+   "country": "hr",
+   "lat": 43.51,
+   "lon": 16.44,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 160577,
+    "year": 2021
+   },
+   "wikidata": "Q1663"
+  },
+  {
+   "id": "port-au-prince",
+   "name": "Порт-о-Пренс",
+   "country": "ht",
+   "lat": 18.5469,
+   "lon": -72.3403,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 987310,
+    "year": 2015
+   },
+   "wikidata": "Q34261"
+  },
+  {
+   "id": "budapest",
+   "name": "Будапешт",
+   "country": "hu",
+   "lat": 47.4983,
+   "lon": 19.0408,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1675777,
+    "year": 2026
+   },
+   "wikidata": "Q1781"
+  },
+  {
+   "id": "jakarta",
+   "name": "Джакарта",
+   "country": "id",
+   "lat": -6.1753,
+   "lon": 106.8269,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 11135191,
+    "year": 2024
+   },
+   "wikidata": "Q3630"
+  },
+  {
+   "id": "surabaya",
+   "name": "Сурабая",
+   "country": "id",
+   "lat": -7.2463,
+   "lon": 112.7378,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 3009286,
+    "year": 2023
+   },
+   "wikidata": "Q11462"
+  },
+  {
+   "id": "nusantara",
+   "name": "Нусантара",
+   "country": "id",
+   "lat": -0.973,
+   "lon": 116.7088,
+   "rank": 3,
+   "capital": false,
+   "wikidata": "Q110601629"
+  },
+  {
+   "id": "denpasar",
+   "name": "Денпасар",
+   "country": "id",
+   "lat": -8.6717,
+   "lon": 115.2339,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 670210,
+    "year": 2024
+   },
+   "wikidata": "Q11506"
+  },
+  {
+   "id": "yogyakarta",
+   "name": "Джокьякарта",
+   "country": "id",
+   "lat": -7.8005,
+   "lon": 110.3913,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 422732,
+    "year": 2017
+   },
+   "wikidata": "Q7568"
+  },
+  {
+   "id": "dublin",
+   "name": "Дублин",
+   "country": "ie",
+   "lat": 53.3497,
+   "lon": -6.2603,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 592713,
+    "year": 2022
+   },
+   "wikidata": "Q1761"
+  },
+  {
+   "id": "jerusalem",
+   "name": "Иерусалим",
+   "country": "il",
+   "lat": 31.7767,
+   "lon": 35.2342,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1050151,
+    "year": 2024
+   },
+   "wikidata": "Q1218"
+  },
+  {
+   "id": "tel-aviv",
+   "name": "Тель-Авив",
+   "country": "il",
+   "lat": 32.08,
+   "lon": 34.78,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 467875,
+    "year": 2021
+   },
+   "wikidata": "Q33935"
+  },
+  {
+   "id": "nazareth",
+   "name": "Назарет",
+   "country": "il",
+   "lat": 32.7021,
+   "lon": 35.2978,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 83400,
+    "year": 2019
+   },
+   "wikidata": "Q430776"
+  },
+  {
+   "id": "haifa",
+   "name": "Хайфа",
+   "country": "il",
+   "lat": 32.8192,
+   "lon": 34.9992,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 284560,
+    "year": 2023
+   },
+   "wikidata": "Q41621"
+  },
+  {
+   "id": "new-delhi",
+   "name": "Нью-Дели",
+   "country": "in",
+   "lat": 28.6139,
+   "lon": 77.2089,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 249998,
+    "year": 2011
+   },
+   "wikidata": "Q987"
+  },
+  {
+   "id": "mumbai",
+   "name": "Мумбаи",
+   "country": "in",
+   "lat": 19.0758,
+   "lon": 72.8775,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 15414288,
+    "year": 2018
+   },
+   "wikidata": "Q1156"
+  },
+  {
+   "id": "kolkata",
+   "name": "Калькутта",
+   "country": "in",
+   "lat": 22.5675,
+   "lon": 88.37,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 4496694,
+    "year": 2011
+   },
+   "wikidata": "Q1348"
+  },
+  {
+   "id": "bengaluru",
+   "name": "Бангалор",
+   "country": "in",
+   "lat": 12.9791,
+   "lon": 77.5913,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 12327000,
+    "year": 2020
+   },
+   "wikidata": "Q1355"
+  },
+  {
+   "id": "chennai",
+   "name": "Ченнаи",
+   "country": "in",
+   "lat": 13.0825,
+   "lon": 80.275,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 6599000,
+    "year": 2024
+   },
+   "wikidata": "Q1352"
+  },
+  {
+   "id": "hyderabad",
+   "name": "Хайдарабад",
+   "country": "in",
+   "lat": 17.3617,
+   "lon": 78.4747,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 9191000,
+    "year": 2025
+   },
+   "wikidata": "Q1361"
+  },
+  {
+   "id": "jaipur",
+   "name": "Джайпур",
+   "country": "in",
+   "lat": 26.915,
+   "lon": 75.82,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 3073350,
+    "year": 2011
+   },
+   "wikidata": "Q66485"
+  },
+  {
+   "id": "agra",
+   "name": "Агра",
+   "country": "in",
+   "lat": 27.18,
+   "lon": 78.02,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1585705,
+    "year": 2011
+   },
+   "wikidata": "Q42941"
+  },
+  {
+   "id": "varanasi",
+   "name": "Варанаси",
+   "country": "in",
+   "lat": 25.3189,
+   "lon": 83.0128,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1198491,
+    "year": 2011
+   },
+   "wikidata": "Q79980"
+  },
+  {
+   "id": "amritsar",
+   "name": "Амритсар",
+   "country": "in",
+   "lat": 31.6269,
+   "lon": 74.877,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1159227,
+    "year": 2020
+   },
+   "wikidata": "Q48403"
+  },
+  {
+   "id": "panaji",
+   "name": "Панаджи",
+   "country": "in",
+   "lat": 15.48,
+   "lon": 73.83,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 40017,
+    "year": 2011
+   },
+   "wikidata": "Q214681"
+  },
+  {
+   "id": "bhopal",
+   "name": "Бхопал",
+   "country": "in",
+   "lat": 23.2589,
+   "lon": 77.4125,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1798218,
+    "year": 2011
+   },
+   "wikidata": "Q80989"
+  },
+  {
+   "id": "srinagar",
+   "name": "Сринагар",
+   "country": "in",
+   "lat": 34.0911,
+   "lon": 74.8061,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1180570,
+    "year": 2011
+   },
+   "wikidata": "Q170115"
+  },
+  {
+   "id": "darjeeling",
+   "name": "Дарджилинг",
+   "country": "in",
+   "lat": 27.0375,
+   "lon": 88.2631,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 118805,
+    "year": 2011
+   },
+   "wikidata": "Q169997"
+  },
+  {
+   "id": "bodh-gaya",
+   "name": "Бодх-Гая",
+   "country": "in",
+   "lat": 24.695,
+   "lon": 84.9925,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 52000,
+    "year": 2024
+   },
+   "wikidata": "Q176767"
+  },
+  {
+   "id": "baghdad",
+   "name": "Багдад",
+   "country": "iq",
+   "lat": 33.3153,
+   "lon": 44.3661,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 8126755,
+    "year": 2018
+   },
+   "wikidata": "Q1530"
+  },
+  {
+   "id": "mosul",
+   "name": "Мосул",
+   "country": "iq",
+   "lat": 36.3417,
+   "lon": 43.1292,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1792000,
+    "year": 2023
+   },
+   "wikidata": "Q83317"
+  },
+  {
+   "id": "karbala",
+   "name": "Кербела",
+   "country": "iq",
+   "lat": 32.6167,
+   "lon": 44.0333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 690100,
+    "year": 2014
+   },
+   "wikidata": "Q199909"
+  },
+  {
+   "id": "tehran",
+   "name": "Тегеран",
+   "country": "ir",
+   "lat": 35.6889,
+   "lon": 51.3897,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 8693706,
+    "year": 2016
+   },
+   "wikidata": "Q3616"
+  },
+  {
+   "id": "isfahan",
+   "name": "Исфахан",
+   "country": "ir",
+   "lat": 32.6525,
+   "lon": 51.6747,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1961260,
+    "year": 2016
+   },
+   "wikidata": "Q42053"
+  },
+  {
+   "id": "mashhad",
+   "name": "Мешхед",
+   "country": "ir",
+   "lat": 36.2975,
+   "lon": 59.6059,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 3208000,
+    "year": 2020
+   },
+   "wikidata": "Q121157"
+  },
+  {
+   "id": "shiraz",
+   "name": "Шираз",
+   "country": "ir",
+   "lat": 29.6103,
+   "lon": 52.5311,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1565572,
+    "year": 2016
+   },
+   "wikidata": "Q6397066"
+  },
+  {
+   "id": "reykjavik",
+   "name": "Рейкьявик",
+   "country": "is",
+   "lat": 64.1475,
+   "lon": -21.935,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 138772,
+    "year": 2025
+   },
+   "wikidata": "Q1764"
+  },
+  {
+   "id": "rome",
+   "name": "Рим",
+   "country": "it",
+   "lat": 41.8931,
+   "lon": 12.4828,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 2743851,
+    "year": 2026
+   },
+   "wikidata": "Q220"
+  },
+  {
+   "id": "milan",
+   "name": "Милан",
+   "country": "it",
+   "lat": 45.4669,
+   "lon": 9.19,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1363093,
+    "year": 2026
+   },
+   "wikidata": "Q490"
+  },
+  {
+   "id": "naples",
+   "name": "Неаполь",
+   "country": "it",
+   "lat": 40.8358,
+   "lon": 14.2486,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 901747,
+    "year": 2026
+   },
+   "wikidata": "Q2634"
+  },
+  {
+   "id": "palermo",
+   "name": "Палермо",
+   "country": "it",
+   "lat": 38.1157,
+   "lon": 13.3613,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 624618,
+    "year": 2026
+   },
+   "wikidata": "Q2656"
+  },
+  {
+   "id": "venice",
+   "name": "Венеция",
+   "country": "it",
+   "lat": 45.4397,
+   "lon": 12.3319,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 249881,
+    "year": 2026
+   },
+   "wikidata": "Q641"
+  },
+  {
+   "id": "florence",
+   "name": "Флоренция",
+   "country": "it",
+   "lat": 43.7714,
+   "lon": 11.2542,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 360603,
+    "year": 2026
+   },
+   "wikidata": "Q2044"
+  },
+  {
+   "id": "turin",
+   "name": "Турин",
+   "country": "it",
+   "lat": 45.0792,
+   "lon": 7.6761,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 856087,
+    "year": 2026
+   },
+   "wikidata": "Q495"
+  },
+  {
+   "id": "genoa",
+   "name": "Генуя",
+   "country": "it",
+   "lat": 44.4072,
+   "lon": 8.9339,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 567362,
+    "year": 2026
+   },
+   "wikidata": "Q1449"
+  },
+  {
+   "id": "bologna",
+   "name": "Болонья",
+   "country": "it",
+   "lat": 44.4939,
+   "lon": 11.3428,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 391806,
+    "year": 2026
+   },
+   "wikidata": "Q1891"
+  },
+  {
+   "id": "verona",
+   "name": "Верона",
+   "country": "it",
+   "lat": 45.4386,
+   "lon": 10.9928,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 255335,
+    "year": 2026
+   },
+   "wikidata": "Q2028"
+  },
+  {
+   "id": "pisa",
+   "name": "Пиза",
+   "country": "it",
+   "lat": 43.7167,
+   "lon": 10.4,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 90677,
+    "year": 2026
+   },
+   "wikidata": "Q13375"
+  },
+  {
+   "id": "kingston",
+   "name": "Кингстон",
+   "country": "jm",
+   "lat": 17.9714,
+   "lon": -76.7931,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 937700,
+    "year": 2025
+   },
+   "wikidata": "Q34692"
+  },
+  {
+   "id": "amman",
+   "name": "Амман",
+   "country": "jo",
+   "lat": 31.931,
+   "lon": 35.9261,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 4007526,
+    "year": 2015
+   },
+   "wikidata": "Q3805"
+  },
+  {
+   "id": "tokyo",
+   "name": "Токио",
+   "country": "jp",
+   "lat": 35.6894,
+   "lon": 139.6917,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 14264798,
+    "year": 2022
+   },
+   "wikidata": "Q1490"
+  },
+  {
+   "id": "osaka",
+   "name": "Осака",
+   "country": "jp",
+   "lat": 34.6938,
+   "lon": 135.5021,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2751862,
+    "year": 2021
+   },
+   "wikidata": "Q35765"
+  },
+  {
+   "id": "sapporo",
+   "name": "Саппоро",
+   "country": "jp",
+   "lat": 43.0619,
+   "lon": 141.3544,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1959313,
+    "year": 2020
+   },
+   "wikidata": "Q37951"
+  },
+  {
+   "id": "hiroshima",
+   "name": "Хиросима",
+   "country": "jp",
+   "lat": 34.3852,
+   "lon": 132.4553,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1198021,
+    "year": 2021
+   },
+   "wikidata": "Q34664"
+  },
+  {
+   "id": "kyoto",
+   "name": "Киото",
+   "country": "jp",
+   "lat": 35.0116,
+   "lon": 135.7681,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1448964,
+    "year": 2022
+   },
+   "wikidata": "Q34600"
+  },
+  {
+   "id": "nagasaki",
+   "name": "Нагасаки",
+   "country": "jp",
+   "lat": 32.7495,
+   "lon": 129.8796,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 404656,
+    "year": 2021
+   },
+   "wikidata": "Q38234"
+  },
+  {
+   "id": "nara",
+   "name": "Нара",
+   "country": "jp",
+   "lat": 34.685,
+   "lon": 135.8048,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 352377,
+    "year": 2021
+   },
+   "wikidata": "Q169134"
+  },
+  {
+   "id": "nagano",
+   "name": "Нагано",
+   "country": "jp",
+   "lat": 36.6487,
+   "lon": 138.1947,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 367184,
+    "year": 2021
+   },
+   "wikidata": "Q128849"
+  },
+  {
+   "id": "kobe",
+   "name": "Кобе",
+   "country": "jp",
+   "lat": 34.6902,
+   "lon": 135.1954,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1521707,
+    "year": 2021
+   },
+   "wikidata": "Q48320"
+  },
+  {
+   "id": "nairobi",
+   "name": "Найроби",
+   "country": "ke",
+   "lat": -1.2864,
+   "lon": 36.8172,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 5545000,
+    "year": 2016
+   },
+   "wikidata": "Q3870"
+  },
+  {
+   "id": "bishkek",
+   "name": "Бишкек",
+   "country": "kg",
+   "lat": 42.8667,
+   "lon": 74.5667,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1191000,
+    "year": 2025
+   },
+   "wikidata": "Q9361"
+  },
+  {
+   "id": "osh",
+   "name": "Ош",
+   "country": "kg",
+   "lat": 40.5333,
+   "lon": 72.7833,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 375400,
+    "year": 2025
+   },
+   "wikidata": "Q47282"
+  },
+  {
+   "id": "karakol",
+   "name": "Каракол",
+   "country": "kg",
+   "lat": 42.4906,
+   "lon": 78.3936,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 85588,
+    "year": 2022
+   },
+   "wikidata": "Q194452"
+  },
+  {
+   "id": "talas",
+   "name": "Талас",
+   "country": "kg",
+   "lat": 42.5167,
+   "lon": 72.2333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 32886,
+    "year": 2009
+   },
+   "wikidata": "Q643955"
+  },
+  {
+   "id": "phnom-penh",
+   "name": "Пномпень",
+   "country": "kh",
+   "lat": 11.5696,
+   "lon": 104.921,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2129371,
+    "year": 2019
+   },
+   "wikidata": "Q1850"
+  },
+  {
+   "id": "siem-reap",
+   "name": "Сиемреап",
+   "country": "kh",
+   "lat": 13.3622,
+   "lon": 103.8597,
+   "rank": 3,
+   "capital": false,
+   "wikidata": "Q11711"
+  },
+  {
+   "id": "south-tarawa",
+   "name": "Южная Тарава",
+   "country": "ki",
+   "lat": 1.3333,
+   "lon": 172.9667,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 63439,
+    "year": 2020
+   },
+   "wikidata": "Q131233"
+  },
+  {
+   "id": "moroni",
+   "name": "Морони",
+   "country": "km",
+   "lat": -11.7036,
+   "lon": 43.2536,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 85400,
+    "year": 2025
+   },
+   "wikidata": "Q3901"
+  },
+  {
+   "id": "basseterre",
+   "name": "Бастер",
+   "country": "kn",
+   "lat": 17.2983,
+   "lon": -62.7342,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 12920,
+    "year": 2025
+   },
+   "wikidata": "Q41295"
+  },
+  {
+   "id": "pristina",
+   "name": "Приштина",
+   "country": "kos",
+   "lat": 42.6667,
+   "lon": 21.1667,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 227466,
+    "year": 2024
+   },
+   "wikidata": "Q25270"
+  },
+  {
+   "id": "pyongyang",
+   "name": "Пхеньян",
+   "country": "kp",
+   "lat": 39.0167,
+   "lon": 125.7475,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 3180000,
+    "year": 2024
+   },
+   "wikidata": "Q18808"
+  },
+  {
+   "id": "seoul",
+   "name": "Сеул",
+   "country": "kr",
+   "lat": 37.56,
+   "lon": 126.99,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 9668465,
+    "year": 2020
+   },
+   "wikidata": "Q8684"
+  },
+  {
+   "id": "busan",
+   "name": "Пусан",
+   "country": "kr",
+   "lat": 35.18,
+   "lon": 129.075,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 3224242,
+    "year": 2026
+   },
+   "wikidata": "Q16520"
+  },
+  {
+   "id": "pyeongchang-county",
+   "name": "Пхёнчхан",
+   "country": "kr",
+   "lat": 37.3689,
+   "lon": 128.3903,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 43100,
+    "year": 2017
+   },
+   "wikidata": "Q188624"
+  },
+  {
+   "id": "kuwait-city",
+   "name": "Эль-Кувейт",
+   "country": "kw",
+   "lat": 29.375,
+   "lon": 47.98,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2989000,
+    "year": 2018
+   },
+   "wikidata": "Q35178"
+  },
+  {
+   "id": "astana",
+   "name": "Астана",
+   "country": "kz",
+   "lat": 51.1333,
+   "lon": 71.4333,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 1239744,
+    "year": 2022
+   },
+   "wikidata": "Q1520"
+  },
+  {
+   "id": "almaty",
+   "name": "Алматы",
+   "country": "kz",
+   "lat": 43.24,
+   "lon": 76.915,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2228675,
+    "year": 2024
+   },
+   "wikidata": "Q35493"
+  },
+  {
+   "id": "atyrau",
+   "name": "Атырау",
+   "country": "kz",
+   "lat": 47.1167,
+   "lon": 51.8833,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 323295,
+    "year": 2024
+   },
+   "wikidata": "Q486913"
+  },
+  {
+   "id": "aktobe",
+   "name": "Актобе",
+   "country": "kz",
+   "lat": 50.2836,
+   "lon": 57.2297,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 598683,
+    "year": 2026
+   },
+   "wikidata": "Q477232"
+  },
+  {
+   "id": "baikonur",
+   "name": "Байконур",
+   "country": "kz",
+   "lat": 45.63,
+   "lon": 63.314,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 39161,
+    "year": 2018
+   },
+   "wikidata": "Q165413"
+  },
+  {
+   "id": "shymkent",
+   "name": "Шымкент",
+   "country": "kz",
+   "lat": 42.3,
+   "lon": 69.6,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1191877,
+    "year": 2023
+   },
+   "wikidata": "Q485496"
+  },
+  {
+   "id": "turkistan",
+   "name": "Туркестан",
+   "country": "kz",
+   "lat": 43.3019,
+   "lon": 68.2692,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 164746,
+    "year": 2019
+   },
+   "wikidata": "Q848638"
+  },
+  {
+   "id": "taraz",
+   "name": "Тараз",
+   "country": "kz",
+   "lat": 42.8833,
+   "lon": 71.3667,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 418368,
+    "year": 2021
+   },
+   "wikidata": "Q486545"
+  },
+  {
+   "id": "karaganda",
+   "name": "Караганда",
+   "country": "kz",
+   "lat": 49.8,
+   "lon": 73.1167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 515632,
+    "year": 2023
+   },
+   "wikidata": "Q484706"
+  },
+  {
+   "id": "semey",
+   "name": "Семей",
+   "country": "kz",
+   "lat": 50.4111,
+   "lon": 80.2275,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 350201,
+    "year": 2020
+   },
+   "wikidata": "Q61944"
+  },
+  {
+   "id": "oskemen",
+   "name": "Усть-Каменогорск",
+   "country": "kz",
+   "lat": 49.95,
+   "lon": 82.6167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 337055,
+    "year": 2022
+   },
+   "wikidata": "Q162548"
+  },
+  {
+   "id": "aktau",
+   "name": "Актау",
+   "country": "kz",
+   "lat": 43.6525,
+   "lon": 51.1575,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 261907,
+    "year": 2022
+   },
+   "wikidata": "Q198989"
+  },
+  {
+   "id": "kyzylorda",
+   "name": "Кызылорда",
+   "country": "kz",
+   "lat": 44.8479,
+   "lon": 65.4999,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 271309,
+    "year": 2021
+   },
+   "wikidata": "Q491123"
+  },
+  {
+   "id": "oral",
+   "name": "Уральск",
+   "country": "kz",
+   "lat": 51.2225,
+   "lon": 51.3725,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 235764,
+    "year": 2021
+   },
+   "wikidata": "Q487439"
+  },
+  {
+   "id": "pavlodar",
+   "name": "Павлодар",
+   "country": "kz",
+   "lat": 52.3156,
+   "lon": 76.9564,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 367256,
+    "year": 2025
+   },
+   "wikidata": "Q486282"
+  },
+  {
+   "id": "vientiane",
+   "name": "Вьентьян",
+   "country": "la",
+   "lat": 17.98,
+   "lon": 102.63,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1003004,
+    "year": 2023
+   },
+   "wikidata": "Q9326"
+  },
+  {
+   "id": "luang-prabang",
+   "name": "Луангпхабанг",
+   "country": "la",
+   "lat": 19.89,
+   "lon": 102.1347,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 53792,
+    "year": 2012
+   },
+   "wikidata": "Q190165"
+  },
+  {
+   "id": "beirut",
+   "name": "Бейрут",
+   "country": "lb",
+   "lat": 33.8869,
+   "lon": 35.5131,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 2421354,
+    "year": 2023
+   },
+   "wikidata": "Q3820"
+  },
+  {
+   "id": "castries",
+   "name": "Кастри",
+   "country": "lc",
+   "lat": 14.0108,
+   "lon": -60.9894,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 20000,
+    "year": 2025
+   },
+   "wikidata": "Q41699"
+  },
+  {
+   "id": "vaduz",
+   "name": "Вадуц",
+   "country": "li",
+   "lat": 47.1406,
+   "lon": 9.5222,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 5668,
+    "year": 2019
+   },
+   "wikidata": "Q1844"
+  },
+  {
+   "id": "sri-jayawardenepura-kotte",
+   "name": "Шри-Джаяварденепура-Котте",
+   "country": "lk",
+   "lat": 6.9,
+   "lon": 79.9164,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 115826,
+    "year": 2025
+   },
+   "wikidata": "Q41963"
+  },
+  {
+   "id": "colombo",
+   "name": "Коломбо",
+   "country": "lk",
+   "lat": 6.9267,
+   "lon": 79.8606,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 647557,
+    "year": 2025
+   },
+   "wikidata": "Q35381"
+  },
+  {
+   "id": "kandy",
+   "name": "Канди",
+   "country": "lk",
+   "lat": 7.2931,
+   "lon": 80.635,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 120087,
+    "year": 2021
+   },
+   "wikidata": "Q203197"
+  },
+  {
+   "id": "monrovia",
+   "name": "Монровия",
+   "country": "lr",
+   "lat": 6.3106,
+   "lon": -10.8047,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1761032,
+    "year": 2022
+   },
+   "wikidata": "Q3748"
+  },
+  {
+   "id": "maseru",
+   "name": "Масеру",
+   "country": "ls",
+   "lat": -29.31,
+   "lon": 27.48,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 343541,
+    "year": 2016
+   },
+   "wikidata": "Q3909"
+  },
+  {
+   "id": "vilnius",
+   "name": "Вильнюс",
+   "country": "lt",
+   "lat": 54.6872,
+   "lon": 25.28,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 619405,
+    "year": 2026
+   },
+   "wikidata": "Q216"
+  },
+  {
+   "id": "kaunas",
+   "name": "Каунас",
+   "country": "lt",
+   "lat": 54.9,
+   "lon": 23.9333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 305120,
+    "year": 2023
+   },
+   "wikidata": "Q4115712"
+  },
+  {
+   "id": "luxembourg-city",
+   "name": "Люксембург",
+   "country": "lu",
+   "lat": 49.6114,
+   "lon": 6.13,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 137678,
+    "year": 2026
+   },
+   "wikidata": "Q1842"
+  },
+  {
+   "id": "riga",
+   "name": "Рига",
+   "country": "lv",
+   "lat": 56.9475,
+   "lon": 24.1069,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 588911,
+    "year": 2026
+   },
+   "wikidata": "Q1773"
+  },
+  {
+   "id": "tripoli",
+   "name": "Триполи",
+   "country": "ly",
+   "lat": 32.8875,
+   "lon": 13.1875,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1176000,
+    "year": 2022
+   },
+   "wikidata": "Q3579"
+  },
+  {
+   "id": "benghazi",
+   "name": "Бенгази",
+   "country": "ly",
+   "lat": 32.1167,
+   "lon": 20.0667,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 631555,
+    "year": 2011
+   },
+   "wikidata": "Q40816"
+  },
+  {
+   "id": "rabat",
+   "name": "Рабат",
+   "country": "ma",
+   "lat": 34.0211,
+   "lon": -6.8414,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 515619,
+    "year": 2024
+   },
+   "wikidata": "Q3551"
+  },
+  {
+   "id": "laayoune",
+   "name": "Эль-Аюн",
+   "country": "ma",
+   "lat": 27.15,
+   "lon": -13.2,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 262791,
+    "year": 2024
+   },
+   "wikidata": "Q47837"
+  },
+  {
+   "id": "casablanca",
+   "name": "Касабланка",
+   "country": "ma",
+   "lat": 33.5992,
+   "lon": -7.62,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 3215935,
+    "year": 2024
+   },
+   "wikidata": "Q7903"
+  },
+  {
+   "id": "marrakesh",
+   "name": "Марракеш",
+   "country": "ma",
+   "lat": 31.6295,
+   "lon": -7.9811,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1002697,
+    "year": 2024
+   },
+   "wikidata": "Q101625"
+  },
+  {
+   "id": "fez",
+   "name": "Фес",
+   "country": "ma",
+   "lat": 34.0433,
+   "lon": -5.0033,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1167842,
+    "year": 2024
+   },
+   "wikidata": "Q80985"
+  },
+  {
+   "id": "monaco",
+   "name": "Монако",
+   "country": "mc",
+   "lat": 43.7311,
+   "lon": 7.42,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 38857,
+    "year": 2025
+   },
+   "wikidata": "Q235"
+  },
+  {
+   "id": "monte-carlo",
+   "name": "Монте-Карло",
+   "country": "mc",
+   "lat": 43.7389,
+   "lon": 7.4252,
+   "rank": 3,
+   "capital": false,
+   "wikidata": "Q45240"
+  },
+  {
+   "id": "chisinau",
+   "name": "Кишинёв",
+   "country": "md",
+   "lat": 47.0228,
+   "lon": 28.8353,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 567038,
+    "year": 2024
+   },
+   "wikidata": "Q21197"
+  },
+  {
+   "id": "tiraspol",
+   "name": "Тирасполь",
+   "country": "md",
+   "lat": 46.85,
+   "lon": 29.6333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 133807,
+    "year": 2014
+   },
+   "wikidata": "Q132572"
+  },
+  {
+   "id": "podgorica",
+   "name": "Подгорица",
+   "country": "me",
+   "lat": 42.4414,
+   "lon": 19.2628,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 150977,
+    "year": 2011
+   },
+   "wikidata": "Q23564"
+  },
+  {
+   "id": "cetinje",
+   "name": "Цетине",
+   "country": "me",
+   "lat": 42.3894,
+   "lon": 18.9247,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 13991,
+    "year": 2011
+   },
+   "wikidata": "Q173338"
+  },
+  {
+   "id": "antananarivo",
+   "name": "Антананариву",
+   "country": "mg",
+   "lat": -18.91,
+   "lon": 47.525,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 1275207,
+    "year": 2018
+   },
+   "wikidata": "Q3915"
+  },
+  {
+   "id": "majuro",
+   "name": "Маджуро",
+   "country": "mh",
+   "lat": 7.0918,
+   "lon": 171.3802,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 30000,
+    "year": 2008
+   },
+   "wikidata": "Q12919"
+  },
+  {
+   "id": "skopje",
+   "name": "Скопье",
+   "country": "mk",
+   "lat": 41.9961,
+   "lon": 21.4317,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 422540,
+    "year": 2021
+   },
+   "wikidata": "Q384"
+  },
+  {
+   "id": "ohrid",
+   "name": "Охрид",
+   "country": "mk",
+   "lat": 41.1169,
+   "lon": 20.8019,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 38818,
+    "year": 2021
+   },
+   "wikidata": "Q1223508"
+  },
+  {
+   "id": "bamako",
+   "name": "Бамако",
+   "country": "ml",
+   "lat": 12.6458,
+   "lon": -7.9922,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 4227569,
+    "year": 2023
+   },
+   "wikidata": "Q3703"
+  },
+  {
+   "id": "timbuktu",
+   "name": "Тимбукту",
+   "country": "ml",
+   "lat": 16.7733,
+   "lon": -2.9994,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 35330,
+    "year": 2012
+   },
+   "wikidata": "Q9427"
+  },
+  {
+   "id": "naypyidaw",
+   "name": "Нейпьидо",
+   "country": "mm",
+   "lat": 19.7475,
+   "lon": 96.115,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 1160242,
+    "year": 2014
+   },
+   "wikidata": "Q37400"
+  },
+  {
+   "id": "yangon",
+   "name": "Янгон",
+   "country": "mm",
+   "lat": 16.8053,
+   "lon": 96.1561,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 6874000,
+    "year": 2022
+   },
+   "wikidata": "Q37995"
+  },
+  {
+   "id": "bagan",
+   "name": "Баган",
+   "country": "mm",
+   "lat": 21.1725,
+   "lon": 94.86,
+   "rank": 3,
+   "capital": false,
+   "wikidata": "Q29317"
+  },
+  {
+   "id": "ulaanbaatar",
+   "name": "Улан-Батор",
+   "country": "mn",
+   "lat": 47.9214,
+   "lon": 106.9055,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 1515593,
+    "year": 2019
+   },
+   "wikidata": "Q23430"
+  },
+  {
+   "id": "kharkhorin",
+   "name": "Хархорин",
+   "country": "mn",
+   "lat": 47.1925,
+   "lon": 102.824,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 12159,
+    "year": 2021
+   },
+   "wikidata": "Q932069"
+  },
+  {
+   "id": "macau",
+   "name": "Макао",
+   "country": "mo",
+   "lat": 22.19,
+   "lon": 113.5381,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 682100,
+    "year": 2021
+   },
+   "wikidata": "Q14773"
+  },
+  {
+   "id": "nouakchott",
+   "name": "Нуакшот",
+   "country": "mr",
+   "lat": 18.0858,
+   "lon": -15.9785,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1446761,
+    "year": 2023
+   },
+   "wikidata": "Q3688"
+  },
+  {
+   "id": "valletta",
+   "name": "Валлетта",
+   "country": "mt",
+   "lat": 35.8978,
+   "lon": 14.5125,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 5197,
+    "year": 2021
+   },
+   "wikidata": "Q23800"
+  },
+  {
+   "id": "port-louis",
+   "name": "Порт-Луи",
+   "country": "mu",
+   "lat": -20.1619,
+   "lon": 57.4989,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 149194,
+    "year": 2012
+   },
+   "wikidata": "Q3929"
+  },
+  {
+   "id": "male",
+   "name": "Мале",
+   "country": "mv",
+   "lat": 4.175,
+   "lon": 73.5083,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 252768,
+    "year": 2021
+   },
+   "wikidata": "Q9347"
+  },
+  {
+   "id": "lilongwe",
+   "name": "Лилонгве",
+   "country": "mw",
+   "lat": -13.9864,
+   "lon": 33.7681,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 989318,
+    "year": 2018
+   },
+   "wikidata": "Q3876"
+  },
+  {
+   "id": "mexico-city",
+   "name": "Мехико",
+   "country": "mx",
+   "lat": 19.3538,
+   "lon": -99.1359,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 9209944,
+    "year": 2020
+   },
+   "wikidata": "Q1489"
+  },
+  {
+   "id": "guadalajara",
+   "name": "Гвадалахара",
+   "country": "mx",
+   "lat": 20.6764,
+   "lon": -103.3422,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1385621,
+    "year": 2020
+   },
+   "wikidata": "Q9022"
+  },
+  {
+   "id": "cancun",
+   "name": "Канкун",
+   "country": "mx",
+   "lat": 21.1614,
+   "lon": -86.8248,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 888797,
+    "year": 2020
+   },
+   "wikidata": "Q8969"
+  },
+  {
+   "id": "acapulco",
+   "name": "Акапулько",
+   "country": "mx",
+   "lat": 16.8629,
+   "lon": -99.887,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 658609,
+    "year": 2020
+   },
+   "wikidata": "Q81398"
+  },
+  {
+   "id": "monterrey",
+   "name": "Монтеррей",
+   "country": "mx",
+   "lat": 25.6844,
+   "lon": -100.3181,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1142952,
+    "year": 2020
+   },
+   "wikidata": "Q81033"
+  },
+  {
+   "id": "kuala-lumpur",
+   "name": "Куала-Лумпур",
+   "country": "my",
+   "lat": 3.1478,
+   "lon": 101.6953,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 9000280,
+    "year": 2025
+   },
+   "wikidata": "Q1865"
+  },
+  {
+   "id": "putrajaya",
+   "name": "Путраджая",
+   "country": "my",
+   "lat": 2.93,
+   "lon": 101.69,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 109202,
+    "year": 2020
+   },
+   "wikidata": "Q182378"
+  },
+  {
+   "id": "malacca-city",
+   "name": "Малакка",
+   "country": "my",
+   "lat": 2.1889,
+   "lon": 102.2511,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 455300,
+    "year": 2009
+   },
+   "wikidata": "Q61089"
+  },
+  {
+   "id": "maputo",
+   "name": "Мапуту",
+   "country": "mz",
+   "lat": -25.9689,
+   "lon": 32.5733,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1133200,
+    "year": 2023
+   },
+   "wikidata": "Q3889"
+  },
+  {
+   "id": "windhoek",
+   "name": "Виндхук",
+   "country": "na",
+   "lat": -22.57,
+   "lon": 17.0836,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 486169,
+    "year": 2023
+   },
+   "wikidata": "Q3935"
+  },
+  {
+   "id": "noumea",
+   "name": "Нумеа",
+   "country": "nc",
+   "lat": -22.2667,
+   "lon": 166.45,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 96082,
+    "year": 2019
+   },
+   "wikidata": "Q9733"
+  },
+  {
+   "id": "niamey",
+   "name": "Ниамей",
+   "country": "ne",
+   "lat": 13.515,
+   "lon": 2.1175,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1496260,
+    "year": 2024
+   },
+   "wikidata": "Q3674"
+  },
+  {
+   "id": "abuja",
+   "name": "Абуджа",
+   "country": "ng",
+   "lat": 9.0556,
+   "lon": 7.4914,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 1693400,
+    "year": 2022
+   },
+   "wikidata": "Q3787"
+  },
+  {
+   "id": "lagos",
+   "name": "Лагос",
+   "country": "ng",
+   "lat": 6.4561,
+   "lon": 3.3936,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 13903620,
+    "year": 2019
+   },
+   "wikidata": "Q8673"
+  },
+  {
+   "id": "kano",
+   "name": "Кано",
+   "country": "ng",
+   "lat": 12.0,
+   "lon": 8.5167,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 4348000,
+    "year": 2022
+   },
+   "wikidata": "Q182984"
+  },
+  {
+   "id": "managua",
+   "name": "Манагуа",
+   "country": "ni",
+   "lat": 12.1547,
+   "lon": -86.2737,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 973087,
+    "year": 2025
+   },
+   "wikidata": "Q3274"
+  },
+  {
+   "id": "amsterdam",
+   "name": "Амстердам",
+   "country": "nl",
+   "lat": 52.3667,
+   "lon": 4.8833,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 921468,
+    "year": 2023
+   },
+   "wikidata": "Q727"
+  },
+  {
+   "id": "the-hague",
+   "name": "Гаага",
+   "country": "nl",
+   "lat": 52.08,
+   "lon": 4.31,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 548320,
+    "year": 2021
+   },
+   "wikidata": "Q36600"
+  },
+  {
+   "id": "rotterdam",
+   "name": "Роттердам",
+   "country": "nl",
+   "lat": 51.92,
+   "lon": 4.48,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 664311,
+    "year": 2023
+   },
+   "wikidata": "Q34370"
+  },
+  {
+   "id": "maastricht",
+   "name": "Маастрихт",
+   "country": "nl",
+   "lat": 50.8667,
+   "lon": 5.6833,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 120227,
+    "year": 2021
+   },
+   "wikidata": "Q1309"
+  },
+  {
+   "id": "oslo",
+   "name": "Осло",
+   "country": "no",
+   "lat": 59.9133,
+   "lon": 10.7389,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 717710,
+    "year": 2024
+   },
+   "wikidata": "Q585"
+  },
+  {
+   "id": "tromso",
+   "name": "Тромсё",
+   "country": "no",
+   "lat": 69.6517,
+   "lon": 18.9556,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 38980,
+    "year": 2017
+   },
+   "wikidata": "Q42328401"
+  },
+  {
+   "id": "longyearbyen",
+   "name": "Лонгйир",
+   "country": "no",
+   "lat": 78.2167,
+   "lon": 15.6333,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2417,
+    "year": 2020
+   },
+   "wikidata": "Q25923"
+  },
+  {
+   "id": "bergen",
+   "name": "Берген",
+   "country": "no",
+   "lat": 60.3925,
+   "lon": 5.3233,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 291189,
+    "year": 2023
+   },
+   "wikidata": "Q26793"
+  },
+  {
+   "id": "lillehammer",
+   "name": "Лиллехаммер",
+   "country": "no",
+   "lat": 61.1146,
+   "lon": 10.4674,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 29669,
+    "year": 2026
+   },
+   "wikidata": "Q101341"
+  },
+  {
+   "id": "kathmandu",
+   "name": "Катманду",
+   "country": "np",
+   "lat": 27.71,
+   "lon": 85.32,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 845767,
+    "year": 2021
+   },
+   "wikidata": "Q3037"
+  },
+  {
+   "id": "lumbini",
+   "name": "Лумбини",
+   "country": "np",
+   "lat": 27.4814,
+   "lon": 83.2758,
+   "rank": 3,
+   "capital": false,
+   "wikidata": "Q9213"
+  },
+  {
+   "id": "yaren",
+   "name": "Ярен",
+   "country": "nr",
+   "lat": -0.5477,
+   "lon": 166.9209,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 747,
+    "year": 2011
+   },
+   "wikidata": "Q31026"
+  },
+  {
+   "id": "wellington",
+   "name": "Веллингтон",
+   "country": "nz",
+   "lat": -41.2889,
+   "lon": 174.7772,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 216200,
+    "year": 2023
+   },
+   "wikidata": "Q23661"
+  },
+  {
+   "id": "auckland",
+   "name": "Окленд",
+   "country": "nz",
+   "lat": -36.8492,
+   "lon": 174.7653,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1470100,
+    "year": 2020
+   },
+   "wikidata": "Q37100"
+  },
+  {
+   "id": "christchurch",
+   "name": "Крайстчерч",
+   "country": "nz",
+   "lat": -43.5311,
+   "lon": 172.6361,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 383200,
+    "year": 2020
+   },
+   "wikidata": "Q79990"
+  },
+  {
+   "id": "muscat",
+   "name": "Маскат",
+   "country": "om",
+   "lat": 23.6139,
+   "lon": 58.5922,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1421409,
+    "year": 2019
+   },
+   "wikidata": "Q3826"
+  },
+  {
+   "id": "panama-city",
+   "name": "Панама",
+   "country": "pa",
+   "lat": 8.9711,
+   "lon": -79.5347,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1540000,
+    "year": 2026
+   },
+   "wikidata": "Q3306"
+  },
+  {
+   "id": "lima",
+   "name": "Лима",
+   "country": "pe",
+   "lat": -12.06,
+   "lon": -77.0375,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 9943800,
+    "year": 2022
+   },
+   "wikidata": "Q2868"
+  },
+  {
+   "id": "cusco",
+   "name": "Куско",
+   "country": "pe",
+   "lat": -13.5169,
+   "lon": -71.9786,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 428450,
+    "year": 2017
+   },
+   "wikidata": "Q5582862"
+  },
+  {
+   "id": "iquitos",
+   "name": "Икитос",
+   "country": "pe",
+   "lat": -3.7333,
+   "lon": -73.25,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 377609,
+    "year": 2017
+   },
+   "wikidata": "Q193289"
+  },
+  {
+   "id": "nazca",
+   "name": "Наска",
+   "country": "pe",
+   "lat": -14.8289,
+   "lon": -74.9436,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 22859,
+    "year": 2017
+   },
+   "wikidata": "Q1711521"
+  },
+  {
+   "id": "papeete",
+   "name": "Папеэте",
+   "country": "pf",
+   "lat": -17.5397,
+   "lon": -149.5689,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 26654,
+    "year": 2022
+   },
+   "wikidata": "Q130800"
+  },
+  {
+   "id": "port-moresby",
+   "name": "Порт-Морсби",
+   "country": "pg",
+   "lat": -9.4789,
+   "lon": 147.1494,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 317374,
+    "year": 2012
+   },
+   "wikidata": "Q36526"
+  },
+  {
+   "id": "manila",
+   "name": "Манила",
+   "country": "ph",
+   "lat": 14.5958,
+   "lon": 120.9772,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 1902590,
+    "year": 2024
+   },
+   "wikidata": "Q1461"
+  },
+  {
+   "id": "cebu-city",
+   "name": "Себу",
+   "country": "ph",
+   "lat": 10.293,
+   "lon": 123.902,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 965332,
+    "year": 2024
+   },
+   "wikidata": "Q1467"
+  },
+  {
+   "id": "islamabad",
+   "name": "Исламабад",
+   "country": "pk",
+   "lat": 33.6989,
+   "lon": 73.0369,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1014825,
+    "year": 2017
+   },
+   "wikidata": "Q1362"
+  },
+  {
+   "id": "karachi",
+   "name": "Карачи",
+   "country": "pk",
+   "lat": 24.86,
+   "lon": 67.01,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 14910352,
+    "year": 2017
+   },
+   "wikidata": "Q8660"
+  },
+  {
+   "id": "lahore",
+   "name": "Лахор",
+   "country": "pk",
+   "lat": 31.5497,
+   "lon": 74.3436,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 11126285,
+    "year": 2017
+   },
+   "wikidata": "Q11739"
+  },
+  {
+   "id": "warsaw",
+   "name": "Варшава",
+   "country": "pl",
+   "lat": 52.23,
+   "lon": 21.0111,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1862402,
+    "year": 2024
+   },
+   "wikidata": "Q270"
+  },
+  {
+   "id": "krakow",
+   "name": "Краков",
+   "country": "pl",
+   "lat": 50.0614,
+   "lon": 19.9372,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 804237,
+    "year": 2023
+   },
+   "wikidata": "Q31487"
+  },
+  {
+   "id": "gdansk",
+   "name": "Гданьск",
+   "country": "pl",
+   "lat": 54.3483,
+   "lon": 18.654,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 487834,
+    "year": 2024
+   },
+   "wikidata": "Q1792"
+  },
+  {
+   "id": "torun",
+   "name": "Торунь",
+   "country": "pl",
+   "lat": 53.0144,
+   "lon": 18.6014,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 198273,
+    "year": 2021
+   },
+   "wikidata": "Q47554"
+  },
+  {
+   "id": "oswiecim",
+   "name": "Освенцим",
+   "country": "pl",
+   "lat": 50.0381,
+   "lon": 19.2214,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 36956,
+    "year": 2021
+   },
+   "wikidata": "Q7342"
+  },
+  {
+   "id": "wroclaw",
+   "name": "Вроцлав",
+   "country": "pl",
+   "lat": 51.11,
+   "lon": 17.0325,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 673531,
+    "year": 2024
+   },
+   "wikidata": "Q1799"
+  },
+  {
+   "id": "san-juan",
+   "name": "Сан-Хуан",
+   "country": "pr",
+   "lat": 18.4653,
+   "lon": -66.1167,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 342259,
+    "year": 2020
+   },
+   "wikidata": "Q41211"
+  },
+  {
+   "id": "ramallah",
+   "name": "Рамалла",
+   "country": "ps",
+   "lat": 31.8969,
+   "lon": 35.2017,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 43880,
+    "year": 2024
+   },
+   "wikidata": "Q158119"
+  },
+  {
+   "id": "gaza-city",
+   "name": "Газа",
+   "country": "ps",
+   "lat": 31.5075,
+   "lon": 34.4597,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 749100,
+    "year": 2023
+   },
+   "wikidata": "Q47492"
+  },
+  {
+   "id": "bethlehem",
+   "name": "Вифлеем",
+   "country": "ps",
+   "lat": 31.7044,
+   "lon": 35.2061,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 36000,
+    "year": 2019
+   },
+   "wikidata": "Q5776"
+  },
+  {
+   "id": "jericho",
+   "name": "Иерихон",
+   "country": "ps",
+   "lat": 31.8561,
+   "lon": 35.4631,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 23220,
+    "year": 2016
+   },
+   "wikidata": "Q5687"
+  },
+  {
+   "id": "lisbon",
+   "name": "Лиссабон",
+   "country": "pt",
+   "lat": 38.708,
+   "lon": -9.139,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 545796,
+    "year": 2021
+   },
+   "wikidata": "Q597"
+  },
+  {
+   "id": "porto",
+   "name": "Порту",
+   "country": "pt",
+   "lat": 41.15,
+   "lon": -8.6108,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 273476,
+    "year": 2025
+   },
+   "wikidata": "Q36433"
+  },
+  {
+   "id": "fatima",
+   "name": "Фатима",
+   "country": "pt",
+   "lat": 39.6256,
+   "lon": -8.6658,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 13212,
+    "year": 2021
+   },
+   "wikidata": "Q191133"
+  },
+  {
+   "id": "funchal",
+   "name": "Фуншал",
+   "country": "pt",
+   "lat": 32.65,
+   "lon": -16.9167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 113443,
+    "year": 2025
+   },
+   "wikidata": "Q25444"
+  },
+  {
+   "id": "ngerulmud",
+   "name": "Нгерулмуд",
+   "country": "pw",
+   "lat": 7.5006,
+   "lon": 134.6242,
+   "rank": 3,
+   "capital": true,
+   "wikidata": "Q515229"
+  },
+  {
+   "id": "asuncion",
+   "name": "Асунсьон",
+   "country": "py",
+   "lat": -25.28,
+   "lon": -57.6344,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 462241,
+    "year": 2022
+   },
+   "wikidata": "Q2933"
+  },
+  {
+   "id": "doha",
+   "name": "Доха",
+   "country": "qa",
+   "lat": 25.2861,
+   "lon": 51.5294,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1186023,
+    "year": 2020
+   },
+   "wikidata": "Q3861"
+  },
+  {
+   "id": "bucharest",
+   "name": "Бухарест",
+   "country": "ro",
+   "lat": 44.4134,
+   "lon": 26.0978,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1716961,
+    "year": 2021
+   },
+   "wikidata": "Q19660"
+  },
+  {
+   "id": "brasov",
+   "name": "Брашов",
+   "country": "ro",
+   "lat": 45.6522,
+   "lon": 25.6106,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 237589,
+    "year": 2021
+   },
+   "wikidata": "Q82174"
+  },
+  {
+   "id": "belgrade",
+   "name": "Белград",
+   "country": "rs",
+   "lat": 44.8178,
+   "lon": 20.4569,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1197714,
+    "year": 2022
+   },
+   "wikidata": "Q3711"
+  },
+  {
+   "id": "moscow",
+   "name": "Москва",
+   "country": "ru",
+   "lat": 55.7506,
+   "lon": 37.6175,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 13274285,
+    "year": 2025
+   },
+   "wikidata": "Q649"
+  },
+  {
+   "id": "novosibirsk",
+   "name": "Новосибирск",
+   "country": "ru",
+   "lat": 55.0333,
+   "lon": 82.9167,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 1637266,
+    "year": 2025
+   },
+   "wikidata": "Q883"
+  },
+  {
+   "id": "yakutsk",
+   "name": "Якутск",
+   "country": "ru",
+   "lat": 62.0272,
+   "lon": 129.7319,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 311760,
+    "year": 2018
+   },
+   "wikidata": "Q6610"
+  },
+  {
+   "id": "vladivostok",
+   "name": "Владивосток",
+   "country": "ru",
+   "lat": 43.115,
+   "lon": 131.8853,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 591628,
+    "year": 2024
+   },
+   "wikidata": "Q959"
+  },
+  {
+   "id": "saint-petersburg",
+   "name": "Санкт-Петербург",
+   "country": "ru",
+   "lat": 59.95,
+   "lon": 30.3167,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 5652922,
+    "year": 2025
+   },
+   "wikidata": "Q656"
+  },
+  {
+   "id": "kazan",
+   "name": "Казань",
+   "country": "ru",
+   "lat": 55.7908,
+   "lon": 49.1144,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1329825,
+    "year": 2025
+   },
+   "wikidata": "Q900"
+  },
+  {
+   "id": "yekaterinburg",
+   "name": "Екатеринбург",
+   "country": "ru",
+   "lat": 56.8356,
+   "lon": 60.6128,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1468833,
+    "year": 2018
+   },
+   "wikidata": "Q887"
+  },
+  {
+   "id": "volgograd",
+   "name": "Волгоград",
+   "country": "ru",
+   "lat": 48.7086,
+   "lon": 44.5147,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1012219,
+    "year": 2025
+   },
+   "wikidata": "Q914"
+  },
+  {
+   "id": "murmansk",
+   "name": "Мурманск",
+   "country": "ru",
+   "lat": 68.9667,
+   "lon": 33.0833,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 264339,
+    "year": 2025
+   },
+   "wikidata": "Q1763"
+  },
+  {
+   "id": "irkutsk",
+   "name": "Иркутск",
+   "country": "ru",
+   "lat": 52.2892,
+   "lon": 104.28,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 605708,
+    "year": 2025
+   },
+   "wikidata": "Q6576"
+  },
+  {
+   "id": "norilsk",
+   "name": "Норильск",
+   "country": "ru",
+   "lat": 69.3333,
+   "lon": 88.2167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 175773,
+    "year": 2025
+   },
+   "wikidata": "Q175517"
+  },
+  {
+   "id": "kaliningrad",
+   "name": "Калининград",
+   "country": "ru",
+   "lat": 54.7167,
+   "lon": 20.5,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 488690,
+    "year": 2025
+   },
+   "wikidata": "Q1829"
+  },
+  {
+   "id": "sochi",
+   "name": "Сочи",
+   "country": "ru",
+   "lat": 43.5853,
+   "lon": 39.7203,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 445149,
+    "year": 2025
+   },
+   "wikidata": "Q39420"
+  },
+  {
+   "id": "nizhny-novgorod",
+   "name": "Нижний Новгород",
+   "country": "ru",
+   "lat": 56.3269,
+   "lon": 44.0075,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1198245,
+    "year": 2025
+   },
+   "wikidata": "Q891"
+  },
+  {
+   "id": "arkhangelsk",
+   "name": "Архангельск",
+   "country": "ru",
+   "lat": 64.5431,
+   "lon": 40.5375,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 294914,
+    "year": 2025
+   },
+   "wikidata": "Q1851"
+  },
+  {
+   "id": "veliky-novgorod",
+   "name": "Великий Новгород",
+   "country": "ru",
+   "lat": 58.521,
+   "lon": 31.2758,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 222669,
+    "year": 2025
+   },
+   "wikidata": "Q2235"
+  },
+  {
+   "id": "suzdal",
+   "name": "Суздаль",
+   "country": "ru",
+   "lat": 56.4211,
+   "lon": 40.4489,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 8751,
+    "year": 2025
+   },
+   "wikidata": "Q15757"
+  },
+  {
+   "id": "derbent",
+   "name": "Дербент",
+   "country": "ru",
+   "lat": 42.0578,
+   "lon": 48.2889,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 128141,
+    "year": 2025
+   },
+   "wikidata": "Q131416"
+  },
+  {
+   "id": "sevastopol",
+   "name": "Севастополь",
+   "country": "ru",
+   "lat": 44.605,
+   "lon": 33.5225,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 485386,
+    "year": 2022
+   },
+   "wikidata": "Q7525"
+  },
+  {
+   "id": "yalta",
+   "name": "Ялта",
+   "country": "ru",
+   "lat": 44.4994,
+   "lon": 34.1553,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 72013,
+    "year": 2025
+   },
+   "wikidata": "Q128499"
+  },
+  {
+   "id": "rostov-on-don",
+   "name": "Ростов-на-Дону",
+   "country": "ru",
+   "lat": 47.2225,
+   "lon": 39.71,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1143123,
+    "year": 2025
+   },
+   "wikidata": "Q908"
+  },
+  {
+   "id": "samara",
+   "name": "Самара",
+   "country": "ru",
+   "lat": 53.1833,
+   "lon": 50.1167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1154223,
+    "year": 2025
+   },
+   "wikidata": "Q894"
+  },
+  {
+   "id": "kigali",
+   "name": "Кигали",
+   "country": "rw",
+   "lat": -1.9525,
+   "lon": 30.115,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1745555,
+    "year": 2022
+   },
+   "wikidata": "Q3859"
+  },
+  {
+   "id": "riyadh",
+   "name": "Эр-Рияд",
+   "country": "sa",
+   "lat": 24.6383,
+   "lon": 46.715,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 7009100,
+    "year": 2022
+   },
+   "wikidata": "Q3692"
+  },
+  {
+   "id": "mecca",
+   "name": "Мекка",
+   "country": "sa",
+   "lat": 21.4225,
+   "lon": 39.8261,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2427924,
+    "year": 2022
+   },
+   "wikidata": "Q5806"
+  },
+  {
+   "id": "medina",
+   "name": "Медина",
+   "country": "sa",
+   "lat": 24.47,
+   "lon": 39.61,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1411599,
+    "year": 2022
+   },
+   "wikidata": "Q35484"
+  },
+  {
+   "id": "jeddah",
+   "name": "Джидда",
+   "country": "sa",
+   "lat": 21.5292,
+   "lon": 39.1611,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 4697000,
+    "year": 2021
+   },
+   "wikidata": "Q374365"
+  },
+  {
+   "id": "honiara",
+   "name": "Хониара",
+   "country": "sb",
+   "lat": -9.4333,
+   "lon": 159.95,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 84520,
+    "year": 2017
+   },
+   "wikidata": "Q40921"
+  },
+  {
+   "id": "victoria",
+   "name": "Виктория",
+   "country": "sc",
+   "lat": -4.6236,
+   "lon": 55.4544,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 24701,
+    "year": 2014
+   },
+   "wikidata": "Q3940"
+  },
+  {
+   "id": "khartoum",
+   "name": "Хартум",
+   "country": "sd",
+   "lat": 15.6031,
+   "lon": 32.5265,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 5345000,
+    "year": 2018
+   },
+   "wikidata": "Q1963"
+  },
+  {
+   "id": "port-sudan",
+   "name": "Порт-Судан",
+   "country": "sd",
+   "lat": 19.6158,
+   "lon": 37.2164,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 579942,
+    "year": 2010
+   },
+   "wikidata": "Q208718"
+  },
+  {
+   "id": "stockholm",
+   "name": "Стокгольм",
+   "country": "se",
+   "lat": 59.3294,
+   "lon": 18.0686,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 984748,
+    "year": 2022
+   },
+   "wikidata": "Q1754"
+  },
+  {
+   "id": "gothenburg",
+   "name": "Гётеборг",
+   "country": "se",
+   "lat": 57.7075,
+   "lon": 11.9675,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 684932,
+    "year": 2025
+   },
+   "wikidata": "Q25287"
+  },
+  {
+   "id": "uppsala",
+   "name": "Уппсала",
+   "country": "se",
+   "lat": 59.8498,
+   "lon": 17.6389,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 181881,
+    "year": 2025
+   },
+   "wikidata": "Q25286"
+  },
+  {
+   "id": "kiruna",
+   "name": "Кируна",
+   "country": "se",
+   "lat": 67.8489,
+   "lon": 20.3028,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 17384,
+    "year": 2025
+   },
+   "wikidata": "Q83232"
+  },
+  {
+   "id": "singapore",
+   "name": "Сингапур",
+   "country": "sg",
+   "lat": 1.3,
+   "lon": 103.8,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 5866139,
+    "year": 2021
+   },
+   "wikidata": "Q334"
+  },
+  {
+   "id": "ljubljana",
+   "name": "Любляна",
+   "country": "si",
+   "lat": 46.0514,
+   "lon": 14.5061,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 284293,
+    "year": 2022
+   },
+   "wikidata": "Q437"
+  },
+  {
+   "id": "bratislava",
+   "name": "Братислава",
+   "country": "sk",
+   "lat": 48.1517,
+   "lon": 17.1093,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 480902,
+    "year": 2025
+   },
+   "wikidata": "Q1780"
+  },
+  {
+   "id": "freetown",
+   "name": "Фритаун",
+   "country": "sl",
+   "lat": 8.4872,
+   "lon": -13.2356,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1055964,
+    "year": 2015
+   },
+   "wikidata": "Q3780"
+  },
+  {
+   "id": "city-of-san-marino",
+   "name": "Сан-Марино",
+   "country": "sm",
+   "lat": 43.932,
+   "lon": 12.4484,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 3997,
+    "year": 2020
+   },
+   "wikidata": "Q1848"
+  },
+  {
+   "id": "dakar",
+   "name": "Дакар",
+   "country": "sn",
+   "lat": 14.6726,
+   "lon": -17.432,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 1438725,
+    "year": 2021
+   },
+   "wikidata": "Q3718"
+  },
+  {
+   "id": "mogadishu",
+   "name": "Могадишо",
+   "country": "so",
+   "lat": 2.0392,
+   "lon": 45.3419,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2330708,
+    "year": 2019
+   },
+   "wikidata": "Q2449"
+  },
+  {
+   "id": "hargeisa",
+   "name": "Харгейса",
+   "country": "sol",
+   "lat": 9.5656,
+   "lon": 44.0606,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 1227620,
+    "year": 2025
+   },
+   "wikidata": "Q168652"
+  },
+  {
+   "id": "paramaribo",
+   "name": "Парамарибо",
+   "country": "sr",
+   "lat": 5.8667,
+   "lon": -55.1667,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 223757,
+    "year": 2019
+   },
+   "wikidata": "Q3001"
+  },
+  {
+   "id": "juba",
+   "name": "Джуба",
+   "country": "ss",
+   "lat": 4.8539,
+   "lon": 31.5825,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 500088,
+    "year": 2025
+   },
+   "wikidata": "Q1947"
+  },
+  {
+   "id": "sao-tome",
+   "name": "Сан-Томе",
+   "country": "st",
+   "lat": 0.3375,
+   "lon": 6.7283,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 71868,
+    "year": 2015
+   },
+   "wikidata": "Q3932"
+  },
+  {
+   "id": "san-salvador",
+   "name": "Сан-Сальвадор",
+   "country": "sv",
+   "lat": 13.6976,
+   "lon": -89.1912,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 330543,
+    "year": 2024
+   },
+   "wikidata": "Q3110"
+  },
+  {
+   "id": "damascus",
+   "name": "Дамаск",
+   "country": "sy",
+   "lat": 33.5131,
+   "lon": 36.2919,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2685360,
+    "year": 2024
+   },
+   "wikidata": "Q3766"
+  },
+  {
+   "id": "aleppo",
+   "name": "Халеб (Алеппо)",
+   "country": "sy",
+   "lat": 36.2,
+   "lon": 37.16,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 2003671,
+    "year": 2021
+   },
+   "wikidata": "Q41183"
+  },
+  {
+   "id": "palmyra",
+   "name": "Тадмор (Пальмира)",
+   "country": "sy",
+   "lat": 34.56,
+   "lon": 38.2672,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 51323,
+    "year": 2004
+   },
+   "wikidata": "Q938457"
+  },
+  {
+   "id": "mbabane",
+   "name": "Мбабане",
+   "country": "sz",
+   "lat": -26.3167,
+   "lon": 31.1333,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 76218,
+    "year": 2025
+   },
+   "wikidata": "Q3904"
+  },
+  {
+   "id": "lobamba",
+   "name": "Лобамба",
+   "country": "sz",
+   "lat": -26.4465,
+   "lon": 31.2064,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 114585,
+    "year": 2025
+   },
+   "wikidata": "Q101418"
+  },
+  {
+   "id": "ndjamena",
+   "name": "Нджамена",
+   "country": "td",
+   "lat": 12.11,
+   "lon": 15.05,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1092066,
+    "year": 2012
+   },
+   "wikidata": "Q3659"
+  },
+  {
+   "id": "lome",
+   "name": "Ломе",
+   "country": "tg",
+   "lat": 6.13,
+   "lon": 1.2158,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 2188376,
+    "year": 2023
+   },
+   "wikidata": "Q3792"
+  },
+  {
+   "id": "bangkok",
+   "name": "Бангкок",
+   "country": "th",
+   "lat": 13.75,
+   "lon": 100.5167,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 5676648,
+    "year": 2018
+   },
+   "wikidata": "Q1861"
+  },
+  {
+   "id": "chiang-mai",
+   "name": "Чиангмай",
+   "country": "th",
+   "lat": 18.7889,
+   "lon": 98.9833,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1198000,
+    "year": 2022
+   },
+   "wikidata": "Q52028"
+  },
+  {
+   "id": "phra-nakhon-si-ayutthaya",
+   "name": "Аюттхая",
+   "country": "th",
+   "lat": 14.3594,
+   "lon": 100.5761,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 52940,
+    "year": 2015
+   },
+   "wikidata": "Q203370"
+  },
+  {
+   "id": "dushanbe",
+   "name": "Душанбе",
+   "country": "tj",
+   "lat": 38.5731,
+   "lon": 68.7864,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1201800,
+    "year": 2022
+   },
+   "wikidata": "Q9365"
+  },
+  {
+   "id": "khujand",
+   "name": "Худжанд",
+   "country": "tj",
+   "lat": 40.2794,
+   "lon": 69.6319,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 198700,
+    "year": 2022
+   },
+   "wikidata": "Q373808"
+  },
+  {
+   "id": "panjakent",
+   "name": "Пенджикент",
+   "country": "tj",
+   "lat": 39.5031,
+   "lon": 67.615,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 43800,
+    "year": 2022
+   },
+   "wikidata": "Q630805"
+  },
+  {
+   "id": "khorog",
+   "name": "Хорог",
+   "country": "tj",
+   "lat": 37.4917,
+   "lon": 71.5575,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 31100,
+    "year": 2022
+   },
+   "wikidata": "Q467501"
+  },
+  {
+   "id": "dili",
+   "name": "Дили",
+   "country": "tl",
+   "lat": -8.5536,
+   "lon": 125.5783,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 222323,
+    "year": 2015
+   },
+   "wikidata": "Q9310"
+  },
+  {
+   "id": "ashgabat",
+   "name": "Ашхабад",
+   "country": "tm",
+   "lat": 37.95,
+   "lon": 58.3833,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1030063,
+    "year": 2022
+   },
+   "wikidata": "Q23438"
+  },
+  {
+   "id": "mary",
+   "name": "Мары",
+   "country": "tm",
+   "lat": 37.6,
+   "lon": 61.8333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 208697,
+    "year": 2024
+   },
+   "wikidata": "Q5713"
+  },
+  {
+   "id": "turkmenbasy",
+   "name": "Туркменбаши",
+   "country": "tm",
+   "lat": 40.0055,
+   "lon": 52.9933,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 91745,
+    "year": 2022
+   },
+   "wikidata": "Q488987"
+  },
+  {
+   "id": "tunis",
+   "name": "Тунис",
+   "country": "tn",
+   "lat": 36.8008,
+   "lon": 10.18,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 602560,
+    "year": 2022
+   },
+   "wikidata": "Q3572"
+  },
+  {
+   "id": "kairouan",
+   "name": "Кайруан",
+   "country": "tn",
+   "lat": 35.6833,
+   "lon": 10.1,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 186653,
+    "year": 2014
+   },
+   "wikidata": "Q179570"
+  },
+  {
+   "id": "nukualofa",
+   "name": "Нукуалофа",
+   "country": "to",
+   "lat": -21.1343,
+   "lon": -175.2018,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 23221,
+    "year": 2016
+   },
+   "wikidata": "Q38834"
+  },
+  {
+   "id": "ankara",
+   "name": "Анкара",
+   "country": "tr",
+   "lat": 39.9358,
+   "lon": 32.8387,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 5803482,
+    "year": 2023
+   },
+   "wikidata": "Q3640"
+  },
+  {
+   "id": "istanbul",
+   "name": "Стамбул",
+   "country": "tr",
+   "lat": 41.01,
+   "lon": 28.9603,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 15655924,
+    "year": 2023
+   },
+   "wikidata": "Q406"
+  },
+  {
+   "id": "antalya",
+   "name": "Анталья",
+   "country": "tr",
+   "lat": 36.9081,
+   "lon": 30.6956,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2426356,
+    "year": 2018
+   },
+   "wikidata": "Q6487"
+  },
+  {
+   "id": "izmir",
+   "name": "Измир",
+   "country": "tr",
+   "lat": 38.4127,
+   "lon": 27.1384,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 4493242,
+    "year": 2024
+   },
+   "wikidata": "Q35997"
+  },
+  {
+   "id": "trabzon",
+   "name": "Трабзон",
+   "country": "tr",
+   "lat": 41.005,
+   "lon": 39.7225,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 824352,
+    "year": 2023
+   },
+   "wikidata": "Q45301"
+  },
+  {
+   "id": "konya",
+   "name": "Конья",
+   "country": "tr",
+   "lat": 37.8728,
+   "lon": 32.4921,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 2232374,
+    "year": 2019
+   },
+   "wikidata": "Q79857"
+  },
+  {
+   "id": "urfa",
+   "name": "Шанлыурфа",
+   "country": "tr",
+   "lat": 37.1583,
+   "lon": 38.7917,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1985753,
+    "year": 2017
+   },
+   "wikidata": "Q133118"
+  },
+  {
+   "id": "port-of-spain",
+   "name": "Порт-оф-Спейн",
+   "country": "tt",
+   "lat": 10.6667,
+   "lon": -61.5167,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 49031,
+    "year": 2025
+   },
+   "wikidata": "Q39178"
+  },
+  {
+   "id": "funafuti",
+   "name": "Фунафути",
+   "country": "tv",
+   "lat": -8.5048,
+   "lon": 179.1174,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 6025,
+    "year": 2012
+   },
+   "wikidata": "Q34126"
+  },
+  {
+   "id": "taipei",
+   "name": "Тайбэй",
+   "country": "tw",
+   "lat": 25.0375,
+   "lon": 121.5625,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2429429,
+    "year": 2026
+   },
+   "wikidata": "Q1867"
+  },
+  {
+   "id": "kaohsiung",
+   "name": "Гаосюн",
+   "country": "tw",
+   "lat": 22.615,
+   "lon": 120.2975,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 2713032,
+    "year": 2026
+   },
+   "wikidata": "Q181557"
+  },
+  {
+   "id": "dodoma",
+   "name": "Додома",
+   "country": "tz",
+   "lat": -6.1835,
+   "lon": 35.746,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 213636,
+    "year": 2020
+   },
+   "wikidata": "Q3866"
+  },
+  {
+   "id": "dar-es-salaam",
+   "name": "Дар-эс-Салам",
+   "country": "tz",
+   "lat": -6.8161,
+   "lon": 39.2803,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 4715000,
+    "year": 2016
+   },
+   "wikidata": "Q1960"
+  },
+  {
+   "id": "zanzibar-city",
+   "name": "Занзибар",
+   "country": "tz",
+   "lat": -6.1667,
+   "lon": 39.2,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 709809,
+    "year": 2022
+   },
+   "wikidata": "Q2222874"
+  },
+  {
+   "id": "kyiv",
+   "name": "Киев",
+   "country": "ua",
+   "lat": 50.45,
+   "lon": 30.5236,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 2952301,
+    "year": 2022
+   },
+   "wikidata": "Q1899"
+  },
+  {
+   "id": "kharkiv",
+   "name": "Харьков",
+   "country": "ua",
+   "lat": 49.9925,
+   "lon": 36.2311,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1421125,
+    "year": 2022
+   },
+   "wikidata": "Q42308"
+  },
+  {
+   "id": "odesa",
+   "name": "Одесса",
+   "country": "ua",
+   "lat": 46.4842,
+   "lon": 30.7325,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 1010537,
+    "year": 2022
+   },
+   "wikidata": "Q1874"
+  },
+  {
+   "id": "lviv",
+   "name": "Львов",
+   "country": "ua",
+   "lat": 49.842,
+   "lon": 24.0316,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 717273,
+    "year": 2022
+   },
+   "wikidata": "Q36036"
+  },
+  {
+   "id": "chernobyl",
+   "name": "Чернобыль",
+   "country": "ua",
+   "lat": 51.2667,
+   "lon": 30.2167,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1575,
+    "year": 2022
+   },
+   "wikidata": "Q129677"
+  },
+  {
+   "id": "dnipro",
+   "name": "Днепр",
+   "country": "ua",
+   "lat": 48.4675,
+   "lon": 35.04,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 968502,
+    "year": 2022
+   },
+   "wikidata": "Q48256"
+  },
+  {
+   "id": "kampala",
+   "name": "Кампала",
+   "country": "ug",
+   "lat": 0.3136,
+   "lon": 32.5811,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1797722,
+    "year": 2024
+   },
+   "wikidata": "Q3894"
+  },
+  {
+   "id": "entebbe",
+   "name": "Энтеббе",
+   "country": "ug",
+   "lat": 0.05,
+   "lon": 32.46,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 69958,
+    "year": 2014
+   },
+   "wikidata": "Q211970"
+  },
+  {
+   "id": "washington",
+   "name": "Вашингтон",
+   "country": "us",
+   "lat": 38.895,
+   "lon": -77.0367,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 689545,
+    "year": 2020
+   },
+   "wikidata": "Q61"
+  },
+  {
+   "id": "new-york-city",
+   "name": "Нью-Йорк",
+   "country": "us",
+   "lat": 40.7128,
+   "lon": -74.0061,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 8804190,
+    "year": 2020
+   },
+   "wikidata": "Q60"
+  },
+  {
+   "id": "los-angeles",
+   "name": "Лос-Анджелес",
+   "country": "us",
+   "lat": 34.0522,
+   "lon": -118.2437,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 3898747,
+    "year": 2020
+   },
+   "wikidata": "Q65"
+  },
+  {
+   "id": "chicago",
+   "name": "Чикаго",
+   "country": "us",
+   "lat": 41.8819,
+   "lon": -87.6278,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 2731585,
+    "year": 2025
+   },
+   "wikidata": "Q1297"
+  },
+  {
+   "id": "anchorage",
+   "name": "Анкоридж",
+   "country": "us",
+   "lat": 61.2167,
+   "lon": -149.8936,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 289600,
+    "year": 2024
+   },
+   "wikidata": "Q39450"
+  },
+  {
+   "id": "honolulu",
+   "name": "Гонолулу",
+   "country": "us",
+   "lat": 21.3047,
+   "lon": -157.8572,
+   "rank": 1,
+   "capital": false,
+   "population": {
+    "value": 350964,
+    "year": 2020
+   },
+   "wikidata": "Q18094"
+  },
+  {
+   "id": "san-francisco",
+   "name": "Сан-Франциско",
+   "country": "us",
+   "lat": 37.775,
+   "lon": -122.4194,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 808988,
+    "year": 2023
+   },
+   "wikidata": "Q62"
+  },
+  {
+   "id": "miami",
+   "name": "Майами",
+   "country": "us",
+   "lat": 25.7742,
+   "lon": -80.1936,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 449514,
+    "year": 2022
+   },
+   "wikidata": "Q8652"
+  },
+  {
+   "id": "houston",
+   "name": "Хьюстон",
+   "country": "us",
+   "lat": 29.7628,
+   "lon": -95.3831,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 2304580,
+    "year": 2020
+   },
+   "wikidata": "Q16555"
+  },
+  {
+   "id": "new-orleans",
+   "name": "Новый Орлеан",
+   "country": "us",
+   "lat": 29.9761,
+   "lon": -90.0783,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 383997,
+    "year": 2020
+   },
+   "wikidata": "Q34404"
+  },
+  {
+   "id": "seattle",
+   "name": "Сиэтл",
+   "country": "us",
+   "lat": 47.605,
+   "lon": -122.33,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 737015,
+    "year": 2020
+   },
+   "wikidata": "Q5083"
+  },
+  {
+   "id": "boston",
+   "name": "Бостон",
+   "country": "us",
+   "lat": 42.3603,
+   "lon": -71.0578,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 675647,
+    "year": 2020
+   },
+   "wikidata": "Q100"
+  },
+  {
+   "id": "atlanta",
+   "name": "Атланта",
+   "country": "us",
+   "lat": 33.7544,
+   "lon": -84.3897,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 498715,
+    "year": 2020
+   },
+   "wikidata": "Q23556"
+  },
+  {
+   "id": "las-vegas",
+   "name": "Лас-Вегас",
+   "country": "us",
+   "lat": 36.1672,
+   "lon": -115.1486,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 641903,
+    "year": 2020
+   },
+   "wikidata": "Q23768"
+  },
+  {
+   "id": "philadelphia",
+   "name": "Филадельфия",
+   "country": "us",
+   "lat": 39.9528,
+   "lon": -75.1636,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1603797,
+    "year": 2020
+   },
+   "wikidata": "Q1345"
+  },
+  {
+   "id": "detroit",
+   "name": "Детройт",
+   "country": "us",
+   "lat": 42.3317,
+   "lon": -83.0475,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 639111,
+    "year": 2020
+   },
+   "wikidata": "Q12439"
+  },
+  {
+   "id": "dallas",
+   "name": "Даллас",
+   "country": "us",
+   "lat": 32.7792,
+   "lon": -96.8089,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1304379,
+    "year": 2020
+   },
+   "wikidata": "Q16557"
+  },
+  {
+   "id": "salt-lake-city",
+   "name": "Солт-Лейк-Сити",
+   "country": "us",
+   "lat": 40.75,
+   "lon": -111.8833,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 218428,
+    "year": 2025
+   },
+   "wikidata": "Q23337"
+  },
+  {
+   "id": "memphis",
+   "name": "Мемфис",
+   "country": "us",
+   "lat": 35.1461,
+   "lon": -90.0519,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 633104,
+    "year": 2020
+   },
+   "wikidata": "Q16563"
+  },
+  {
+   "id": "denver",
+   "name": "Денвер",
+   "country": "us",
+   "lat": 39.7392,
+   "lon": -104.9847,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 715522,
+    "year": 2020
+   },
+   "wikidata": "Q16554"
+  },
+  {
+   "id": "montevideo",
+   "name": "Монтевидео",
+   "country": "uy",
+   "lat": -34.9059,
+   "lon": -56.1913,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 1302954,
+    "year": 2023
+   },
+   "wikidata": "Q1335"
+  },
+  {
+   "id": "tashkent",
+   "name": "Ташкент",
+   "country": "uz",
+   "lat": 41.3111,
+   "lon": 69.2797,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2956384,
+    "year": 2023
+   },
+   "wikidata": "Q269"
+  },
+  {
+   "id": "samarkand",
+   "name": "Самарканд",
+   "country": "uz",
+   "lat": 39.6547,
+   "lon": 66.9758,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 546303,
+    "year": 2020
+   },
+   "wikidata": "Q5753"
+  },
+  {
+   "id": "bukhara",
+   "name": "Бухара",
+   "country": "uz",
+   "lat": 39.7747,
+   "lon": 64.4286,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 280187,
+    "year": 2020
+   },
+   "wikidata": "Q5764"
+  },
+  {
+   "id": "khiva",
+   "name": "Хива",
+   "country": "uz",
+   "lat": 41.3814,
+   "lon": 60.3611,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 105300,
+    "year": 2017
+   },
+   "wikidata": "Q486195"
+  },
+  {
+   "id": "nukus",
+   "name": "Нукус",
+   "country": "uz",
+   "lat": 42.4647,
+   "lon": 59.6022,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 319583,
+    "year": 2020
+   },
+   "wikidata": "Q489898"
+  },
+  {
+   "id": "shahrisabz",
+   "name": "Шахрисабз",
+   "country": "uz",
+   "lat": 39.05,
+   "lon": 66.8333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 142700,
+    "year": 2022
+   },
+   "wikidata": "Q569766"
+  },
+  {
+   "id": "kokand",
+   "name": "Коканд",
+   "country": "uz",
+   "lat": 40.5286,
+   "lon": 70.9425,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 252731,
+    "year": 2020
+   },
+   "wikidata": "Q489890"
+  },
+  {
+   "id": "moynaq",
+   "name": "Муйнак",
+   "country": "uz",
+   "lat": 43.7667,
+   "lon": 59.0333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 13500,
+    "year": 2018
+   },
+   "wikidata": "Q750989"
+  },
+  {
+   "id": "termez",
+   "name": "Термез",
+   "country": "uz",
+   "lat": 37.2242,
+   "lon": 67.2783,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 136200,
+    "year": 2014
+   },
+   "wikidata": "Q491879"
+  },
+  {
+   "id": "vatican-city",
+   "name": "Ватикан",
+   "country": "va",
+   "lat": 41.904,
+   "lon": 12.453,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 949,
+    "year": 2024
+   },
+   "wikidata": "Q237"
+  },
+  {
+   "id": "kingstown",
+   "name": "Кингстаун",
+   "country": "vc",
+   "lat": 13.1553,
+   "lon": -61.2274,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 24518,
+    "year": 2025
+   },
+   "wikidata": "Q41474"
+  },
+  {
+   "id": "caracas",
+   "name": "Каракас",
+   "country": "ve",
+   "lat": 10.5061,
+   "lon": -66.9144,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2245744,
+    "year": 2017
+   },
+   "wikidata": "Q1533"
+  },
+  {
+   "id": "hanoi",
+   "name": "Ханой",
+   "country": "vn",
+   "lat": 21.0245,
+   "lon": 105.8412,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 8717600,
+    "year": 2024
+   },
+   "wikidata": "Q1858"
+  },
+  {
+   "id": "ho-chi-minh-city",
+   "name": "Хошимин",
+   "country": "vn",
+   "lat": 10.7756,
+   "lon": 106.7019,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 14002598,
+    "year": 2024
+   },
+   "wikidata": "Q1854"
+  },
+  {
+   "id": "hue",
+   "name": "Хюэ",
+   "country": "vn",
+   "lat": 16.4639,
+   "lon": 107.5867,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1178600,
+    "year": 2024
+   },
+   "wikidata": "Q36399"
+  },
+  {
+   "id": "port-vila",
+   "name": "Порт-Вила",
+   "country": "vu",
+   "lat": -17.7333,
+   "lon": 168.3167,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 49034,
+    "year": 2020
+   },
+   "wikidata": "Q37806"
+  },
+  {
+   "id": "apia",
+   "name": "Апиа",
+   "country": "ws",
+   "lat": -13.8333,
+   "lon": -171.8333,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 37708,
+    "year": 2006
+   },
+   "wikidata": "Q36260"
+  },
+  {
+   "id": "sanaa",
+   "name": "Сана",
+   "country": "ye",
+   "lat": 15.35,
+   "lon": 44.2,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2957000,
+    "year": 2015
+   },
+   "wikidata": "Q2471"
+  },
+  {
+   "id": "aden",
+   "name": "Аден",
+   "country": "ye",
+   "lat": 12.8,
+   "lon": 45.0333,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 1154410,
+    "year": 2025
+   },
+   "wikidata": "Q131694"
+  },
+  {
+   "id": "shibam",
+   "name": "Шибам",
+   "country": "ye",
+   "lat": 15.9269,
+   "lon": 48.6267,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 13316,
+    "year": 2004
+   },
+   "wikidata": "Q192518"
+  },
+  {
+   "id": "cape-town",
+   "name": "Кейптаун",
+   "country": "za",
+   "lat": -33.9253,
+   "lon": 18.4239,
+   "rank": 1,
+   "capital": true,
+   "population": {
+    "value": 3776313,
+    "year": 2021
+   },
+   "wikidata": "Q5465"
+  },
+  {
+   "id": "pretoria",
+   "name": "Претория",
+   "country": "za",
+   "lat": -25.7464,
+   "lon": 28.1881,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 741651,
+    "year": 2011
+   },
+   "wikidata": "Q3926"
+  },
+  {
+   "id": "bloemfontein",
+   "name": "Блумфонтейн",
+   "country": "za",
+   "lat": -29.1,
+   "lon": 26.2167,
+   "rank": 3,
+   "capital": true,
+   "population": {
+    "value": 256185,
+    "year": 2011
+   },
+   "wikidata": "Q37701"
+  },
+  {
+   "id": "johannesburg",
+   "name": "Йоханнесбург",
+   "country": "za",
+   "lat": -26.2044,
+   "lon": 28.0416,
+   "rank": 2,
+   "capital": false,
+   "population": {
+    "value": 4803262,
+    "year": 2022
+   },
+   "wikidata": "Q34647"
+  },
+  {
+   "id": "durban",
+   "name": "Дурбан",
+   "country": "za",
+   "lat": -29.8583,
+   "lon": 31.025,
+   "rank": 3,
+   "capital": false,
+   "population": {
+    "value": 595061,
+    "year": 2011
+   },
+   "wikidata": "Q5468"
+  },
+  {
+   "id": "lusaka",
+   "name": "Лусака",
+   "country": "zm",
+   "lat": -15.4167,
+   "lon": 28.2833,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2204059,
+    "year": 2022
+   },
+   "wikidata": "Q3881"
+  },
+  {
+   "id": "harare",
+   "name": "Хараре",
+   "country": "zw",
+   "lat": -17.8292,
+   "lon": 31.0522,
+   "rank": 2,
+   "capital": true,
+   "population": {
+    "value": 2150000,
+    "year": 2012
+   },
+   "wikidata": "Q3921"
+  }
+ ]
+}
