@@ -1,4 +1,4 @@
-"""Build site/data/cities.json from content/cities.csv, Wikipedia and Wikidata."""
+"""Build site/data/cities.json from content/cities.csv, Wikipedia, Wikidata and city_overrides.json."""
 
 import csv
 import hashlib
@@ -76,16 +76,24 @@ def slug(title: str) -> str:
 def main() -> None:
     with (ROOT / "content" / "cities.csv").open(encoding="utf-8", newline="") as file:
         rows = list(csv.DictReader(file))
+    # The newest population in Wikidata often belongs to a province or an agglomeration, not to the city.
+    overrides = json.loads((ROOT / "tools" / "city_overrides.json").read_text(encoding="utf-8"))
     items = find_items([row["nameEn"] for row in rows])
-    facts = query_wikidata(sorted(set(items.values())))
     slugs = Counter(slug(row["nameEn"]) for row in rows)
+    qids = {}
+    for row in rows:
+        row["id"] = slug(row["nameEn"])
+        if slugs[row["id"]] > 1:
+            row["id"] += "-" + row["country"]
+        qids[row["id"]] = overrides.get(row["id"], {}).get("wikidata", items[row["nameEn"]])
+    if unknown := overrides.keys() - qids.keys():
+        raise SystemExit(f"city_overrides.json: unknown cities {sorted(unknown)}")
+    facts = query_wikidata(sorted(set(qids.values())))
 
     cities = []
     for row in rows:
-        id_ = slug(row["nameEn"])
-        if slugs[id_] > 1:
-            id_ += "-" + row["country"]
-        qid = items[row["nameEn"]]
+        id_ = row["id"]
+        qid = qids[id_]
         points = sorted(fact["point"] for fact in facts[qid] if "point" in fact)
         if not points:
             raise SystemExit(f"{id_}: no coordinates in {qid}")
@@ -94,7 +102,8 @@ def main() -> None:
             "id": id_, "name": row["name"], "country": row["country"], "lat": lat, "lon": lon,
             "rank": int(row["rank"]), "capital": row["capital"] == "true",
         }  # fmt: skip
-        if population := latest([fact for fact in facts[qid] if "value" in fact]):
+        population = overrides.get(id_, {}).get("population") or latest([f for f in facts[qid] if "value" in f])
+        if population:
             city["population"] = population
         cities.append(city | {"wikidata": qid})
 
