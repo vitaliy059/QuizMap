@@ -11,6 +11,7 @@
  * @property {Stat} [population]
  * @property {Stat} [gdpPerCapita]
  * @property {string} [wikidata]
+ * @property {{ name: string, wikidata?: string }} [anthem] wikidata only if there is a Russian article
  *
  * @typedef {object} City
  * @property {string} id
@@ -22,16 +23,19 @@
  * @property {boolean} capital
  * @property {Stat} [population]
  * @property {string} [wikidata]
+ * @property {string} [image] file name on Wikimedia Commons
  *
  * @typedef {{ country: Country, city?: City }} Place something with a card of its own
  * @typedef {{ text: string, topic?: string }} Fact
- * @typedef {{ name: string, wiki?: string, note?: string }} Sight wiki is the title of the Russian article
+ * @typedef {{ name: string, wiki?: string, note?: string, image?: string }} Sight wiki is the title of the Russian article,
+ *   image is a file name on Wikimedia Commons
  * @typedef {{ country?: Fact[], cities?: Record<string, Fact[]>, sights?: Sight[], citySights?: Record<string, Sight[]> }} Facts
  * @typedef {{ flag?: string, arms?: string }} Media
+ * @typedef {{ id: string, kind: 'flag' | 'arms', file: string, url: string, license: string, author?: string }} Credit
  */
 
 /** Resolves to null on 404: some files legitimately do not exist. */
-async function fetchJson(path) {
+export async function fetchJson(path) {
   const response = await fetch(path);
   if (response.status === 404) return null;
   if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);

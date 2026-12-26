@@ -1,8 +1,10 @@
 import { loadAtlas, loadFacts } from './data.js';
+import { el } from './dom.js';
 import { createMap } from './map.js';
 import { createSheet } from './sheet.js';
 import { cityCard, countryCard, renderFacts, renderSights } from './card.js';
 import { createSearch } from './search.js';
+import { linkedArticleUrl, photoPageUrl, photoUrl } from './links.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -33,10 +35,9 @@ async function start() {
     // Each card has its own slot, so facts that arrive late for a replaced card go nowhere.
     const details = document.createElement('div');
     $('card-body').replaceChildren(...body, details);
-    // Wikidata redirects to the Russian article, so the data needs no titles.
     const { wikidata } = city ?? country;
     $('card-wiki').hidden = !wikidata;
-    $('card-wiki').href = `https://www.wikidata.org/wiki/Special:GoToLinkedPage/ruwiki/${wikidata}`;
+    $('card-wiki').href = linkedArticleUrl(wikidata);
     sheet.open();
     map.select(hash);
     map.setInsets(sheet.insets());
@@ -67,12 +68,16 @@ async function start() {
     location.hash = '';
   }
 
-  /** Shows the flag or the arms large: quizzes ask about their details. */
+  /** Shows a picture large: quizzes ask about the details of flags and arms, photos are cropped in the card. */
   function openViewer(event) {
-    const image = event.target.closest('.media button')?.firstChild;
-    if (!image) return;
-    $('viewer-image').replaceChildren(image.cloneNode());
-    $('viewer-caption').textContent = image.alt;
+    const button = event.target.closest('.picture');
+    if (!button) return;
+    const { className, src, alt } = button.firstChild;
+    const { file } = button.dataset; // only photos from Wikimedia Commons have it
+    $('viewer-image').replaceChildren(el('img', { className, src: file ? photoUrl(file, 1280) : src, alt: '' }));
+    $('viewer-caption').textContent = alt;
+    $('viewer-source').hidden = !file;
+    if (file) $('viewer-source').href = photoPageUrl(file);
     // An entry of its own with the same anchor, so that "back" closes the picture and keeps the card.
     history.pushState({ viewer: true }, '');
     $('viewer').showModal();
@@ -90,7 +95,7 @@ async function start() {
   addEventListener('resize', () => current && map.setInsets(sheet.insets()));
   $('sheet-close').addEventListener('click', close);
   $('card-body').addEventListener('click', openViewer);
-  $('viewer').addEventListener('click', () => $('viewer').close());
+  $('viewer').addEventListener('click', (event) => event.target !== $('viewer-source') && $('viewer').close());
   addEventListener('popstate', () => $('viewer').close());
   // Closed by a tap or Escape rather than by "back": its history entry has to go as well.
   $('viewer').addEventListener('close', () => history.state?.viewer && history.back());

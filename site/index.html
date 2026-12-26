@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <title>Карта для квизов</title>
-  <meta name="claude:search" content="Интерактивная карта мира на русском языке для подготовки к квизам по географии и истории. Нажатие на страну открывает карточку: столица, валюта, население, ВВП на душу населения, города и интересные факты. На карте отмечены столицы и важные города, у каждого своя карточка. Страну или город можно найти по названию. Похоже на карманный атлас мира или справочник по странам.">
+  <meta name="description" content="Интерактивная карта мира для подготовки к квизам по географии и истории: страны и важные города, флаги и гербы, цифры, достопримечательности и интересные факты.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1a28">
   <link rel="stylesheet" href="css/style.css">
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.2/d3.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
@@ -15,6 +16,8 @@
   <svg id="map" role="img" aria-label="Карта мира"></svg>
 
   <p id="status" role="status">Карта загружается…</p>
+
+  <a id="credits-link" href="credits.html">Источники</a>
 
   <search id="search">
     <input id="search-input" type="search" placeholder="Найти страну или город" aria-label="Найти страну или город"
@@ -42,6 +45,7 @@
     </button>
     <div id="viewer-image"></div>
     <p id="viewer-caption"></p>
+    <a id="viewer-source" target="_blank" rel="noopener">Источник: Wikimedia Commons</a>
   </dialog>
 </body>
 </html>
