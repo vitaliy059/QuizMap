@@ -11,7 +11,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Андорры",
+    "name": "Карл Великий",
     "wikidata": "Q199506"
    },
    "population": {
@@ -34,7 +34,7 @@
     "code": "AED"
    },
    "anthem": {
-    "name": "Гимн Объединённых Арабских Эмиратов",
+    "name": "Процветай, моя страна",
     "wikidata": "Q423807"
    },
    "population": {
@@ -80,7 +80,7 @@
     "code": "XCD"
    },
    "anthem": {
-    "name": "Гимн Антигуа и Барбуды",
+    "name": "Прекрасная Антигуа, мы славим тебя",
     "wikidata": "Q322631"
    },
    "population": {
@@ -104,7 +104,7 @@
     "code": "XCD"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -123,7 +123,7 @@
     "code": "ALL"
    },
    "anthem": {
-    "name": "Гимн Албании",
+    "name": "Гимн флагу",
     "wikidata": "Q168731"
    },
    "population": {
@@ -146,7 +146,7 @@
     "code": "AMD"
    },
    "anthem": {
-    "name": "Гимн Армении",
+    "name": "Наша Родина",
     "wikidata": "Q164259"
    },
    "population": {
@@ -169,7 +169,7 @@
     "code": "AOA"
    },
    "anthem": {
-    "name": "Гимн Анголы",
+    "name": "Вперёд, Ангола!",
     "wikidata": "Q227866"
    },
    "population": {
@@ -216,7 +216,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Гимн Американского Самоа",
+    "name": "Американское Самоа",
     "wikidata": "Q179197"
    },
    "population": {
@@ -239,7 +239,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Австрии",
+    "name": "Край гор и вод, страна потоков",
     "wikidata": "Q126658"
    },
    "population": {
@@ -269,7 +269,7 @@
     "code": "AUD"
    },
    "anthem": {
-    "name": "Гимн Австралии",
+    "name": "Развивайся, прекрасная Австралия",
     "wikidata": "Q170601"
    },
    "population": {
@@ -293,7 +293,7 @@
     "code": "AWG"
    },
    "anthem": {
-    "name": "Гимн Арубы",
+    "name": "Аруба, прекрасная страна",
     "wikidata": "Q716364"
    },
    "population": {
@@ -317,7 +317,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Аландских островов",
+    "name": "Песнь аландцев",
     "wikidata": "Q271052"
    },
    "population": {
@@ -336,7 +336,7 @@
     "code": "AZN"
    },
    "anthem": {
-    "name": "Гимн Азербайджанской Республики",
+    "name": "Марш Азербайджана",
     "wikidata": "Q483968"
    },
    "population": {
@@ -359,7 +359,7 @@
     "code": "BAM"
    },
    "anthem": {
-    "name": "Гимн Боснии и Герцеговины",
+    "name": "Интермеццо",
     "wikidata": "Q188662"
    },
    "population": {
@@ -382,7 +382,7 @@
     "code": "BBD"
    },
    "anthem": {
-    "name": "Гимн Барбадоса",
+    "name": "В достатке и во время нужды",
     "wikidata": "Q505717"
    },
    "population": {
@@ -405,7 +405,7 @@
     "code": "BDT"
    },
    "anthem": {
-    "name": "Гимн Бангладеш",
+    "name": "Моя золотая Бенгалия",
     "wikidata": "Q199739"
    },
    "population": {
@@ -428,7 +428,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Бельгии",
+    "name": "Брабансонна",
     "wikidata": "Q161539"
    },
    "population": {
@@ -451,7 +451,7 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Гимн Буркина-Фасо",
+    "name": "Одна ночь",
     "wikidata": "Q464551"
    },
    "population": {
@@ -474,7 +474,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Болгарии",
+    "name": "Милая Родина",
     "wikidata": "Q182115"
    },
    "population": {
@@ -497,7 +497,7 @@
     "code": "BHD"
    },
    "anthem": {
-    "name": "Гимн Бахрейна",
+    "name": "Наш Бахрейн",
     "wikidata": "Q234655"
    },
    "population": {
@@ -520,7 +520,7 @@
     "code": "BIF"
    },
    "anthem": {
-    "name": "Гимн Бурунди",
+    "name": "Любимое Бурунди",
     "wikidata": "Q326886"
    },
    "population": {
@@ -543,7 +543,7 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Гимн Бенина",
+    "name": "Восход нового дня",
     "wikidata": "Q273110"
    },
    "population": {
@@ -587,7 +587,7 @@
     "code": "BMD"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -610,7 +610,7 @@
     "code": "BND"
    },
    "anthem": {
-    "name": "Гимн Брунея",
+    "name": "Аллах, храни султана",
     "wikidata": "Q491552"
    },
    "population": {
@@ -679,7 +679,7 @@
     "code": "BSD"
    },
    "anthem": {
-    "name": "Гимн Багамских Островов",
+    "name": "Вперёд, Багамы!",
     "wikidata": "Q273204"
    },
    "population": {
@@ -702,7 +702,7 @@
     "code": "BTN"
    },
    "anthem": {
-    "name": "Гимн Бутана",
+    "name": "Королевство дракона-громовержца",
     "wikidata": "Q235441"
    },
    "population": {
@@ -725,7 +725,7 @@
     "code": "BWP"
    },
    "anthem": {
-    "name": "Гимн Ботсваны",
+    "name": "Счастлива будь, славная земля",
     "wikidata": "Q221708"
    },
    "population": {
@@ -748,7 +748,7 @@
     "code": "BYN"
    },
    "anthem": {
-    "name": "Мы, беларусы",
+    "name": "Мы, белорусы",
     "wikidata": "Q166350"
    },
    "population": {
@@ -771,7 +771,7 @@
     "code": "BZD"
    },
    "anthem": {
-    "name": "Гимн Белиза",
+    "name": "Земля свободных",
     "wikidata": "Q336345"
    },
    "population": {
@@ -817,7 +817,7 @@
     "code": "CDF"
    },
    "anthem": {
-    "name": "Гимн Демократической Республики Конго",
+    "name": "Восстаньте, конголезцы",
     "wikidata": "Q222294"
    },
    "population": {
@@ -840,7 +840,7 @@
     "code": "XAF"
    },
    "anthem": {
-    "name": "Гимн Центральноафриканской Республики",
+    "name": "Возрождение",
     "wikidata": "Q467988"
    },
    "population": {
@@ -863,7 +863,7 @@
     "code": "XAF"
    },
    "anthem": {
-    "name": "Гимн Республики Конго"
+    "name": "Конголезка"
    },
    "population": {
     "value": 6484437,
@@ -908,7 +908,7 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Гимн Кот-д’Ивуара"
+    "name": "Песнь Абиджана"
    },
    "population": {
     "value": 32711547,
@@ -931,7 +931,7 @@
     "code": "NZD"
    },
    "anthem": {
-    "name": "Гимн Островов Кука",
+    "name": "Бог — это Истина",
     "wikidata": "Q1147730"
    },
    "population": {
@@ -973,7 +973,7 @@
     "code": "XAF"
    },
    "anthem": {
-    "name": "Гимн Камеруна",
+    "name": "Песнь единения",
     "wikidata": "Q206429"
    },
    "population": {
@@ -996,7 +996,7 @@
     "code": "CNY"
    },
    "anthem": {
-    "name": "Гимн Китая",
+    "name": "Марш добровольцев",
     "wikidata": "Q156136"
    },
    "population": {
@@ -1065,7 +1065,7 @@
     "code": "CUP"
    },
    "anthem": {
-    "name": "Гимн Кубы",
+    "name": "Гимн Баямо",
     "wikidata": "Q237591"
    },
    "population": {
@@ -1088,7 +1088,7 @@
     "code": "CVE"
    },
    "anthem": {
-    "name": "Гимн Кабо-Верде",
+    "name": "Песнь свободы",
     "wikidata": "Q110159"
    },
    "population": {
@@ -1112,7 +1112,7 @@
     "code": "XCG"
    },
    "anthem": {
-    "name": "Himno di Kòrsou"
+    "name": "Гимн Кюрасао"
    },
    "population": {
     "value": 157060,
@@ -1176,7 +1176,7 @@
     "code": "CZK"
    },
    "anthem": {
-    "name": "Гимн Чехии",
+    "name": "Где дом мой?",
     "wikidata": "Q483590"
    },
    "population": {
@@ -1199,7 +1199,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Германии",
+    "name": "Песнь немцев",
     "wikidata": "Q4122341"
    },
    "population": {
@@ -1245,7 +1245,7 @@
     "code": "DKK"
    },
    "anthem": {
-    "name": "Гимн Дании",
+    "name": "Эта прекрасная земля",
     "wikidata": "Q165747"
    },
    "population": {
@@ -1268,7 +1268,7 @@
     "code": "XCD"
    },
    "anthem": {
-    "name": "Гимн Доминики",
+    "name": "Остров красоты, остров блеска",
     "wikidata": "Q684643"
    },
    "population": {
@@ -1291,7 +1291,7 @@
     "code": "DOP"
    },
    "anthem": {
-    "name": "Гимн Доминиканской Республики",
+    "name": "Отважные сыны Кискеи",
     "wikidata": "Q866223"
    },
    "population": {
@@ -1314,7 +1314,7 @@
     "code": "DZD"
    },
    "anthem": {
-    "name": "Гимн Алжира",
+    "name": "Касаман",
     "wikidata": "Q230228"
    },
    "population": {
@@ -1360,7 +1360,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Эстонии",
+    "name": "Отчизна, моё счастье и радость моя",
     "wikidata": "Q166362"
    },
    "population": {
@@ -1383,7 +1383,7 @@
     "code": "EGP"
    },
    "anthem": {
-    "name": "Гимн Египта",
+    "name": "Родина, Родина, Родина",
     "wikidata": "Q171602"
    },
    "population": {
@@ -1420,7 +1420,7 @@
     "code": "ERN"
    },
    "anthem": {
-    "name": "Гимн Эритреи",
+    "name": "Эритрея, Эритрея, Эритрея",
     "wikidata": "Q857605"
    },
    "population": {
@@ -1443,7 +1443,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Испании",
+    "name": "Королевский марш",
     "wikidata": "Q130940"
    },
    "population": {
@@ -1466,7 +1466,7 @@
     "code": "ETB"
    },
    "anthem": {
-    "name": "Вперёд, милая мать Эфиопия",
+    "name": "Вперёд, дорогая мать Эфиопия",
     "wikidata": "Q373510"
    },
    "population": {
@@ -1489,7 +1489,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Финляндии",
+    "name": "Наш край",
     "wikidata": "Q162483"
    },
    "population": {
@@ -1512,7 +1512,7 @@
     "code": "FJD"
    },
    "anthem": {
-    "name": "Гимн Фиджи",
+    "name": "Боже, благослови Фиджи",
     "wikidata": "Q211130"
    },
    "population": {
@@ -1536,7 +1536,7 @@
     "code": "FKP"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -1555,7 +1555,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Гимн Федеративных Штатов Микронезии",
+    "name": "Патриоты Микронезии",
     "wikidata": "Q570327"
    },
    "population": {
@@ -1579,7 +1579,7 @@
     "code": "DKK"
    },
    "anthem": {
-    "name": "Гимн Фарерских островов",
+    "name": "Ты, прекрасная моя земля",
     "wikidata": "Q212973"
    },
    "population": {
@@ -1625,7 +1625,7 @@
     "code": "XAF"
    },
    "anthem": {
-    "name": "Гимн Габона",
+    "name": "Согласие",
     "wikidata": "Q242723"
    },
    "population": {
@@ -1648,7 +1648,7 @@
     "code": "GBP"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -1671,7 +1671,7 @@
     "code": "XCD"
    },
    "anthem": {
-    "name": "Гимн Гренады",
+    "name": "Привет, Гренада",
     "wikidata": "Q752655"
    },
    "population": {
@@ -1694,7 +1694,7 @@
     "code": "GEL"
    },
    "anthem": {
-    "name": "Гимн Грузии",
+    "name": "Тависуплеба",
     "wikidata": "Q200079"
    },
    "population": {
@@ -1718,7 +1718,7 @@
     "code": "GBP"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -1737,7 +1737,7 @@
     "code": "GHS"
    },
    "anthem": {
-    "name": "Гимн Ганы",
+    "name": "Боже, сохрани нашу Родину Гану",
     "wikidata": "Q273260"
    },
    "population": {
@@ -1761,7 +1761,7 @@
     "code": "DKK"
    },
    "anthem": {
-    "name": "Гимн Гренландии",
+    "name": "Наша страна, ставшая такой старой",
     "wikidata": "Q223537"
    },
    "population": {
@@ -1784,7 +1784,7 @@
     "code": "GMD"
    },
    "anthem": {
-    "name": "Гимн Гамбии",
+    "name": "За Гамбию, нашу Родину",
     "wikidata": "Q273244"
    },
    "population": {
@@ -1807,7 +1807,7 @@
     "code": "GNF"
    },
    "anthem": {
-    "name": "Гимн Гвинеи",
+    "name": "Свобода",
     "wikidata": "Q747890"
    },
    "population": {
@@ -1830,7 +1830,7 @@
     "code": "XAF"
    },
    "anthem": {
-    "name": "Гимн Экваториальной Гвинеи",
+    "name": "Идёмте по пути нашего великого счастья",
     "wikidata": "Q837310"
    },
    "population": {
@@ -1877,7 +1877,7 @@
     "code": "GBP"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -1920,7 +1920,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Stand Ye Guamanians",
+    "name": "Встаньте, гуамцы",
     "wikidata": "Q646622"
    },
    "population": {
@@ -1943,7 +1943,7 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Гимн Гвинеи-Бисау",
+    "name": "Это наша возлюбленная Родина",
     "wikidata": "Q752650"
    },
    "population": {
@@ -1966,7 +1966,7 @@
     "code": "GYD"
    },
    "anthem": {
-    "name": "Гимн Гайаны",
+    "name": "Милая земля Гайаны, её рек и равнин",
     "wikidata": "Q858680"
    },
    "population": {
@@ -1989,7 +1989,7 @@
     "code": "HKD"
    },
    "anthem": {
-    "name": "Гимн Китая",
+    "name": "Марш добровольцев",
     "wikidata": "Q156136"
    },
    "population": {
@@ -2042,7 +2042,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Lijepa naša domovino",
+    "name": "Наша прекрасная родина",
     "wikidata": "Q146502"
    },
    "population": {
@@ -2065,7 +2065,7 @@
     "code": "HTG"
    },
    "anthem": {
-    "name": "Гимн Республики Гаити",
+    "name": "Дессалиния",
     "wikidata": "Q214459"
    },
    "population": {
@@ -2111,7 +2111,7 @@
     "code": "IDR"
    },
    "anthem": {
-    "name": "Гимн Индонезии",
+    "name": "Великая Индонезия",
     "wikidata": "Q142260"
    },
    "population": {
@@ -2134,7 +2134,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Ирландии",
+    "name": "Песнь солдата",
     "wikidata": "Q160672"
    },
    "population": {
@@ -2157,7 +2157,7 @@
     "code": "ILS"
    },
    "anthem": {
-    "name": "Гимн Израиля",
+    "name": "Атиква",
     "wikidata": "Q130865"
    },
    "population": {
@@ -2204,7 +2204,7 @@
     "code": "INR"
    },
    "anthem": {
-    "name": "Гимн Индии",
+    "name": "Джанаганамана",
     "wikidata": "Q83099"
    },
    "population": {
@@ -2227,7 +2227,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -2257,7 +2257,7 @@
     "code": "IQD"
    },
    "anthem": {
-    "name": "Гимн Ирака",
+    "name": "Моя Родина",
     "wikidata": "Q217987"
    },
    "population": {
@@ -2303,7 +2303,7 @@
     "code": "ISK"
    },
    "anthem": {
-    "name": "Гимн Исландии",
+    "name": "Бог нашей страны",
     "wikidata": "Q170582"
    },
    "population": {
@@ -2326,7 +2326,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Италии",
+    "name": "Песнь итальянцев",
     "wikidata": "Q187"
    },
    "population": {
@@ -2350,8 +2350,7 @@
     "code": "GBP"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
-    "wikidata": "Q40807"
+    "name": "Прекрасный Джерси"
    },
    "population": {
     "value": 103267,
@@ -2369,7 +2368,7 @@
     "code": "JMD"
    },
    "anthem": {
-    "name": "Гимн Ямайки",
+    "name": "Ямайка, любимая нами земля",
     "wikidata": "Q204643"
    },
    "population": {
@@ -2392,7 +2391,7 @@
     "code": "JOD"
    },
    "anthem": {
-    "name": "Гимн Иордании",
+    "name": "Слава королю Иордании",
     "wikidata": "Q283407"
    },
    "population": {
@@ -2415,7 +2414,7 @@
     "code": "JPY"
    },
    "anthem": {
-    "name": "Гимн Японии",
+    "name": "Кими га ё",
     "wikidata": "Q81534"
    },
    "population": {
@@ -2438,7 +2437,7 @@
     "code": "KES"
    },
    "anthem": {
-    "name": "Гимн Кении",
+    "name": "О, бог всетворящий",
     "wikidata": "Q202635"
    },
    "population": {
@@ -2484,7 +2483,7 @@
     "code": "KHR"
    },
    "anthem": {
-    "name": "Гимн Камбоджи",
+    "name": "Величественное Королевство",
     "wikidata": "Q631618"
    },
    "population": {
@@ -2507,7 +2506,7 @@
     "code": "AUD"
    },
    "anthem": {
-    "name": "Гимн Кирибати",
+    "name": "Встань, Кирибати",
     "wikidata": "Q1045701"
    },
    "population": {
@@ -2530,7 +2529,7 @@
     "code": "KMF"
    },
    "anthem": {
-    "name": "Гимн Комор",
+    "name": "Союз великих островов",
     "wikidata": "Q690008"
    },
    "population": {
@@ -2553,7 +2552,7 @@
     "code": "XCD"
    },
    "anthem": {
-    "name": "Гимн Сент-Китса и Невиса",
+    "name": "О земля красоты!",
     "wikidata": "Q1050025"
    },
    "population": {
@@ -2576,7 +2575,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Республики Косово",
+    "name": "Европа",
     "wikidata": "Q579160"
    },
    "population": {
@@ -2599,7 +2598,7 @@
     "code": "KPW"
    },
    "anthem": {
-    "name": "Гимн Корейской Народно-Демократической Республики",
+    "name": "Гимн КНДР",
     "wikidata": "Q231910"
    },
    "population": {
@@ -2618,7 +2617,7 @@
     "code": "KRW"
    },
    "anthem": {
-    "name": "Гимн Республики Корея",
+    "name": "Эгукка",
     "wikidata": "Q193233"
    },
    "population": {
@@ -2665,7 +2664,7 @@
     "code": "KYD"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -2688,7 +2687,7 @@
     "code": "KZT"
    },
    "anthem": {
-    "name": "Гимн Казахстана",
+    "name": "Менің Қазақстаным («Мой Казахстан»)",
     "wikidata": "Q754928"
    },
    "population": {
@@ -2757,7 +2756,7 @@
     "code": "XCD"
    },
    "anthem": {
-    "name": "Гимн Сент-Люсии",
+    "name": "Сыновья и дочери Сент-Люсии",
     "wikidata": "Q876575"
    },
    "population": {
@@ -2780,7 +2779,7 @@
     "code": "CHF"
    },
    "anthem": {
-    "name": "Гимн Лихтенштейна",
+    "name": "Над молодым Рейном",
     "wikidata": "Q193873"
    },
    "population": {
@@ -2803,7 +2802,7 @@
     "code": "LKR"
    },
    "anthem": {
-    "name": "Гимн Шри-Ланки",
+    "name": "Мать Шри-Ланка",
     "wikidata": "Q745806"
    },
    "population": {
@@ -2826,7 +2825,7 @@
     "code": "LRD"
    },
    "anthem": {
-    "name": "Гимн Либерии",
+    "name": "Вся слава Либерии, слава!",
     "wikidata": "Q324342"
    },
    "population": {
@@ -2849,7 +2848,7 @@
     "code": "LSL"
    },
    "anthem": {
-    "name": "Гимн Лесото",
+    "name": "Лесото, земля отцов наших",
     "wikidata": "Q463986"
    },
    "population": {
@@ -2872,7 +2871,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Литвы",
+    "name": "Национальная песнь",
     "wikidata": "Q43978"
    },
    "population": {
@@ -2895,7 +2894,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Люксембурга",
+    "name": "Наше Отечество",
     "wikidata": "Q202166"
    },
    "population": {
@@ -2918,7 +2917,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Латвии",
+    "name": "Боже, благослови Латвию!",
     "wikidata": "Q156914"
    },
    "population": {
@@ -2941,7 +2940,7 @@
     "code": "LYD"
    },
    "anthem": {
-    "name": "Гимн Ливии",
+    "name": "Ливия, Ливия, Ливия",
     "wikidata": "Q45861"
    },
    "population": {
@@ -2964,7 +2963,7 @@
     "code": "MAD"
    },
    "anthem": {
-    "name": "Гимн Марокко",
+    "name": "Гимн шерифов",
     "wikidata": "Q238826"
    },
    "population": {
@@ -3010,7 +3009,7 @@
     "code": "MDL"
    },
    "anthem": {
-    "name": "Гимн Молдавии",
+    "name": "Наш язык",
     "wikidata": "Q242744"
    },
    "population": {
@@ -3033,7 +3032,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Черногории",
+    "name": "О, светлая зорька мая",
     "wikidata": "Q157999"
    },
    "population": {
@@ -3103,7 +3102,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Гимн Маршалловых Островов",
+    "name": "Маршалловы Острова навсегда",
     "wikidata": "Q858826"
    },
    "population": {
@@ -3126,7 +3125,7 @@
     "code": "MKD"
    },
    "anthem": {
-    "name": "Гимн Республики Македонии",
+    "name": "Сегодня над Македонией",
     "wikidata": "Q185128"
    },
    "population": {
@@ -3149,7 +3148,7 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Гимн Мали",
+    "name": "За Африку и за тебя, Мали",
     "wikidata": "Q243996"
    },
    "population": {
@@ -3172,7 +3171,7 @@
     "code": "MMK"
    },
    "anthem": {
-    "name": "Гимн Мьянмы",
+    "name": "До скончания веков",
     "wikidata": "Q214449"
    },
    "population": {
@@ -3218,7 +3217,7 @@
     "code": "MOP"
    },
    "anthem": {
-    "name": "Гимн Китая",
+    "name": "Марш добровольцев",
     "wikidata": "Q156136"
    },
    "population": {
@@ -3241,7 +3240,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Гимн Северных Марианских островов",
+    "name": "Там, посреди моря",
     "wikidata": "Q1522013"
    },
    "population": {
@@ -3289,7 +3288,7 @@
     "code": "XCD"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -3331,7 +3330,7 @@
     "code": "MUR"
    },
    "anthem": {
-    "name": "Гимн Маврикия"
+    "name": "Родина"
    },
    "population": {
     "value": 1243741,
@@ -3353,7 +3352,7 @@
     "code": "MVR"
    },
    "anthem": {
-    "name": "Гимн Мальдив",
+    "name": "Приветствуем нашу страну",
     "wikidata": "Q660117"
    },
    "population": {
@@ -3376,7 +3375,7 @@
     "code": "MWK"
    },
    "anthem": {
-    "name": "Гимн Малави",
+    "name": "Боже, благослови Малави",
     "wikidata": "Q215077"
    },
    "population": {
@@ -3422,7 +3421,7 @@
     "code": "MYR"
    },
    "anthem": {
-    "name": "Гимн Малайзии",
+    "name": "Моя страна",
     "wikidata": "Q648596"
    },
    "population": {
@@ -3445,7 +3444,7 @@
     "code": "MZN"
    },
    "anthem": {
-    "name": "Гимн Мозамбика",
+    "name": "Любимая Родина",
     "wikidata": "Q682613"
    },
    "population": {
@@ -3468,7 +3467,7 @@
     "code": "NAD"
    },
    "anthem": {
-    "name": "Гимн Намибии",
+    "name": "Намибия, земля храбрых",
     "wikidata": "Q233961"
    },
    "population": {
@@ -3515,7 +3514,7 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "L'Honneur de la Patrie"
+    "name": "Честь Отечества"
    },
    "population": {
     "value": 27917831,
@@ -3538,8 +3537,8 @@
     "code": "AUD"
    },
    "anthem": {
-    "name": "Гимн Австралии",
-    "wikidata": "Q170601"
+    "name": "Придите, благословенные",
+    "wikidata": "Q1209767"
    },
    "population": {
     "value": 2188,
@@ -3557,7 +3556,7 @@
     "code": "NGN"
    },
    "anthem": {
-    "name": "Nigeria, We Hail Thee"
+    "name": "Нигерия, мы приветствуем тебя"
    },
    "population": {
     "value": 237527782,
@@ -3579,7 +3578,7 @@
     "code": "NIO"
    },
    "anthem": {
-    "name": "Гимн Никарагуа",
+    "name": "Приветствуем тебя, Никарагуа",
     "wikidata": "Q745219"
    },
    "population": {
@@ -3602,7 +3601,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Нидерландов",
+    "name": "Вильгельмус",
     "wikidata": "Q131713"
    },
    "population": {
@@ -3625,7 +3624,7 @@
     "code": "NOK"
    },
    "anthem": {
-    "name": "Гимн Норвегии",
+    "name": "Да, мы любим этот край",
     "wikidata": "Q133198"
    },
    "population": {
@@ -3648,7 +3647,7 @@
     "code": "NPR"
    },
    "anthem": {
-    "name": "Гимн Непала",
+    "name": "Мы — тысячи цветов",
     "wikidata": "Q371559"
    },
    "population": {
@@ -3671,7 +3670,7 @@
     "code": "AUD"
    },
    "anthem": {
-    "name": "Гимн Науру",
+    "name": "Науру, родина наша",
     "wikidata": "Q209951"
    },
    "population": {
@@ -3695,7 +3694,7 @@
     "code": "NZD"
    },
    "anthem": {
-    "name": "Гимн Ниуэ",
+    "name": "Господь на небесах",
     "wikidata": "Q179078"
    },
    "population": {
@@ -3714,7 +3713,7 @@
     "code": "NZD"
    },
    "anthem": {
-    "name": "Гимн Новой Зеландии",
+    "name": "Боже, защити Новую Зеландию",
     "wikidata": "Q202137"
    },
    "population": {
@@ -3760,7 +3759,7 @@
     "code": "PAB"
    },
    "anthem": {
-    "name": "Гимн Панамы",
+    "name": "Гимн перешейка",
     "wikidata": "Q753873"
    },
    "population": {
@@ -3807,7 +3806,7 @@
     "code": "XPF"
    },
    "anthem": {
-    "name": "’Ia ora ’o Tahiti Nui"
+    "name": "Да здравствует Таити-Нуи"
    },
    "population": {
     "value": 282465,
@@ -3829,7 +3828,7 @@
     "code": "PGK"
    },
    "anthem": {
-    "name": "Гимн Папуа — Новой Гвинеи",
+    "name": "Встаньте, о сыны!",
     "wikidata": "Q628682"
    },
    "population": {
@@ -3852,7 +3851,7 @@
     "code": "PHP"
    },
    "anthem": {
-    "name": "Гимн Филиппин",
+    "name": "Избранная земля",
     "wikidata": "Q212725"
    },
    "population": {
@@ -3875,7 +3874,7 @@
     "code": "PKR"
    },
    "anthem": {
-    "name": "Гимн Пакистана",
+    "name": "Кауми Тарана",
     "wikidata": "Q213267"
    },
    "population": {
@@ -3898,7 +3897,7 @@
     "code": "PLN"
    },
    "anthem": {
-    "name": "Гимн Польши",
+    "name": "Марш Домбровского",
     "wikidata": "Q482988"
    },
    "population": {
@@ -3942,7 +3941,7 @@
     "code": "NZD"
    },
    "anthem": {
-    "name": "Гимн Островов Питкэрн",
+    "name": "Придите, благословенные",
     "wikidata": "Q1209767"
    },
    "population": {
@@ -3962,7 +3961,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Гимн Пуэрто-Рико",
+    "name": "Пуэрториканка",
     "wikidata": "Q1075941"
    },
    "population": {
@@ -3985,7 +3984,7 @@
     "code": "ILS"
    },
    "anthem": {
-    "name": "Гимн Государства Палестина",
+    "name": "Фидаи",
     "wikidata": "Q845207"
    },
    "population": {
@@ -4017,7 +4016,7 @@
    },
    "wikidata": "Q45",
    "anthem": {
-    "name": "Гимн Португалии",
+    "name": "Португеза",
     "wikidata": "Q161049"
    }
   },
@@ -4054,7 +4053,7 @@
     "code": "PYG"
    },
    "anthem": {
-    "name": "Гимн Парагвая",
+    "name": "Парагвайцы, Республика или смерть!",
     "wikidata": "Q626220"
    },
    "population": {
@@ -4077,7 +4076,7 @@
     "code": "QAR"
    },
    "anthem": {
-    "name": "Гимн Катара",
+    "name": "Мир эмиру",
     "wikidata": "Q309476"
    },
    "population": {
@@ -4100,7 +4099,7 @@
     "code": "RON"
    },
    "anthem": {
-    "name": "Гимн Румынии",
+    "name": "Пробудись, румын!",
     "wikidata": "Q184540"
    },
    "population": {
@@ -4123,7 +4122,7 @@
     "code": "RSD"
    },
    "anthem": {
-    "name": "Гимн Сербии",
+    "name": "Боже праведный",
     "wikidata": "Q185190"
    },
    "population": {
@@ -4169,7 +4168,7 @@
     "code": "RWF"
    },
    "anthem": {
-    "name": "Гимн Руанды",
+    "name": "Прекрасная Руанда",
     "wikidata": "Q503118"
    },
    "population": {
@@ -4192,7 +4191,7 @@
     "code": "SAR"
    },
    "anthem": {
-    "name": "Гимн Саудовской Аравии",
+    "name": "Да здравствует король",
     "wikidata": "Q235316"
    },
    "population": {
@@ -4215,7 +4214,7 @@
     "code": "SBD"
    },
    "anthem": {
-    "name": "Гимн Соломоновых Островов",
+    "name": "Боже, храни наши Соломоновы Острова",
     "wikidata": "Q857953"
    },
    "population": {
@@ -4238,7 +4237,7 @@
     "code": "SCR"
    },
    "anthem": {
-    "name": "Гимн Сейшельских Островов",
+    "name": "Встанем вместе, все сейшельцы",
     "wikidata": "Q849850"
    },
    "population": {
@@ -4261,7 +4260,7 @@
     "code": "SDG"
    },
    "anthem": {
-    "name": "Гимн Судана",
+    "name": "Мы — армия Аллаха, армия Отчизны",
     "wikidata": "Q548242"
    },
    "population": {
@@ -4284,7 +4283,7 @@
     "code": "SEK"
    },
    "anthem": {
-    "name": "Гимн Швеции",
+    "name": "Ты древняя, Ты свободная",
     "wikidata": "Q133261"
    },
    "population": {
@@ -4307,7 +4306,7 @@
     "code": "SGD"
    },
    "anthem": {
-    "name": "Гимн Сингапура",
+    "name": "Вперёд, Сингапур",
     "wikidata": "Q209973"
    },
    "population": {
@@ -4331,7 +4330,7 @@
     "code": "SHP"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -4350,7 +4349,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Словении",
+    "name": "Здравица",
     "wikidata": "Q169215"
    },
    "population": {
@@ -4373,7 +4372,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Словакии",
+    "name": "Над Татрами молнии сверкают",
     "wikidata": "Q166944"
    },
    "population": {
@@ -4396,7 +4395,7 @@
     "code": "SLE"
    },
    "anthem": {
-    "name": "Гимн Сьерра-Леоне",
+    "name": "Превозносим тебя, о царство свободы",
     "wikidata": "Q549704"
    },
    "population": {
@@ -4442,7 +4441,7 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Гимн Сенегала",
+    "name": "Сыграйте на своих кора, ударьте в балафоны",
     "wikidata": "Q336299"
    },
    "population": {
@@ -4465,7 +4464,7 @@
     "code": "SOS"
    },
    "anthem": {
-    "name": "Qolobaa Calankeed",
+    "name": "Хвалите родину",
     "wikidata": "Q4484804"
    },
    "population": {
@@ -4487,7 +4486,7 @@
     "name": "сомалилендский шиллинг"
    },
    "anthem": {
-    "name": "Гимн Сомалиленда",
+    "name": "Живи для мира",
     "wikidata": "Q1133287"
    },
    "population": {
@@ -4552,7 +4551,7 @@
     "code": "STN"
    },
    "anthem": {
-    "name": "Гимн Сан-Томе и Принсипи"
+    "name": "Полная независимость"
    },
    "population": {
     "value": 240254,
@@ -4598,7 +4597,7 @@
     "code": "XCG"
    },
    "anthem": {
-    "name": "O Sweet Saint Martin's Land"
+    "name": "О милая земля Сен-Мартена"
    },
    "population": {
     "value": 43923,
@@ -4620,7 +4619,7 @@
     "code": "SYP"
    },
    "anthem": {
-    "name": "Гимн Сирии",
+    "name": "Во имя славы и Родины",
     "wikidata": "Q309468"
    },
    "population": {
@@ -4643,7 +4642,7 @@
     "code": "SZL"
    },
    "anthem": {
-    "name": "Гимн Свазиленда",
+    "name": "О Господь, дарующий блаженство свати",
     "wikidata": "Q580374"
    },
    "population": {
@@ -4667,7 +4666,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -4729,7 +4728,7 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Гимн Того",
+    "name": "Привет тебе, земля наших предков",
     "wikidata": "Q862755"
    },
    "population": {
@@ -4798,7 +4797,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Гимн Восточного Тимора",
+    "name": "Отечество",
     "wikidata": "Q327746"
    },
    "population": {
@@ -4844,7 +4843,7 @@
     "code": "TND"
    },
    "anthem": {
-    "name": "Гимн Туниса",
+    "name": "Защитники Отечества",
     "wikidata": "Q682679"
    },
    "population": {
@@ -4867,7 +4866,7 @@
     "code": "TOP"
    },
    "anthem": {
-    "name": "Гимн Тонга",
+    "name": "Песня короля островов Тонга",
     "wikidata": "Q755676"
    },
    "population": {
@@ -4913,7 +4912,7 @@
     "code": "TTD"
    },
    "anthem": {
-    "name": "Гимн Тринидада и Тобаго",
+    "name": "Двигаясь от любви к свободе",
     "wikidata": "Q849863"
    },
    "population": {
@@ -4936,7 +4935,7 @@
     "code": "AUD"
    },
    "anthem": {
-    "name": "Гимн Тувалу",
+    "name": "Тувалу для Всевышнего",
     "wikidata": "Q756708"
    },
    "population": {
@@ -4978,7 +4977,7 @@
     "code": "TZS"
    },
    "anthem": {
-    "name": "Гимн Танзании",
+    "name": "Боже, благослови Африку",
     "wikidata": "Q154035"
    },
    "population": {
@@ -5001,7 +5000,7 @@
     "code": "UAH"
    },
    "anthem": {
-    "name": "Ще не вмерла України і слава, і воля",
+    "name": "Ещё не умерла Украины и слава, и воля",
     "wikidata": "Q161744"
    },
    "population": {
@@ -5024,7 +5023,7 @@
     "code": "UGX"
    },
    "anthem": {
-    "name": "Гимн Уганды",
+    "name": "О, Уганда, прекрасная страна",
     "wikidata": "Q110193"
    },
    "population": {
@@ -5070,7 +5069,7 @@
     "code": "UYU"
    },
    "anthem": {
-    "name": "Гимн Уругвая",
+    "name": "Уругвайцы, отчизна либо могила!",
     "wikidata": "Q336306"
    },
    "population": {
@@ -5116,7 +5115,7 @@
     "code": "EUR"
    },
    "anthem": {
-    "name": "Гимн Ватикана",
+    "name": "Понтификальный гимн и марш",
     "wikidata": "Q190226"
    },
    "population": {
@@ -5135,7 +5134,7 @@
     "code": "XCD"
    },
    "anthem": {
-    "name": "Гимн Сент-Винсента и Гренадин",
+    "name": "Сент-Винсент, такая прекрасная земля",
     "wikidata": "Q1064024"
    },
    "population": {
@@ -5158,7 +5157,7 @@
     "code": "VES"
    },
    "anthem": {
-    "name": "Гимн Венесуэлы",
+    "name": "Слава храброму народу",
     "wikidata": "Q208153"
    },
    "population": {
@@ -5182,7 +5181,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Боже, храни Короля",
+    "name": "Боже, храни короля",
     "wikidata": "Q40807"
    },
    "population": {
@@ -5202,7 +5201,7 @@
     "code": "USD"
    },
    "anthem": {
-    "name": "Гимн Американских Виргинских островов",
+    "name": "Марш Виргинских островов",
     "wikidata": "Q1209589"
    },
    "population": {
@@ -5225,7 +5224,7 @@
     "code": "VND"
    },
    "anthem": {
-    "name": "Гимн Вьетнама",
+    "name": "Марш наступающей армии",
     "wikidata": "Q208016"
    },
    "population": {
@@ -5248,7 +5247,7 @@
     "code": "VUV"
    },
    "anthem": {
-    "name": "Yumi Yumi Yumi",
+    "name": "Мы, мы, мы",
     "wikidata": "Q272751"
    },
    "population": {
@@ -5291,7 +5290,7 @@
     "code": "WST"
    },
    "anthem": {
-    "name": "Гимн Самоа",
+    "name": "Флаг свободы",
     "wikidata": "Q1061851"
    },
    "population": {
@@ -5314,7 +5313,7 @@
     "code": "YER"
    },
    "anthem": {
-    "name": "Гимн Йемена",
+    "name": "О мир, повторяй мой гимн!",
     "wikidata": "Q203048"
    },
    "population": {
@@ -5337,7 +5336,7 @@
     "code": "ZAR"
    },
    "anthem": {
-    "name": "Гимн Южно-Африканской Республики",
+    "name": "Боже, благослови Африку / Голос Южной Африки",
     "wikidata": "Q231725"
    },
    "population": {
@@ -5360,7 +5359,7 @@
     "code": "ZMW"
    },
    "anthem": {
-    "name": "Гимн Замбии",
+    "name": "Стой и пой о Замбии, гордой и свободной",
     "wikidata": "Q463375"
    },
    "population": {

@@ -1,8 +1,12 @@
 """Build site/data/countries.json from Natural Earth, Wikidata and the World Bank."""
 
+import hashlib
 import json
+import re
+import time
 import urllib.parse
 from datetime import date
+from itertools import batched
 
 from common import CACHE, DATA, ROOT, fetch, natural_earth_features, write_json
 
@@ -17,6 +21,16 @@ SOVEREIGNS = {
 }  # fmt: skip
 WORLD_BANK_URL = (
     "https://api.worldbank.org/v2/country/all/indicator/%s?format=json&per_page=20000&mrnev=1"
+)
+
+ARTICLES_URL = (
+    "https://ru.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1"
+    "&prop=revisions&rvprop=content&rvslots=main&titles="
+)
+ARTICLE_BATCH = 20  # whole articles: fifty at once would make an answer of several megabytes
+# "National anthem of X" in its many wordings: says nothing that the country name does not.
+GENERIC_ANTHEM = re.compile(
+    r"государственный гимн|национальн(ый гимн|ый марш|ая песня)|^гимн .*республик", re.IGNORECASE
 )
 
 QUERIES = {
@@ -56,7 +70,7 @@ QUERIES = {
                 pq:P585 ?date; wikibase:rank ?rank.
           FILTER(?rank != wikibase:DeprecatedRank)
         }""",
-    # The few anthems without a Russian label have their original title in the English one.
+    # The label is the last resort, for anthems without a Russian article; see anthem_names.
     "anthems": """
         SELECT ?item ?name ?rank ?anthem ?article WHERE {
           VALUES ?item { %s }
@@ -80,6 +94,44 @@ def query_wikidata(name: str, qids: list[str]) -> dict[str, list[dict]]:
         row = {key: cell["value"].rsplit("/entity/", 1)[-1] for key, cell in binding.items()}
         grouped.setdefault(row["item"], []).append(row)
     return grouped
+
+
+def article_title(row: dict) -> str:
+    return urllib.parse.unquote(row["article"].rsplit("/", 1)[-1]).replace("_", " ")
+
+
+def anthem_names(titles: list[str]) -> dict[str, str]:
+    """The anthem's own name by article title.
+
+    Nearly all the articles are called "Гимн <страны>"; the name itself is in the infobox.
+    """
+    names = {}
+    for batch in batched(titles, ARTICLE_BATCH):
+        url = ARTICLES_URL + urllib.parse.quote("|".join(batch))
+        cache_name = f"wikidata_anthem_articles_{hashlib.sha1(url.encode()).hexdigest()[:12]}.json"
+        if not (CACHE / cache_name).exists():
+            time.sleep(1)
+        query = json.loads(fetch(url, cache_name))["query"]
+        moved = {r["from"]: r["to"] for key in ("normalized", "redirects") for r in query.get(key, [])}
+        pages = {page["title"]: page["revisions"][0]["slots"]["main"]["content"] for page in query["pages"]}
+        for title in batch:
+            target = title
+            while target in moved:
+                target = moved[target]
+            names[title] = infobox_name(pages[target]) or re.sub(r" \(.*\)$", "", target)
+    return names
+
+
+def infobox_name(text: str) -> str | None:
+    # Some infoboxes have the original and the translation swapped, hence the second field and the Cyrillic test.
+    for field in ("русское название", "название"):
+        if match := re.search(rf"^\s*\|\s*{field}\s*=(.*)$", text, re.MULTILINE):
+            # Originals come in language templates; what follows <br> is a variant of the name.
+            name = re.sub(r"<!--.*?-->|\{\{.*?\}\}|''+", "", match[1]).split("<br")[0]
+            name = " ".join(name.split()).strip("«» ")
+            if re.search("[а-яё]", name) and not GENERIC_ANTHEM.search(name):
+                return name
+    return None
 
 
 def best_ranked(rows: list[dict]) -> list[dict]:
@@ -111,6 +163,10 @@ def main() -> None:
         id_: overrides.get(id_, {}).get("wikidata", props["WIKIDATAID"]) for id_, props in features.items()
     }
     wikidata = {name: query_wikidata(name, sorted(qids.values())) for name in QUERIES}
+    anthem_rows = [row for rows in wikidata["anthems"].values() for row in rows if "article" in row]
+    anthem_titles = anthem_names(sorted({article_title(row) for row in anthem_rows}))
+    for row in anthem_rows:
+        row["name"] = anthem_titles[article_title(row)]
     world_bank_gdp = query_world_bank("NY.GDP.PCAP.CD")
     world_bank_population = query_world_bank("SP.POP.TOTL")
 
