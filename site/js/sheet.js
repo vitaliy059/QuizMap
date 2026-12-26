@@ -1,4 +1,4 @@
-const DRAG_THRESHOLD = 6; // px
+const DRAG_THRESHOLD = 10; // px, about the slop phones allow in a tap
 const FLING_SPEED = 0.5; // px/ms
 const STATES = ['full', 'half', 'closed']; // from top to bottom
 
@@ -12,6 +12,7 @@ const isWide = matchMedia('(min-width: 800px)');
  */
 export function createSheet(sheet, { header, body, onClose }) {
   let gesture = null;
+  let dragged = false; // the last press moved the sheet
 
   function setState(state) {
     sheet.dataset.state = state;
@@ -24,7 +25,8 @@ export function createSheet(sheet, { header, body, onClose }) {
     || (body.scrollTop <= 0 && dy > 0);
 
   sheet.addEventListener('pointerdown', (event) => {
-    if (header.contains(event.target) && event.target.closest('a, button')) return;
+    dragged = false;
+    if (header.contains(event.target) && event.target.closest('button')) return;
     // A mouse drag over the text should select it, so the mouse only grabs the header.
     if (isWide.matches || !event.isPrimary || (event.pointerType === 'mouse' && !header.contains(event.target))) return;
     gesture = { startY: event.clientY, target: event.target, dragging: false, speed: 0, lastY: event.clientY, lastTime: event.timeStamp };
@@ -56,6 +58,7 @@ export function createSheet(sheet, { header, body, onClose }) {
       const offset = sheet.getBoundingClientRect().top - sheet.offsetTop;
       const { speed } = gesture;
       sheet.classList.remove('dragging');
+      dragged = true;
       const state = pickState(offset, speed);
       sheet.style.transform = '';
       if (state === 'closed') onClose();
@@ -65,6 +68,13 @@ export function createSheet(sheet, { header, body, onClose }) {
   }
   addEventListener('pointerup', endGesture);
   addEventListener('pointercancel', endGesture);
+
+  // A drag that began on a link or the flag is not a tap on it. A click with no detail comes from the keyboard.
+  sheet.addEventListener('click', (event) => {
+    if (!dragged || !event.detail) return;
+    event.preventDefault();
+    event.stopPropagation();
+  }, true);
 
   function pickState(offset, speed) {
     const height = sheet.offsetHeight;

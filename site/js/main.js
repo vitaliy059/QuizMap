@@ -28,8 +28,11 @@ async function start() {
       [...places.values()].filter((place) => place.city && place.country === country).map((place) => place.city),
     );
     $('card-name').textContent = title;
+    $('card-name').classList.toggle('long', title.length > 24);
     $('card-subtitle').replaceChildren(...subtitle);
-    $('card-body').replaceChildren(...body);
+    // Each card has its own slot, so facts that arrive late for a replaced card go nowhere.
+    const details = document.createElement('div');
+    $('card-body').replaceChildren(...body, details);
     // Wikidata redirects to the Russian article, so the data needs no titles.
     const { wikidata } = city ?? country;
     $('card-wiki').hidden = !wikidata;
@@ -38,7 +41,7 @@ async function start() {
     map.select(hash);
     map.setInsets(sheet.insets());
     location.hash = hash;
-    showFacts(hash);
+    showFacts(hash, details);
   }
 
   function openAndFly(hash) {
@@ -46,12 +49,11 @@ async function start() {
     map.flyTo(hash);
   }
 
-  async function showFacts(hash) {
+  async function showFacts(hash, details) {
     const { country, city } = places.get(hash);
     const facts = await loadFacts(country.id);
-    // Another card may have been opened while the file was loading.
-    if (!facts || hash !== current) return;
-    $('card-body').append(
+    if (!facts) return;
+    details.append(
       ...renderSights(city ? facts.citySights?.[city.id] : facts.sights),
       ...renderFacts(city ? facts.cities?.[city.id] : facts.country),
     );
@@ -71,12 +73,13 @@ async function start() {
     if (!image) return;
     $('viewer-image').replaceChildren(image.cloneNode());
     $('viewer-caption').textContent = image.alt;
+    // An entry of its own with the same anchor, so that "back" closes the picture and keeps the card.
+    history.pushState({ viewer: true }, '');
     $('viewer').showModal();
   }
 
   /** Links inside the cards are plain anchors and come through here as well. */
   function followHash() {
-    $('viewer').close(); // the card under the picture is about to change
     const hash = location.hash.slice(1);
     if (hash === current) return; // the hash was set by open() or close()
     if (places.has(hash)) openAndFly(hash);
@@ -88,6 +91,9 @@ async function start() {
   $('sheet-close').addEventListener('click', close);
   $('card-body').addEventListener('click', openViewer);
   $('viewer').addEventListener('click', () => $('viewer').close());
+  addEventListener('popstate', () => $('viewer').close());
+  // Closed by a tap or Escape rather than by "back": its history entry has to go as well.
+  $('viewer').addEventListener('close', () => history.state?.viewer && history.back());
   // The viewer closes on Escape by itself, and the card has to stay.
   addEventListener('keydown', (event) => event.key === 'Escape' && current && !$('viewer').open && close());
 

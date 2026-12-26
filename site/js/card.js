@@ -78,8 +78,9 @@ export function countryCard(country, sovereign, media, cities) {
   return { title: name, subtitle: [sovereign ? `${KINDS[kind]} · ${sovereign.name}` : KINDS[kind]], body };
 }
 
-// [[article]] or [[article|the word as it stands in the sentence]]
-const TERM = /\[\[([^[\]|]*[^[\]|\s][^[\]|]*)(?:\|([^[\]|]*[^[\]|\s][^[\]|]*))?\]\]/g;
+// [[article]] or [[article|the word as it stands in the sentence]]; as in wikis, an ending right after
+// the brackets ([[утконос]]а) belongs to the word, otherwise the icon would split it.
+const TERM = /\[\[([^[\]|]*[^[\]|\s][^[\]|]*)(?:\|([^[\]|]*[^[\]|\s][^[\]|]*))?\]\]([а-яё]*)/g;
 
 /** The word and the small icon after it are one link. */
 const wikiLink = (article, word) => el(
@@ -98,8 +99,8 @@ const wikiLink = (article, word) => el(
 function renderText(text) {
   const nodes = [];
   let end = 0;
-  for (const { 0: markup, 1: article, 2: word = article, index } of text.matchAll(TERM)) {
-    nodes.push(text.slice(end, index), wikiLink(article, word));
+  for (const { 0: markup, 1: article, 2: word = article, 3: ending, index } of text.matchAll(TERM)) {
+    nodes.push(text.slice(end, index), wikiLink(article, word + ending));
     end = index + markup.length;
   }
   return [...nodes, text.slice(end)];
@@ -115,20 +116,28 @@ export function renderSights(sights = []) {
     el('h2', {}, 'Достопримечательности'),
     el('ul', { className: 'sights' }, ...sights.map(({ name, wiki, note }) => el('li', {},
       wiki ? wikiLink(wiki, name) : name,
-      ...(note ? [el('small', {}, ` — ${note}`)] : [])))),
+      ...(note ? [el('small', {}, note)] : [])))),
   ];
 }
 
+const TOPICS = ['история', 'география', 'политика', 'символы', 'люди', 'культура', 'наука', 'экономика', 'природа', 'спорт'];
+
 /**
- * Grouped by topic, topics in the order they first appear in the file; facts of cities have no topic.
+ * Grouped by topic in the order of TOPICS, an unknown topic goes last; facts of cities have no topic.
  * @param {import('./data.js').Fact[]} [facts]
  * @returns {Node[]}
  */
 export function renderFacts(facts = []) {
   if (!facts.length) return [];
+  // Not Map.groupBy: phones a few years old do not have it.
+  const groups = new Map(TOPICS.map((topic) => [topic, []]));
+  for (const fact of facts) {
+    if (!groups.has(fact.topic)) groups.set(fact.topic, []);
+    groups.get(fact.topic).push(fact);
+  }
   return [
     el('h2', {}, 'Факты'),
-    ...[...Map.groupBy(facts, (fact) => fact.topic)].flatMap(([topic, group]) => [
+    ...[...groups].filter(([, group]) => group.length).flatMap(([topic, group]) => [
       ...(topic ? [el('h3', {}, topic)] : []),
       el('ul', { className: 'facts' }, ...group.map(({ text }) => el('li', {}, ...renderText(text)))),
     ]),

@@ -128,6 +128,7 @@ button, input { font: inherit; color: inherit; }
   align-items: flex-start;
   gap: 12px;
   padding: 22px 12px 10px 20px;
+  border-bottom: 1px solid var(--rule); /* the text scrolls away under it */
   touch-action: none;
   cursor: grab;
 }
@@ -144,6 +145,8 @@ button, input { font: inherit; color: inherit; }
 }
 #sheet-title { flex: 1; }
 #sheet-title h1 { margin: 0; font-size: 26px; line-height: 1.15; text-wrap: balance; overflow-wrap: break-word; }
+/* Four lines of a large name would push the facts out of the half-open card. */
+#sheet-title .long { font-size: 20px; }
 #sheet-title p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
 #sheet-title a { color: inherit; }
 .close {
@@ -168,9 +171,13 @@ button, input { font: inherit; color: inherit; }
 #card-body {
   flex: 1;
   min-height: 0;
-  padding: 2px 20px 32px; /* the top leaves room for the outline of the flag */
+  padding: 12px 20px 32px;
   overflow-y: auto;
   overscroll-behavior: contain;
+  /* On a desktop the scrollbar appears together with the facts; its place is kept so that nothing shifts. */
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) transparent;
 }
 /* The half-open sheet continues below the screen edge, so it is dragged open rather than scrolled. */
 #sheet[data-state=half] #card-body { overflow: hidden; touch-action: none; }
@@ -185,8 +192,9 @@ button, input { font: inherit; color: inherit; }
 .props { display: grid; grid-template-columns: auto auto; gap: 8px 16px; margin: 0; }
 .props dt { color: var(--muted); font-size: 12px; line-height: 1.3; }
 .props dd { margin: 0; font-size: 15px; line-height: 1.3; overflow-wrap: break-word; }
-#card-body h2 { margin: 24px 0 8px; font-size: 18px; line-height: 1.25; }
-#card-body h3 { margin: 16px 0 4px; color: var(--muted); font-size: 13px; font-weight: 600; line-height: 1.3; }
+#card-body h2 { margin: 28px 0 8px; font-size: 18px; line-height: 1.25; }
+/* Sticky: in twenty facts the topic would be long gone from the screen. The offset cancels the padding of the body. */
+#card-body h3 { position: sticky; top: -12px; margin: 16px 0 0; padding: 6px 0; background: var(--surface); color: var(--accent); font-size: 14px; font-weight: 600; line-height: 1.3; }
 #card-body h3::first-letter { text-transform: uppercase; }
 .cities { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .cities a {
@@ -198,9 +206,9 @@ button, input { font: inherit; color: inherit; }
   text-decoration: none;
 }
 .cities .capital { font-weight: 700; }
-.sights, .facts { margin: 0; padding: 0; list-style: none; overflow-wrap: break-word; }
-.sights li { padding: 4px 0; line-height: 1.4; }
-.sights small { color: var(--muted); font-size: 14px; }
+.sights, .facts { margin: 0; padding: 0; list-style: none; overflow-wrap: break-word; text-wrap: pretty; }
+.sights li { padding: 6px 0; line-height: 1.35; }
+.sights small { display: block; color: var(--muted); font-size: 14px; }
 .facts li { padding: 10px 0; }
 .facts li + li { border-top: 1px solid var(--rule); }
 /* Inline padding widens the tap area without moving the lines apart. */
