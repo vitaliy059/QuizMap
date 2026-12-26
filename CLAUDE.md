@@ -59,6 +59,7 @@ content/cities.csv    # отобранный руками список горо�
 tools/                # uv-проект: build_geo, build_countries, build_cities, check_data, overrides.json, city_overrides.json
 _docs/Plan.md         # план, форматы данных, разделение файлов между агентами
 _docs/Interface.md    # решения по интерфейсу
+_docs/Facts.md        # правила написания и проверки фактов
 ```
 
 Форматы файлов данных — в [_docs/Plan.md](_docs/Plan.md).
