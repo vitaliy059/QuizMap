@@ -58,7 +58,8 @@ site/                 # публикуется как артефакт как е
 content/cities.csv    # отобранный руками список городов
 content/facts/<id>.json # факты и достопримечательности — написаны руками, по файлу на страну
 content/media_sources.json # откуда каждый флаг и герб, лицензия и автор
-tools/                # uv-проект: build_geo, build_countries, build_cities, build_media, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json
+content/sight_images.json  # сгенерировано: статья достопримечательности → имя файла фото на Commons
+tools/                # uv-проект: build_geo, build_countries, build_cities, build_media, build_images, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json
 _docs/Plan.md         # план, форматы данных, разделение файлов между агентами
 _docs/Interface.md    # решения по интерфейсу
 _docs/Facts.md        # правила написания и проверки фактов
@@ -71,6 +72,8 @@ _docs/Facts.md        # правила написания и проверки ф
 - Просмотр: конфигурация `quizmap` из `.claude/launch.json` (в git не идёт) либо `uv run --no-project python -m http.server 8137 --directory site`, затем http://localhost:8137. Системный `python` на этой машине — заглушка Windows Store, всё запускается через `uv`.
 - Данные, из корня репозитория: `uv run --directory tools build_geo.py`, `build_countries.py`, `build_cities.py`, `check_data.py`. Проверка данных — основной «тест» проекта, гоняется перед публикацией.
 - Флаги и гербы: `uv run --directory tools build_media.py` (первый прогон — около получаса из-за лимитов Commons, из кэша — секунды). Ручные поправки — `OVERRIDES` в скрипте.
+- Фото достопримечательностей: `uv run --directory tools build_images.py` (с сетью, несколько минут) — после добавления достопримечательностей, перед `build_facts.py`. Ручные решения по отдельным фото — списки `KEEP` и `DROP` в скрипте. Фото города правится полем `image` в `city_overrides.json` (`null` убирает фото).
+- Гимн правится в `overrides.json`, объектом целиком. Чтобы обновить гимны из Wikidata, удалить из кэша `wikidata_anthems.json`; фото городов — `cities_images_*`.
 - Факты: после любой правки в `content/facts/` — `uv run --directory tools build_facts.py`, затем `check_data.py` (он ловит устаревшие пачки).
 - Ссылки в фактах: `uv run --directory tools check_fact_links.py` — с сетью, вручную перед публикацией фактов: проверяет, что статьи из `[[…]]`, `source` и `wiki` существуют. Кэш — `tools/_cache/fact_links_*`.
 - Ответы источников кэшируются в `tools/_cache/`; чтобы обновить цифры, удалить оттуда `wikidata_*`, `worldbank_*` и `cities_*`.

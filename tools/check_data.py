@@ -7,7 +7,7 @@ from itertools import pairwise
 from math import cos, hypot, inf, radians
 
 from build_countries import NO_CARD
-from build_facts import PACKS, SOURCES, published
+from build_facts import PACKS, SOURCES, published, sight_images
 from common import DATA
 
 KINDS = {"un", "observer", "partial", "dependency"}
@@ -63,6 +63,11 @@ def distance_km(lon: float, lat: float, rings: list[list[tuple[float, float]]]) 
     return 0 if inside else nearest * 111.2
 
 
+def bad_image(image) -> bool:
+    """The page builds the address itself, so only a bare Commons file name works."""
+    return not isinstance(image, str) or not image.strip() or image.startswith("File:") or "http" in image
+
+
 def check_cities(cities: list[dict], countries: list[dict], topology: dict) -> tuple[list[str], list[str]]:
     rings = country_rings(topology)
     known = {country["id"] for country in countries}
@@ -83,6 +88,8 @@ def check_cities(cities: list[dict], countries: list[dict], topology: dict) -> t
             problems.append(f"{id_}: unknown rank {city['rank']}")
         if not (-90 <= lat <= 90 and -180 <= lon <= 180):
             problems.append(f"{id_}: coordinates out of range")
+        if "image" in city and bad_image(city["image"]):
+            problems.append(f"{id_}: image is not a Commons file name: {city['image']}")
         if country not in known:
             problems.append(f"{id_}: unknown country {country}")
         elif country in rings and (distance := distance_km(lon, lat, rings[country])) > COAST_TOLERANCE_KM:
@@ -132,7 +139,10 @@ def check_sight(sight) -> tuple[list[str], list[str]]:
 def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], list[str], str]:
     known = {country["id"] for country in countries}
     city_country = {city["id"]: city["country"] for city in cities}
-    problems, warnings = [], []
+    images = sight_images()
+    problems = [f"sight_images.json: {title}: bad file name {name}" for title, name in images.items() if bad_image(name)]
+    warnings = []
+    with_article = with_image = 0
     totals = dict.fromkeys(("country", "cities", "sights", "citySights"), 0)
     # Which countries or cities have at least one entry under each key.
     covered = {key: set() for key in totals}
@@ -179,6 +189,9 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
                 entry_problems, entry_warnings = check_fact(entry, key == "country") if is_fact else check_sight(entry)
                 problems += [f"{name}: {place}: {problem}" for problem in entry_problems]
                 warnings += [f"{name}: {place}: {warning}" for warning in entry_warnings]
+                if not is_fact and isinstance(entry, dict) and "wiki" in entry:
+                    with_article += 1
+                    with_image += entry["wiki"] in images
                 field = "text" if is_fact else "name"
                 value = entry.get(field) if isinstance(entry, dict) else None
                 if isinstance(value, str) and value.strip():
@@ -194,7 +207,8 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
         f"{totals['country']} about countries, {totals['cities']} about cities; "
         f"{len(city_country.keys() - covered['cities'])} cities without facts\n"
         f"sights: {totals['sights']} in countries, {totals['citySights']} in cities; "
-        f"{len(city_country.keys() - covered['citySights'])} cities without sights"
+        f"{len(city_country.keys() - covered['citySights'])} cities without sights\n"
+        f"sight photos: {with_image} of {with_article} sights with an article"
     )
     return problems, warnings, summary
 
@@ -204,6 +218,7 @@ def check_packs() -> list[str]:
     if not (PACKS / "index.json").is_file():
         return ["data/facts/index.json: missing, run build_facts.py"]
     index = load("facts/index.json")
+    images = sight_images()
     packs = {path.stem: load(f"facts/{path.name}") for path in PACKS.glob("*.json") if path.stem != "index"}
     sources = {path.stem: path for path in sorted(SOURCES.glob("*.json"))}
     problems = []
@@ -215,7 +230,7 @@ def check_packs() -> list[str]:
             problems.append(f"facts/{id_}.json: pack data/facts/{pack}.json does not exist")
         elif id_ not in packs[pack]:
             problems.append(f"facts/{id_}.json: not in its pack data/facts/{pack}.json")
-        elif packs[pack][id_] != published(json.loads(path.read_text(encoding="utf-8"))):
+        elif packs[pack][id_] != published(json.loads(path.read_text(encoding="utf-8")), images):
             problems.append(f"facts/{id_}.json: data/facts/{pack}.json is out of date")
     problems += [f"data/facts/index.json: {id_} has no source file" for id_ in sorted(index.keys() - sources.keys())]
     problems += [
@@ -256,6 +271,8 @@ def main() -> None:
         for field in ("population", "gdpPerCapita"):
             if field in country and not (country[field]["value"] > 0 and country[field]["year"] > 1990):
                 problems.append(f"{id_}: implausible {field}")
+        if "anthem" in country and not str(country["anthem"].get("name") or "").strip():
+            problems.append(f"{id_}: anthem without a name")
 
     if (un_members := sum(c.get("kind") == "un" for c in countries)) != 193:
         problems.append(f"{un_members} UN members instead of 193")
@@ -279,6 +296,9 @@ def main() -> None:
     for field in ("capital", "currency", "population", "gdpPerCapita"):
         missing = [c["id"] for c in countries if field not in c]
         print(f"without {field} ({len(missing)}): {' '.join(missing)}")
+    anthems = [c["anthem"] for c in countries if "anthem" in c]
+    print(f"anthems: {len(anthems)} countries, {sum('wikidata' in a for a in anthems)} with an article")
+    print(f"city photos: {sum('image' in c for c in cities)} of {len(cities)}")
     print(facts_summary)
     sys.exit(bool(problems))
 

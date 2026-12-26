@@ -10,6 +10,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Андорры",
+    "wikidata": "Q199506"
+   },
    "population": {
     "value": 82904,
     "year": 2025
@@ -28,6 +32,10 @@
    "currency": {
     "name": "дирхам ОАЭ",
     "code": "AED"
+   },
+   "anthem": {
+    "name": "Гимн Объединённых Арабских Эмиратов",
+    "wikidata": "Q423807"
    },
    "population": {
     "value": 11513149,
@@ -48,6 +56,10 @@
     "name": "афгани",
     "code": "AFN"
    },
+   "anthem": {
+    "name": "Это дом храбрых",
+    "wikidata": "Q108167408"
+   },
    "population": {
     "value": 43844111,
     "year": 2025
@@ -66,6 +78,10 @@
    "currency": {
     "name": "восточно-карибский доллар",
     "code": "XCD"
+   },
+   "anthem": {
+    "name": "Гимн Антигуа и Барбуды",
+    "wikidata": "Q322631"
    },
    "population": {
     "value": 94209,
@@ -87,6 +103,10 @@
     "name": "восточно-карибский доллар",
     "code": "XCD"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 16293,
     "year": 2025
@@ -101,6 +121,10 @@
    "currency": {
     "name": "албанский лек",
     "code": "ALL"
+   },
+   "anthem": {
+    "name": "Гимн Албании",
+    "wikidata": "Q168731"
    },
    "population": {
     "value": 2349622,
@@ -121,6 +145,10 @@
     "name": "армянский драм",
     "code": "AMD"
    },
+   "anthem": {
+    "name": "Гимн Армении",
+    "wikidata": "Q164259"
+   },
    "population": {
     "value": 3086600,
     "year": 2025
@@ -140,6 +168,10 @@
     "name": "ангольская кванза",
     "code": "AOA"
    },
+   "anthem": {
+    "name": "Гимн Анголы",
+    "wikidata": "Q227866"
+   },
    "population": {
     "value": 39040039,
     "year": 2025
@@ -158,6 +190,10 @@
    "currency": {
     "name": "аргентинское песо",
     "code": "ARS"
+   },
+   "anthem": {
+    "name": "Гимн Аргентины",
+    "wikidata": "Q172495"
    },
    "population": {
     "value": 45851378,
@@ -179,6 +215,10 @@
     "name": "доллар США",
     "code": "USD"
    },
+   "anthem": {
+    "name": "Гимн Американского Самоа",
+    "wikidata": "Q179197"
+   },
    "population": {
     "value": 46029,
     "year": 2025
@@ -197,6 +237,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Австрии",
+    "wikidata": "Q126658"
    },
    "population": {
     "value": 9206585,
@@ -224,6 +268,10 @@
     "name": "австралийский доллар",
     "code": "AUD"
    },
+   "anthem": {
+    "name": "Гимн Австралии",
+    "wikidata": "Q170601"
+   },
    "population": {
     "value": 27611026,
     "year": 2025
@@ -243,6 +291,10 @@
    "currency": {
     "name": "арубанский флорин",
     "code": "AWG"
+   },
+   "anthem": {
+    "name": "Гимн Арубы",
+    "wikidata": "Q716364"
    },
    "population": {
     "value": 109545,
@@ -264,6 +316,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Аландских островов",
+    "wikidata": "Q271052"
+   },
    "population": {
     "value": 30836,
     "year": 2025
@@ -278,6 +334,10 @@
    "currency": {
     "name": "азербайджанский манат",
     "code": "AZN"
+   },
+   "anthem": {
+    "name": "Гимн Азербайджанской Республики",
+    "wikidata": "Q483968"
    },
    "population": {
     "value": 10243620,
@@ -298,6 +358,10 @@
     "name": "конвертируемая марка",
     "code": "BAM"
    },
+   "anthem": {
+    "name": "Гимн Боснии и Герцеговины",
+    "wikidata": "Q188662"
+   },
    "population": {
     "value": 3140095,
     "year": 2025
@@ -316,6 +380,10 @@
    "currency": {
     "name": "барбадосский доллар",
     "code": "BBD"
+   },
+   "anthem": {
+    "name": "Гимн Барбадоса",
+    "wikidata": "Q505717"
    },
    "population": {
     "value": 282623,
@@ -336,6 +404,10 @@
     "name": "бангладешская така",
     "code": "BDT"
    },
+   "anthem": {
+    "name": "Гимн Бангладеш",
+    "wikidata": "Q199739"
+   },
    "population": {
     "value": 175686899,
     "year": 2025
@@ -354,6 +426,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Бельгии",
+    "wikidata": "Q161539"
    },
    "population": {
     "value": 11919402,
@@ -374,6 +450,10 @@
     "name": "франк КФА BCEAO",
     "code": "XOF"
    },
+   "anthem": {
+    "name": "Гимн Буркина-Фасо",
+    "wikidata": "Q464551"
+   },
    "population": {
     "value": 24074580,
     "year": 2025
@@ -392,6 +472,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Болгарии",
+    "wikidata": "Q182115"
    },
    "population": {
     "value": 6430284,
@@ -412,6 +496,10 @@
     "name": "бахрейнский динар",
     "code": "BHD"
    },
+   "anthem": {
+    "name": "Гимн Бахрейна",
+    "wikidata": "Q234655"
+   },
    "population": {
     "value": 1603260,
     "year": 2025
@@ -431,6 +519,10 @@
     "name": "бурундийский франк",
     "code": "BIF"
    },
+   "anthem": {
+    "name": "Гимн Бурунди",
+    "wikidata": "Q326886"
+   },
    "population": {
     "value": 14390003,
     "year": 2025
@@ -449,6 +541,10 @@
    "currency": {
     "name": "франк КФА BCEAO",
     "code": "XOF"
+   },
+   "anthem": {
+    "name": "Гимн Бенина",
+    "wikidata": "Q273110"
    },
    "population": {
     "value": 14814460,
@@ -470,6 +566,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Марсельеза",
+    "wikidata": "Q41180"
+   },
    "population": {
     "value": 10124,
     "year": 2018
@@ -485,6 +585,10 @@
    "currency": {
     "name": "бермудский доллар",
     "code": "BMD"
+   },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
    },
    "population": {
     "value": 64555,
@@ -505,6 +609,10 @@
     "name": "брунейский доллар",
     "code": "BND"
    },
+   "anthem": {
+    "name": "Гимн Брунея",
+    "wikidata": "Q491552"
+   },
    "population": {
     "value": 466330,
     "year": 2025
@@ -523,6 +631,10 @@
    "currency": {
     "name": "боливиано",
     "code": "BOB"
+   },
+   "anthem": {
+    "name": "Гимн Боливии",
+    "wikidata": "Q690016"
    },
    "population": {
     "value": 12581843,
@@ -543,6 +655,10 @@
     "name": "бразильский реал",
     "code": "BRL"
    },
+   "anthem": {
+    "name": "Гимн Бразилии",
+    "wikidata": "Q134654"
+   },
    "population": {
     "value": 212812405,
     "year": 2025
@@ -561,6 +677,10 @@
    "currency": {
     "name": "багамский доллар",
     "code": "BSD"
+   },
+   "anthem": {
+    "name": "Гимн Багамских Островов",
+    "wikidata": "Q273204"
    },
    "population": {
     "value": 403033,
@@ -581,6 +701,10 @@
     "name": "нгултрум",
     "code": "BTN"
    },
+   "anthem": {
+    "name": "Гимн Бутана",
+    "wikidata": "Q235441"
+   },
    "population": {
     "value": 796682,
     "year": 2025
@@ -599,6 +723,10 @@
    "currency": {
     "name": "ботсванская пула",
     "code": "BWP"
+   },
+   "anthem": {
+    "name": "Гимн Ботсваны",
+    "wikidata": "Q221708"
    },
    "population": {
     "value": 2562122,
@@ -619,6 +747,10 @@
     "name": "белорусский рубль",
     "code": "BYN"
    },
+   "anthem": {
+    "name": "Мы, беларусы",
+    "wikidata": "Q166350"
+   },
    "population": {
     "value": 9082690,
     "year": 2025
@@ -637,6 +769,10 @@
    "currency": {
     "name": "белизский доллар",
     "code": "BZD"
+   },
+   "anthem": {
+    "name": "Гимн Белиза",
+    "wikidata": "Q336345"
    },
    "population": {
     "value": 422924,
@@ -657,6 +793,10 @@
     "name": "канадский доллар",
     "code": "CAD"
    },
+   "anthem": {
+    "name": "О, Канада",
+    "wikidata": "Q93359"
+   },
    "population": {
     "value": 41651653,
     "year": 2025
@@ -675,6 +815,10 @@
    "currency": {
     "name": "конголезский франк",
     "code": "CDF"
+   },
+   "anthem": {
+    "name": "Гимн Демократической Республики Конго",
+    "wikidata": "Q222294"
    },
    "population": {
     "value": 112832473,
@@ -695,6 +839,10 @@
     "name": "франк КФА BEAC",
     "code": "XAF"
    },
+   "anthem": {
+    "name": "Гимн Центральноафриканской Республики",
+    "wikidata": "Q467988"
+   },
    "population": {
     "value": 5513282,
     "year": 2025
@@ -713,6 +861,9 @@
    "currency": {
     "name": "франк КФА BEAC",
     "code": "XAF"
+   },
+   "anthem": {
+    "name": "Гимн Республики Конго"
    },
    "population": {
     "value": 6484437,
@@ -733,6 +884,10 @@
     "name": "швейцарский франк",
     "code": "CHF"
    },
+   "anthem": {
+    "name": "Швейцарский псалом",
+    "wikidata": "Q182536"
+   },
    "population": {
     "value": 9087659,
     "year": 2025
@@ -751,6 +906,9 @@
    "currency": {
     "name": "франк КФА BCEAO",
     "code": "XOF"
+   },
+   "anthem": {
+    "name": "Гимн Кот-д’Ивуара"
    },
    "population": {
     "value": 32711547,
@@ -772,6 +930,10 @@
     "name": "новозеландский доллар",
     "code": "NZD"
    },
+   "anthem": {
+    "name": "Гимн Островов Кука",
+    "wikidata": "Q1147730"
+   },
    "population": {
     "value": 14222,
     "year": 2023
@@ -786,6 +948,10 @@
    "currency": {
     "name": "чилийское песо",
     "code": "CLP"
+   },
+   "anthem": {
+    "name": "Гимн Чили",
+    "wikidata": "Q484161"
    },
    "population": {
     "value": 19859921,
@@ -806,6 +972,10 @@
     "name": "франк КФА BEAC",
     "code": "XAF"
    },
+   "anthem": {
+    "name": "Гимн Камеруна",
+    "wikidata": "Q206429"
+   },
    "population": {
     "value": 29879337,
     "year": 2025
@@ -824,6 +994,10 @@
    "currency": {
     "name": "китайский юань",
     "code": "CNY"
+   },
+   "anthem": {
+    "name": "Гимн Китая",
+    "wikidata": "Q156136"
    },
    "population": {
     "value": 1406585000,
@@ -844,6 +1018,10 @@
     "name": "колумбийское песо",
     "code": "COP"
    },
+   "anthem": {
+    "name": "Гимн Колумбии",
+    "wikidata": "Q233391"
+   },
    "population": {
     "value": 53425635,
     "year": 2025
@@ -862,6 +1040,10 @@
    "currency": {
     "name": "костариканский колон",
     "code": "CRC"
+   },
+   "anthem": {
+    "name": "Гимн Коста-Рики",
+    "wikidata": "Q471849"
    },
    "population": {
     "value": 5152950,
@@ -882,6 +1064,10 @@
     "name": "кубинское песо",
     "code": "CUP"
    },
+   "anthem": {
+    "name": "Гимн Кубы",
+    "wikidata": "Q237591"
+   },
    "population": {
     "value": 10937203,
     "year": 2025
@@ -900,6 +1086,10 @@
    "currency": {
     "name": "эскудо Кабо-Верде",
     "code": "CVE"
+   },
+   "anthem": {
+    "name": "Гимн Кабо-Верде",
+    "wikidata": "Q110159"
    },
    "population": {
     "value": 527326,
@@ -921,6 +1111,9 @@
     "name": "карибский гульден",
     "code": "XCG"
    },
+   "anthem": {
+    "name": "Himno di Kòrsou"
+   },
    "population": {
     "value": 157060,
     "year": 2025
@@ -939,6 +1132,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн свободе",
+    "wikidata": "Q176665"
    },
    "population": {
     "value": 1370754,
@@ -959,6 +1156,10 @@
     "name": "турецкая лира",
     "code": "TRY"
    },
+   "anthem": {
+    "name": "Марш независимости",
+    "wikidata": "Q344452"
+   },
    "population": {
     "value": 489308,
     "year": 2024
@@ -973,6 +1174,10 @@
    "currency": {
     "name": "чешская крона",
     "code": "CZK"
+   },
+   "anthem": {
+    "name": "Гимн Чехии",
+    "wikidata": "Q483590"
    },
    "population": {
     "value": 10912670,
@@ -993,6 +1198,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Германии",
+    "wikidata": "Q4122341"
+   },
    "population": {
     "value": 83522129,
     "year": 2025
@@ -1011,6 +1220,10 @@
    "currency": {
     "name": "франк Джибути",
     "code": "DJF"
+   },
+   "anthem": {
+    "name": "Гимн Джибути",
+    "wikidata": "Q503135"
    },
    "population": {
     "value": 1184076,
@@ -1031,6 +1244,10 @@
     "name": "датская крона",
     "code": "DKK"
    },
+   "anthem": {
+    "name": "Гимн Дании",
+    "wikidata": "Q165747"
+   },
    "population": {
     "value": 6009169,
     "year": 2025
@@ -1049,6 +1266,10 @@
    "currency": {
     "name": "восточно-карибский доллар",
     "code": "XCD"
+   },
+   "anthem": {
+    "name": "Гимн Доминики",
+    "wikidata": "Q684643"
    },
    "population": {
     "value": 65871,
@@ -1069,6 +1290,10 @@
     "name": "доминиканское песо",
     "code": "DOP"
    },
+   "anthem": {
+    "name": "Гимн Доминиканской Республики",
+    "wikidata": "Q866223"
+   },
    "population": {
     "value": 11520487,
     "year": 2025
@@ -1087,6 +1312,10 @@
    "currency": {
     "name": "алжирский динар",
     "code": "DZD"
+   },
+   "anthem": {
+    "name": "Гимн Алжира",
+    "wikidata": "Q230228"
    },
    "population": {
     "value": 47435312,
@@ -1107,6 +1336,10 @@
     "name": "доллар США",
     "code": "USD"
    },
+   "anthem": {
+    "name": "Приветствуем тебя, Родина!",
+    "wikidata": "Q623039"
+   },
    "population": {
     "value": 18289896,
     "year": 2025
@@ -1126,6 +1359,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Эстонии",
+    "wikidata": "Q166362"
+   },
    "population": {
     "value": 1365370,
     "year": 2025
@@ -1144,6 +1381,10 @@
    "currency": {
     "name": "египетский фунт",
     "code": "EGP"
+   },
+   "anthem": {
+    "name": "Гимн Египта",
+    "wikidata": "Q171602"
    },
    "population": {
     "value": 118365995,
@@ -1178,6 +1419,10 @@
     "name": "эритрейская накфа",
     "code": "ERN"
    },
+   "anthem": {
+    "name": "Гимн Эритреи",
+    "wikidata": "Q857605"
+   },
    "population": {
     "value": 3607003,
     "year": 2025
@@ -1196,6 +1441,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Испании",
+    "wikidata": "Q130940"
    },
    "population": {
     "value": 49359198,
@@ -1216,6 +1465,10 @@
     "name": "эфиопский быр",
     "code": "ETB"
    },
+   "anthem": {
+    "name": "Вперёд, милая мать Эфиопия",
+    "wikidata": "Q373510"
+   },
    "population": {
     "value": 135472051,
     "year": 2025
@@ -1235,6 +1488,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Финляндии",
+    "wikidata": "Q162483"
+   },
    "population": {
     "value": 5644426,
     "year": 2025
@@ -1253,6 +1510,10 @@
    "currency": {
     "name": "доллар Фиджи",
     "code": "FJD"
+   },
+   "anthem": {
+    "name": "Гимн Фиджи",
+    "wikidata": "Q211130"
    },
    "population": {
     "value": 933154,
@@ -1274,6 +1535,10 @@
     "name": "фунт Фолклендских островов",
     "code": "FKP"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 3662,
     "year": 2021
@@ -1288,6 +1553,10 @@
    "currency": {
     "name": "доллар США",
     "code": "USD"
+   },
+   "anthem": {
+    "name": "Гимн Федеративных Штатов Микронезии",
+    "wikidata": "Q570327"
    },
    "population": {
     "value": 113683,
@@ -1309,6 +1578,10 @@
     "name": "датская крона",
     "code": "DKK"
    },
+   "anthem": {
+    "name": "Гимн Фарерских островов",
+    "wikidata": "Q212973"
+   },
    "population": {
     "value": 54862,
     "year": 2025
@@ -1327,6 +1600,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Марсельеза",
+    "wikidata": "Q41180"
    },
    "population": {
     "value": 68997455,
@@ -1347,6 +1624,10 @@
     "name": "франк КФА BEAC",
     "code": "XAF"
    },
+   "anthem": {
+    "name": "Гимн Габона",
+    "wikidata": "Q242723"
+   },
    "population": {
     "value": 2593130,
     "year": 2025
@@ -1365,6 +1646,10 @@
    "currency": {
     "name": "фунт стерлингов",
     "code": "GBP"
+   },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
    },
    "population": {
     "value": 69502000,
@@ -1385,6 +1670,10 @@
     "name": "восточно-карибский доллар",
     "code": "XCD"
    },
+   "anthem": {
+    "name": "Гимн Гренады",
+    "wikidata": "Q752655"
+   },
    "population": {
     "value": 117303,
     "year": 2025
@@ -1403,6 +1692,10 @@
    "currency": {
     "name": "грузинский лари",
     "code": "GEL"
+   },
+   "anthem": {
+    "name": "Гимн Грузии",
+    "wikidata": "Q200079"
    },
    "population": {
     "value": 3935766,
@@ -1424,6 +1717,10 @@
     "name": "фунт стерлингов",
     "code": "GBP"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 67787,
     "year": 2024
@@ -1438,6 +1735,10 @@
    "currency": {
     "name": "ганский седи",
     "code": "GHS"
+   },
+   "anthem": {
+    "name": "Гимн Ганы",
+    "wikidata": "Q273260"
    },
    "population": {
     "value": 35064272,
@@ -1459,6 +1760,10 @@
     "name": "датская крона",
     "code": "DKK"
    },
+   "anthem": {
+    "name": "Гимн Гренландии",
+    "wikidata": "Q223537"
+   },
    "population": {
     "value": 56831,
     "year": 2025
@@ -1477,6 +1782,10 @@
    "currency": {
     "name": "гамбийский даласи",
     "code": "GMD"
+   },
+   "anthem": {
+    "name": "Гимн Гамбии",
+    "wikidata": "Q273244"
    },
    "population": {
     "value": 2822093,
@@ -1497,6 +1806,10 @@
     "name": "гвинейский франк",
     "code": "GNF"
    },
+   "anthem": {
+    "name": "Гимн Гвинеи",
+    "wikidata": "Q747890"
+   },
    "population": {
     "value": 15099727,
     "year": 2025
@@ -1516,6 +1829,10 @@
     "name": "франк КФА BEAC",
     "code": "XAF"
    },
+   "anthem": {
+    "name": "Гимн Экваториальной Гвинеи",
+    "wikidata": "Q837310"
+   },
    "population": {
     "value": 1938431,
     "year": 2025
@@ -1534,6 +1851,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн свободе",
+    "wikidata": "Q176665"
    },
    "population": {
     "value": 10369461,
@@ -1555,6 +1876,10 @@
     "name": "фунт стерлингов",
     "code": "GBP"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 35,
     "year": 2019
@@ -1569,6 +1894,10 @@
    "currency": {
     "name": "гватемальский кетсаль",
     "code": "GTQ"
+   },
+   "anthem": {
+    "name": "Гимн Гватемалы",
+    "wikidata": "Q266593"
    },
    "population": {
     "value": 18687881,
@@ -1590,6 +1919,10 @@
     "name": "доллар США",
     "code": "USD"
    },
+   "anthem": {
+    "name": "Stand Ye Guamanians",
+    "wikidata": "Q646622"
+   },
    "population": {
     "value": 168999,
     "year": 2025
@@ -1608,6 +1941,10 @@
    "currency": {
     "name": "франк КФА BCEAO",
     "code": "XOF"
+   },
+   "anthem": {
+    "name": "Гимн Гвинеи-Бисау",
+    "wikidata": "Q752650"
    },
    "population": {
     "value": 2249515,
@@ -1628,6 +1965,10 @@
     "name": "гайанский доллар",
     "code": "GYD"
    },
+   "anthem": {
+    "name": "Гимн Гайаны",
+    "wikidata": "Q858680"
+   },
    "population": {
     "value": 835986,
     "year": 2025
@@ -1646,6 +1987,10 @@
    "currency": {
     "name": "гонконгский доллар",
     "code": "HKD"
+   },
+   "anthem": {
+    "name": "Гимн Китая",
+    "wikidata": "Q156136"
    },
    "population": {
     "value": 7498900,
@@ -1673,6 +2018,10 @@
     "name": "гондурасская лемпира",
     "code": "HNL"
    },
+   "anthem": {
+    "name": "Гимн Гондураса",
+    "wikidata": "Q842503"
+   },
    "population": {
     "value": 11005850,
     "year": 2025
@@ -1691,6 +2040,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Lijepa naša domovino",
+    "wikidata": "Q146502"
    },
    "population": {
     "value": 3874993,
@@ -1711,6 +2064,10 @@
     "name": "гаитянский гурд",
     "code": "HTG"
    },
+   "anthem": {
+    "name": "Гимн Республики Гаити",
+    "wikidata": "Q214459"
+   },
    "population": {
     "value": 11906095,
     "year": 2025
@@ -1729,6 +2086,10 @@
    "currency": {
     "name": "венгерский форинт",
     "code": "HUF"
+   },
+   "anthem": {
+    "name": "Гимн Венгрии",
+    "wikidata": "Q45788"
    },
    "population": {
     "value": 9513965,
@@ -1749,6 +2110,10 @@
     "name": "индонезийская рупия",
     "code": "IDR"
    },
+   "anthem": {
+    "name": "Гимн Индонезии",
+    "wikidata": "Q142260"
+   },
    "population": {
     "value": 285721236,
     "year": 2025
@@ -1768,6 +2133,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Ирландии",
+    "wikidata": "Q160672"
+   },
    "population": {
     "value": 5475422,
     "year": 2025
@@ -1786,6 +2155,10 @@
    "currency": {
     "name": "новый израильский шекель",
     "code": "ILS"
+   },
+   "anthem": {
+    "name": "Гимн Израиля",
+    "wikidata": "Q130865"
    },
    "population": {
     "value": 10122800,
@@ -1807,6 +2180,10 @@
     "name": "фунт стерлингов",
     "code": "GBP"
    },
+   "anthem": {
+    "name": "Гимн острова Мэн",
+    "wikidata": "Q699190"
+   },
    "population": {
     "value": 84118,
     "year": 2025
@@ -1826,6 +2203,10 @@
     "name": "индийская рупия",
     "code": "INR"
    },
+   "anthem": {
+    "name": "Гимн Индии",
+    "wikidata": "Q83099"
+   },
    "population": {
     "value": 1463865525,
     "year": 2025
@@ -1844,6 +2225,10 @@
    "currency": {
     "name": "доллар США",
     "code": "USD"
+   },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
    },
    "population": {
     "value": 3000,
@@ -1871,6 +2256,10 @@
     "name": "иракский динар",
     "code": "IQD"
    },
+   "anthem": {
+    "name": "Гимн Ирака",
+    "wikidata": "Q217987"
+   },
    "population": {
     "value": 47020774,
     "year": 2025
@@ -1889,6 +2278,10 @@
    "currency": {
     "name": "иранский риал",
     "code": "IRR"
+   },
+   "anthem": {
+    "name": "Гимн Ирана",
+    "wikidata": "Q211047"
    },
    "population": {
     "value": 92417681,
@@ -1909,6 +2302,10 @@
     "name": "исландская крона",
     "code": "ISK"
    },
+   "anthem": {
+    "name": "Гимн Исландии",
+    "wikidata": "Q170582"
+   },
    "population": {
     "value": 391884,
     "year": 2025
@@ -1927,6 +2324,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Италии",
+    "wikidata": "Q187"
    },
    "population": {
     "value": 58943146,
@@ -1948,6 +2349,10 @@
     "name": "фунт стерлингов",
     "code": "GBP"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 103267,
     "year": 2021
@@ -1962,6 +2367,10 @@
    "currency": {
     "name": "ямайский доллар",
     "code": "JMD"
+   },
+   "anthem": {
+    "name": "Гимн Ямайки",
+    "wikidata": "Q204643"
    },
    "population": {
     "value": 2837077,
@@ -1982,6 +2391,10 @@
     "name": "иорданский динар",
     "code": "JOD"
    },
+   "anthem": {
+    "name": "Гимн Иордании",
+    "wikidata": "Q283407"
+   },
    "population": {
     "value": 11520684,
     "year": 2025
@@ -2000,6 +2413,10 @@
    "currency": {
     "name": "японская иена",
     "code": "JPY"
+   },
+   "anthem": {
+    "name": "Гимн Японии",
+    "wikidata": "Q81534"
    },
    "population": {
     "value": 123366734,
@@ -2020,6 +2437,10 @@
     "name": "кенийский шиллинг",
     "code": "KES"
    },
+   "anthem": {
+    "name": "Гимн Кении",
+    "wikidata": "Q202635"
+   },
    "population": {
     "value": 57532493,
     "year": 2025
@@ -2038,6 +2459,10 @@
    "currency": {
     "name": "киргизский сом",
     "code": "KGS"
+   },
+   "anthem": {
+    "name": "Гимн Кыргызстана",
+    "wikidata": "Q413650"
    },
    "population": {
     "value": 7343064,
@@ -2058,6 +2483,10 @@
     "name": "камбоджийский риель",
     "code": "KHR"
    },
+   "anthem": {
+    "name": "Гимн Камбоджи",
+    "wikidata": "Q631618"
+   },
    "population": {
     "value": 17847982,
     "year": 2025
@@ -2076,6 +2505,10 @@
    "currency": {
     "name": "австралийский доллар",
     "code": "AUD"
+   },
+   "anthem": {
+    "name": "Гимн Кирибати",
+    "wikidata": "Q1045701"
    },
    "population": {
     "value": 136488,
@@ -2096,6 +2529,10 @@
     "name": "франк Комор",
     "code": "KMF"
    },
+   "anthem": {
+    "name": "Гимн Комор",
+    "wikidata": "Q690008"
+   },
    "population": {
     "value": 882847,
     "year": 2025
@@ -2114,6 +2551,10 @@
    "currency": {
     "name": "восточно-карибский доллар",
     "code": "XCD"
+   },
+   "anthem": {
+    "name": "Гимн Сент-Китса и Невиса",
+    "wikidata": "Q1050025"
    },
    "population": {
     "value": 46922,
@@ -2134,6 +2575,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Республики Косово",
+    "wikidata": "Q579160"
+   },
    "population": {
     "value": 1583956,
     "year": 2025
@@ -2153,6 +2598,10 @@
     "name": "вона КНДР",
     "code": "KPW"
    },
+   "anthem": {
+    "name": "Гимн Корейской Народно-Демократической Республики",
+    "wikidata": "Q231910"
+   },
    "population": {
     "value": 26571036,
     "year": 2025
@@ -2167,6 +2616,10 @@
    "currency": {
     "name": "южнокорейская вона",
     "code": "KRW"
+   },
+   "anthem": {
+    "name": "Гимн Республики Корея",
+    "wikidata": "Q193233"
    },
    "population": {
     "value": 51684564,
@@ -2186,6 +2639,10 @@
    "currency": {
     "name": "кувейтский динар",
     "code": "KWD"
+   },
+   "anthem": {
+    "name": "Гимн Кувейта",
+    "wikidata": "Q311367"
    },
    "population": {
     "value": 4865298,
@@ -2207,6 +2664,10 @@
     "name": "доллар Каймановых островов",
     "code": "KYD"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 75844,
     "year": 2025
@@ -2225,6 +2686,10 @@
    "currency": {
     "name": "казахстанский тенге",
     "code": "KZT"
+   },
+   "anthem": {
+    "name": "Гимн Казахстана",
+    "wikidata": "Q754928"
    },
    "population": {
     "value": 20843754,
@@ -2245,6 +2710,10 @@
     "name": "лаосский кип",
     "code": "LAK"
    },
+   "anthem": {
+    "name": "Гимн Лаоса",
+    "wikidata": "Q623034"
+   },
    "population": {
     "value": 7873046,
     "year": 2025
@@ -2263,6 +2732,10 @@
    "currency": {
     "name": "ливанский фунт",
     "code": "LBP"
+   },
+   "anthem": {
+    "name": "Гимн Ливана",
+    "wikidata": "Q329961"
    },
    "population": {
     "value": 5849421,
@@ -2283,6 +2756,10 @@
     "name": "восточно-карибский доллар",
     "code": "XCD"
    },
+   "anthem": {
+    "name": "Гимн Сент-Люсии",
+    "wikidata": "Q876575"
+   },
    "population": {
     "value": 180149,
     "year": 2025
@@ -2301,6 +2778,10 @@
    "currency": {
     "name": "швейцарский франк",
     "code": "CHF"
+   },
+   "anthem": {
+    "name": "Гимн Лихтенштейна",
+    "wikidata": "Q193873"
    },
    "population": {
     "value": 41057,
@@ -2321,6 +2802,10 @@
     "name": "ланкийская рупия",
     "code": "LKR"
    },
+   "anthem": {
+    "name": "Гимн Шри-Ланки",
+    "wikidata": "Q745806"
+   },
    "population": {
     "value": 21756000,
     "year": 2025
@@ -2339,6 +2824,10 @@
    "currency": {
     "name": "либерийский доллар",
     "code": "LRD"
+   },
+   "anthem": {
+    "name": "Гимн Либерии",
+    "wikidata": "Q324342"
    },
    "population": {
     "value": 5731206,
@@ -2359,6 +2848,10 @@
     "name": "лоти",
     "code": "LSL"
    },
+   "anthem": {
+    "name": "Гимн Лесото",
+    "wikidata": "Q463986"
+   },
    "population": {
     "value": 2363325,
     "year": 2025
@@ -2377,6 +2870,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Литвы",
+    "wikidata": "Q43978"
    },
    "population": {
     "value": 2889128,
@@ -2397,6 +2894,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Люксембурга",
+    "wikidata": "Q202166"
+   },
    "population": {
     "value": 686466,
     "year": 2025
@@ -2415,6 +2916,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Латвии",
+    "wikidata": "Q156914"
    },
    "population": {
     "value": 1852831,
@@ -2435,6 +2940,10 @@
     "name": "ливийский динар",
     "code": "LYD"
    },
+   "anthem": {
+    "name": "Гимн Ливии",
+    "wikidata": "Q45861"
+   },
    "population": {
     "value": 7458555,
     "year": 2025
@@ -2453,6 +2962,10 @@
    "currency": {
     "name": "марокканский дирхам",
     "code": "MAD"
+   },
+   "anthem": {
+    "name": "Гимн Марокко",
+    "wikidata": "Q238826"
    },
    "population": {
     "value": 38430770,
@@ -2473,6 +2986,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Монако",
+    "wikidata": "Q336321"
+   },
    "population": {
     "value": 38341,
     "year": 2025
@@ -2492,6 +3009,10 @@
     "name": "молдавский лей",
     "code": "MDL"
    },
+   "anthem": {
+    "name": "Гимн Молдавии",
+    "wikidata": "Q242744"
+   },
    "population": {
     "value": 2377108,
     "year": 2025
@@ -2510,6 +3031,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Черногории",
+    "wikidata": "Q157999"
    },
    "population": {
     "value": 623115,
@@ -2531,6 +3056,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Марсельеза",
+    "wikidata": "Q41180"
+   },
    "population": {
     "value": 24941,
     "year": 2025
@@ -2549,6 +3078,10 @@
    "currency": {
     "name": "малагасийский ариари",
     "code": "MGA"
+   },
+   "anthem": {
+    "name": "Гимн Мадагаскара",
+    "wikidata": "Q273106"
    },
    "population": {
     "value": 32740678,
@@ -2569,6 +3102,10 @@
     "name": "доллар США",
     "code": "USD"
    },
+   "anthem": {
+    "name": "Гимн Маршалловых Островов",
+    "wikidata": "Q858826"
+   },
    "population": {
     "value": 36282,
     "year": 2025
@@ -2587,6 +3124,10 @@
    "currency": {
     "name": "македонский денар",
     "code": "MKD"
+   },
+   "anthem": {
+    "name": "Гимн Республики Македонии",
+    "wikidata": "Q185128"
    },
    "population": {
     "value": 1820509,
@@ -2607,6 +3148,10 @@
     "name": "франк КФА BCEAO",
     "code": "XOF"
    },
+   "anthem": {
+    "name": "Гимн Мали",
+    "wikidata": "Q243996"
+   },
    "population": {
     "value": 25198821,
     "year": 2025
@@ -2625,6 +3170,10 @@
    "currency": {
     "name": "кьят",
     "code": "MMK"
+   },
+   "anthem": {
+    "name": "Гимн Мьянмы",
+    "wikidata": "Q214449"
    },
    "population": {
     "value": 54850648,
@@ -2645,6 +3194,10 @@
     "name": "монгольский тугрик",
     "code": "MNT"
    },
+   "anthem": {
+    "name": "Гимн Монголии",
+    "wikidata": "Q271864"
+   },
    "population": {
     "value": 3572835,
     "year": 2025
@@ -2664,6 +3217,10 @@
     "name": "патака",
     "code": "MOP"
    },
+   "anthem": {
+    "name": "Гимн Китая",
+    "wikidata": "Q156136"
+   },
    "population": {
     "value": 685900,
     "year": 2025
@@ -2682,6 +3239,10 @@
    "currency": {
     "name": "доллар США",
     "code": "USD"
+   },
+   "anthem": {
+    "name": "Гимн Северных Марианских островов",
+    "wikidata": "Q1522013"
    },
    "population": {
     "value": 43541,
@@ -2703,6 +3264,10 @@
     "name": "мавританская угия",
     "code": "MRU"
    },
+   "anthem": {
+    "name": "Гимн Мавритании",
+    "wikidata": "Q845284"
+   },
    "population": {
     "value": 5315065,
     "year": 2025
@@ -2723,6 +3288,10 @@
     "name": "восточно-карибский доллар",
     "code": "XCD"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 5440,
     "year": 2023
@@ -2737,6 +3306,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Мальты",
+    "wikidata": "Q192792"
    },
    "population": {
     "value": 581252,
@@ -2757,6 +3330,9 @@
     "name": "маврикийская рупия",
     "code": "MUR"
    },
+   "anthem": {
+    "name": "Гимн Маврикия"
+   },
    "population": {
     "value": 1243741,
     "year": 2025
@@ -2775,6 +3351,10 @@
    "currency": {
     "name": "мальдивская руфия",
     "code": "MVR"
+   },
+   "anthem": {
+    "name": "Гимн Мальдив",
+    "wikidata": "Q660117"
    },
    "population": {
     "value": 529676,
@@ -2795,6 +3375,10 @@
     "name": "малавийская квача",
     "code": "MWK"
    },
+   "anthem": {
+    "name": "Гимн Малави",
+    "wikidata": "Q215077"
+   },
    "population": {
     "value": 22216120,
     "year": 2025
@@ -2813,6 +3397,10 @@
    "currency": {
     "name": "мексиканское песо",
     "code": "MXN"
+   },
+   "anthem": {
+    "name": "Гимн Мексики",
+    "wikidata": "Q200742"
    },
    "population": {
     "value": 131946900,
@@ -2833,6 +3421,10 @@
     "name": "малайзийский ринггит",
     "code": "MYR"
    },
+   "anthem": {
+    "name": "Гимн Малайзии",
+    "wikidata": "Q648596"
+   },
    "population": {
     "value": 35977838,
     "year": 2025
@@ -2852,6 +3444,10 @@
     "name": "мозамбикский метикал",
     "code": "MZN"
    },
+   "anthem": {
+    "name": "Гимн Мозамбика",
+    "wikidata": "Q682613"
+   },
    "population": {
     "value": 35631653,
     "year": 2025
@@ -2870,6 +3466,10 @@
    "currency": {
     "name": "доллар Намибии",
     "code": "NAD"
+   },
+   "anthem": {
+    "name": "Гимн Намибии",
+    "wikidata": "Q233961"
    },
    "population": {
     "value": 3092816,
@@ -2891,6 +3491,10 @@
     "name": "французский тихоокеанский франк",
     "code": "XPF"
    },
+   "anthem": {
+    "name": "Давайте объединимся, давайте станем братьями",
+    "wikidata": "Q869165"
+   },
    "population": {
     "value": 295333,
     "year": 2025
@@ -2909,6 +3513,9 @@
    "currency": {
     "name": "франк КФА BCEAO",
     "code": "XOF"
+   },
+   "anthem": {
+    "name": "L'Honneur de la Patrie"
    },
    "population": {
     "value": 27917831,
@@ -2930,6 +3537,10 @@
     "name": "австралийский доллар",
     "code": "AUD"
    },
+   "anthem": {
+    "name": "Гимн Австралии",
+    "wikidata": "Q170601"
+   },
    "population": {
     "value": 2188,
     "year": 2021
@@ -2944,6 +3555,9 @@
    "currency": {
     "name": "нигерийская найра",
     "code": "NGN"
+   },
+   "anthem": {
+    "name": "Nigeria, We Hail Thee"
    },
    "population": {
     "value": 237527782,
@@ -2964,6 +3578,10 @@
     "name": "никарагуанская кордоба",
     "code": "NIO"
    },
+   "anthem": {
+    "name": "Гимн Никарагуа",
+    "wikidata": "Q745219"
+   },
    "population": {
     "value": 7007502,
     "year": 2025
@@ -2982,6 +3600,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Нидерландов",
+    "wikidata": "Q131713"
    },
    "population": {
     "value": 18087118,
@@ -3002,6 +3624,10 @@
     "name": "норвежская крона",
     "code": "NOK"
    },
+   "anthem": {
+    "name": "Гимн Норвегии",
+    "wikidata": "Q133198"
+   },
    "population": {
     "value": 5610870,
     "year": 2025
@@ -3021,6 +3647,10 @@
     "name": "непальская рупия",
     "code": "NPR"
    },
+   "anthem": {
+    "name": "Гимн Непала",
+    "wikidata": "Q371559"
+   },
    "population": {
     "value": 29618118,
     "year": 2025
@@ -3039,6 +3669,10 @@
    "currency": {
     "name": "австралийский доллар",
     "code": "AUD"
+   },
+   "anthem": {
+    "name": "Гимн Науру",
+    "wikidata": "Q209951"
    },
    "population": {
     "value": 12025,
@@ -3060,6 +3694,10 @@
     "name": "новозеландский доллар",
     "code": "NZD"
    },
+   "anthem": {
+    "name": "Гимн Ниуэ",
+    "wikidata": "Q179078"
+   },
    "population": {
     "value": 1821,
     "year": 2025
@@ -3074,6 +3712,10 @@
    "currency": {
     "name": "новозеландский доллар",
     "code": "NZD"
+   },
+   "anthem": {
+    "name": "Гимн Новой Зеландии",
+    "wikidata": "Q202137"
    },
    "population": {
     "value": 5324700,
@@ -3094,6 +3736,10 @@
     "name": "оманский риал",
     "code": "OMR"
    },
+   "anthem": {
+    "name": "Гимн Омана",
+    "wikidata": "Q634111"
+   },
    "population": {
     "value": 5494691,
     "year": 2025
@@ -3113,6 +3759,10 @@
     "name": "бальбоа",
     "code": "PAB"
    },
+   "anthem": {
+    "name": "Гимн Панамы",
+    "wikidata": "Q753873"
+   },
    "population": {
     "value": 4571189,
     "year": 2025
@@ -3131,6 +3781,10 @@
    "currency": {
     "name": "перуанский соль",
     "code": "PEN"
+   },
+   "anthem": {
+    "name": "Гимн Перу",
+    "wikidata": "Q4944"
    },
    "population": {
     "value": 34576665,
@@ -3152,6 +3806,9 @@
     "name": "французский тихоокеанский франк",
     "code": "XPF"
    },
+   "anthem": {
+    "name": "’Ia ora ’o Tahiti Nui"
+   },
    "population": {
     "value": 282465,
     "year": 2025
@@ -3170,6 +3827,10 @@
    "currency": {
     "name": "кина",
     "code": "PGK"
+   },
+   "anthem": {
+    "name": "Гимн Папуа — Новой Гвинеи",
+    "wikidata": "Q628682"
    },
    "population": {
     "value": 10762817,
@@ -3190,6 +3851,10 @@
     "name": "филиппинское песо",
     "code": "PHP"
    },
+   "anthem": {
+    "name": "Гимн Филиппин",
+    "wikidata": "Q212725"
+   },
    "population": {
     "value": 116786962,
     "year": 2025
@@ -3209,6 +3874,10 @@
     "name": "пакистанская рупия",
     "code": "PKR"
    },
+   "anthem": {
+    "name": "Гимн Пакистана",
+    "wikidata": "Q213267"
+   },
    "population": {
     "value": 255219554,
     "year": 2025
@@ -3227,6 +3896,10 @@
    "currency": {
     "name": "польский злотый",
     "code": "PLN"
+   },
+   "anthem": {
+    "name": "Гимн Польши",
+    "wikidata": "Q482988"
    },
    "population": {
     "value": 36415130,
@@ -3248,6 +3921,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Марсельеза",
+    "wikidata": "Q41180"
+   },
    "population": {
     "value": 5974,
     "year": 2019
@@ -3264,6 +3941,10 @@
     "name": "новозеландский доллар",
     "code": "NZD"
    },
+   "anthem": {
+    "name": "Гимн Островов Питкэрн",
+    "wikidata": "Q1209767"
+   },
    "population": {
     "value": 47,
     "year": 2021
@@ -3279,6 +3960,10 @@
    "currency": {
     "name": "доллар США",
     "code": "USD"
+   },
+   "anthem": {
+    "name": "Гимн Пуэрто-Рико",
+    "wikidata": "Q1075941"
    },
    "population": {
     "value": 3184835,
@@ -3298,6 +3983,10 @@
    "currency": {
     "name": "новый израильский шекель",
     "code": "ILS"
+   },
+   "anthem": {
+    "name": "Гимн Государства Палестина",
+    "wikidata": "Q845207"
    },
    "population": {
     "value": 5413596,
@@ -3326,7 +4015,11 @@
     "value": 30568,
     "year": 2025
    },
-   "wikidata": "Q45"
+   "wikidata": "Q45",
+   "anthem": {
+    "name": "Гимн Португалии",
+    "wikidata": "Q161049"
+   }
   },
   {
    "id": "pw",
@@ -3336,6 +4029,10 @@
    "currency": {
     "name": "доллар США",
     "code": "USD"
+   },
+   "anthem": {
+    "name": "Гимн Палау",
+    "wikidata": "Q602974"
    },
    "population": {
     "value": 17663,
@@ -3356,6 +4053,10 @@
     "name": "парагвайский гуарани",
     "code": "PYG"
    },
+   "anthem": {
+    "name": "Гимн Парагвая",
+    "wikidata": "Q626220"
+   },
    "population": {
     "value": 7013078,
     "year": 2025
@@ -3374,6 +4075,10 @@
    "currency": {
     "name": "катарский риал",
     "code": "QAR"
+   },
+   "anthem": {
+    "name": "Гимн Катара",
+    "wikidata": "Q309476"
    },
    "population": {
     "value": 2873401,
@@ -3394,6 +4099,10 @@
     "name": "румынский лей",
     "code": "RON"
    },
+   "anthem": {
+    "name": "Гимн Румынии",
+    "wikidata": "Q184540"
+   },
    "population": {
     "value": 19042237,
     "year": 2025
@@ -3412,6 +4121,10 @@
    "currency": {
     "name": "сербский динар",
     "code": "RSD"
+   },
+   "anthem": {
+    "name": "Гимн Сербии",
+    "wikidata": "Q185190"
    },
    "population": {
     "value": 6549901,
@@ -3432,6 +4145,10 @@
     "name": "российский рубль",
     "code": "RUB"
    },
+   "anthem": {
+    "name": "Гимн России",
+    "wikidata": "Q1225991"
+   },
    "population": {
     "value": 143513328,
     "year": 2025
@@ -3450,6 +4167,10 @@
    "currency": {
     "name": "руандийский франк",
     "code": "RWF"
+   },
+   "anthem": {
+    "name": "Гимн Руанды",
+    "wikidata": "Q503118"
    },
    "population": {
     "value": 14569341,
@@ -3470,6 +4191,10 @@
     "name": "саудовский риял",
     "code": "SAR"
    },
+   "anthem": {
+    "name": "Гимн Саудовской Аравии",
+    "wikidata": "Q235316"
+   },
    "population": {
     "value": 36973555,
     "year": 2025
@@ -3488,6 +4213,10 @@
    "currency": {
     "name": "доллар Соломоновых Островов",
     "code": "SBD"
+   },
+   "anthem": {
+    "name": "Гимн Соломоновых Островов",
+    "wikidata": "Q857953"
    },
    "population": {
     "value": 838645,
@@ -3508,6 +4237,10 @@
     "name": "сейшельская рупия",
     "code": "SCR"
    },
+   "anthem": {
+    "name": "Гимн Сейшельских Островов",
+    "wikidata": "Q849850"
+   },
    "population": {
     "value": 122730,
     "year": 2025
@@ -3526,6 +4259,10 @@
    "currency": {
     "name": "суданский фунт",
     "code": "SDG"
+   },
+   "anthem": {
+    "name": "Гимн Судана",
+    "wikidata": "Q548242"
    },
    "population": {
     "value": 51662147,
@@ -3546,6 +4283,10 @@
     "name": "шведская крона",
     "code": "SEK"
    },
+   "anthem": {
+    "name": "Гимн Швеции",
+    "wikidata": "Q133261"
+   },
    "population": {
     "value": 10596620,
     "year": 2025
@@ -3564,6 +4305,10 @@
    "currency": {
     "name": "сингапурский доллар",
     "code": "SGD"
+   },
+   "anthem": {
+    "name": "Гимн Сингапура",
+    "wikidata": "Q209973"
    },
    "population": {
     "value": 6111175,
@@ -3585,6 +4330,10 @@
     "name": "фунт Святой Елены",
     "code": "SHP"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 5633,
     "year": 2016
@@ -3599,6 +4348,10 @@
    "currency": {
     "name": "евро",
     "code": "EUR"
+   },
+   "anthem": {
+    "name": "Гимн Словении",
+    "wikidata": "Q169215"
    },
    "population": {
     "value": 2132979,
@@ -3619,6 +4372,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Словакии",
+    "wikidata": "Q166944"
+   },
    "population": {
     "value": 5414429,
     "year": 2025
@@ -3637,6 +4394,10 @@
    "currency": {
     "name": "леоне",
     "code": "SLE"
+   },
+   "anthem": {
+    "name": "Гимн Сьерра-Леоне",
+    "wikidata": "Q549704"
    },
    "population": {
     "value": 8819794,
@@ -3657,6 +4418,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Сан-Марино",
+    "wikidata": "Q336291"
+   },
    "population": {
     "value": 34109,
     "year": 2025
@@ -3675,6 +4440,10 @@
    "currency": {
     "name": "франк КФА BCEAO",
     "code": "XOF"
+   },
+   "anthem": {
+    "name": "Гимн Сенегала",
+    "wikidata": "Q336299"
    },
    "population": {
     "value": 18931966,
@@ -3695,6 +4464,10 @@
     "name": "сомалийский шиллинг",
     "code": "SOS"
    },
+   "anthem": {
+    "name": "Qolobaa Calankeed",
+    "wikidata": "Q4484804"
+   },
    "population": {
     "value": 19654739,
     "year": 2025
@@ -3713,6 +4486,10 @@
    "currency": {
     "name": "сомалилендский шиллинг"
    },
+   "anthem": {
+    "name": "Гимн Сомалиленда",
+    "wikidata": "Q1133287"
+   },
    "population": {
     "value": 6500000,
     "year": 2024
@@ -3727,6 +4504,10 @@
    "currency": {
     "name": "суринамский доллар",
     "code": "SRD"
+   },
+   "anthem": {
+    "name": "Гимн Суринама",
+    "wikidata": "Q327108"
    },
    "population": {
     "value": 639850,
@@ -3747,6 +4528,10 @@
     "name": "южносуданский фунт",
     "code": "SSP"
    },
+   "anthem": {
+    "name": "Гимн Южного Судана",
+    "wikidata": "Q145497"
+   },
    "population": {
     "value": 12188788,
     "year": 2025
@@ -3766,6 +4551,9 @@
     "name": "добра Сан-Томе и Принсипи",
     "code": "STN"
    },
+   "anthem": {
+    "name": "Гимн Сан-Томе и Принсипи"
+   },
    "population": {
     "value": 240254,
     "year": 2025
@@ -3784,6 +4572,10 @@
    "currency": {
     "name": "доллар США",
     "code": "USD"
+   },
+   "anthem": {
+    "name": "Гимн Сальвадора",
+    "wikidata": "Q505728"
    },
    "population": {
     "value": 6365503,
@@ -3805,6 +4597,9 @@
     "name": "карибский гульден",
     "code": "XCG"
    },
+   "anthem": {
+    "name": "O Sweet Saint Martin's Land"
+   },
    "population": {
     "value": 43923,
     "year": 2025
@@ -3824,6 +4619,10 @@
     "name": "сирийский фунт",
     "code": "SYP"
    },
+   "anthem": {
+    "name": "Гимн Сирии",
+    "wikidata": "Q309468"
+   },
    "population": {
     "value": 25731836,
     "year": 2025
@@ -3842,6 +4641,10 @@
    "currency": {
     "name": "лилангени",
     "code": "SZL"
+   },
+   "anthem": {
+    "name": "Гимн Свазиленда",
+    "wikidata": "Q580374"
    },
    "population": {
     "value": 1256174,
@@ -3863,6 +4666,10 @@
     "name": "доллар США",
     "code": "USD"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 46855,
     "year": 2025
@@ -3881,6 +4688,10 @@
    "currency": {
     "name": "франк КФА BEAC",
     "code": "XAF"
+   },
+   "anthem": {
+    "name": "Гимн Чада",
+    "wikidata": "Q213733"
    },
    "population": {
     "value": 21003705,
@@ -3917,6 +4728,10 @@
     "name": "франк КФА BCEAO",
     "code": "XOF"
    },
+   "anthem": {
+    "name": "Гимн Того",
+    "wikidata": "Q862755"
+   },
    "population": {
     "value": 8591626,
     "year": 2025
@@ -3935,6 +4750,10 @@
    "currency": {
     "name": "тайский бат",
     "code": "THB"
+   },
+   "anthem": {
+    "name": "Гимн Таиланда",
+    "wikidata": "Q207868"
    },
    "population": {
     "value": 71619863,
@@ -3955,6 +4774,10 @@
     "name": "таджикский сомони",
     "code": "TJS"
    },
+   "anthem": {
+    "name": "Гимн Таджикистана",
+    "wikidata": "Q191802"
+   },
    "population": {
     "value": 10786734,
     "year": 2025
@@ -3973,6 +4796,10 @@
    "currency": {
     "name": "доллар США",
     "code": "USD"
+   },
+   "anthem": {
+    "name": "Гимн Восточного Тимора",
+    "wikidata": "Q327746"
    },
    "population": {
     "value": 1418517,
@@ -3993,6 +4820,10 @@
     "name": "туркменский манат",
     "code": "TMT"
    },
+   "anthem": {
+    "name": "Гимн Туркменистана",
+    "wikidata": "Q26693"
+   },
    "population": {
     "value": 7618847,
     "year": 2025
@@ -4011,6 +4842,10 @@
    "currency": {
     "name": "тунисский динар",
     "code": "TND"
+   },
+   "anthem": {
+    "name": "Гимн Туниса",
+    "wikidata": "Q682679"
    },
    "population": {
     "value": 12348573,
@@ -4031,6 +4866,10 @@
     "name": "тонганская паанга",
     "code": "TOP"
    },
+   "anthem": {
+    "name": "Гимн Тонга",
+    "wikidata": "Q755676"
+   },
    "population": {
     "value": 103742,
     "year": 2025
@@ -4049,6 +4888,10 @@
    "currency": {
     "name": "турецкая лира",
     "code": "TRY"
+   },
+   "anthem": {
+    "name": "Марш независимости",
+    "wikidata": "Q344452"
    },
    "population": {
     "value": 85878556,
@@ -4069,6 +4912,10 @@
     "name": "доллар Тринидада и Тобаго",
     "code": "TTD"
    },
+   "anthem": {
+    "name": "Гимн Тринидада и Тобаго",
+    "wikidata": "Q849863"
+   },
    "population": {
     "value": 1367764,
     "year": 2025
@@ -4087,6 +4934,10 @@
    "currency": {
     "name": "австралийский доллар",
     "code": "AUD"
+   },
+   "anthem": {
+    "name": "Гимн Тувалу",
+    "wikidata": "Q756708"
    },
    "population": {
     "value": 9492,
@@ -4107,6 +4958,10 @@
     "name": "новый тайваньский доллар",
     "code": "TWD"
    },
+   "anthem": {
+    "name": "Гимн Китайской Республики",
+    "wikidata": "Q864979"
+   },
    "population": {
     "value": 23262544,
     "year": 2026
@@ -4121,6 +4976,10 @@
    "currency": {
     "name": "танзанийский шиллинг",
     "code": "TZS"
+   },
+   "anthem": {
+    "name": "Гимн Танзании",
+    "wikidata": "Q154035"
    },
    "population": {
     "value": 70545865,
@@ -4141,6 +5000,10 @@
     "name": "украинская гривна",
     "code": "UAH"
    },
+   "anthem": {
+    "name": "Ще не вмерла України і слава, і воля",
+    "wikidata": "Q161744"
+   },
    "population": {
     "value": 38980376,
     "year": 2025
@@ -4159,6 +5022,10 @@
    "currency": {
     "name": "угандийский шиллинг",
     "code": "UGX"
+   },
+   "anthem": {
+    "name": "Гимн Уганды",
+    "wikidata": "Q110193"
    },
    "population": {
     "value": 51384894,
@@ -4179,6 +5046,10 @@
     "name": "доллар США",
     "code": "USD"
    },
+   "anthem": {
+    "name": "Знамя, усыпанное звёздами",
+    "wikidata": "Q44696"
+   },
    "population": {
     "value": 341784857,
     "year": 2025
@@ -4197,6 +5068,10 @@
    "currency": {
     "name": "уругвайское песо",
     "code": "UYU"
+   },
+   "anthem": {
+    "name": "Гимн Уругвая",
+    "wikidata": "Q336306"
    },
    "population": {
     "value": 3384688,
@@ -4217,6 +5092,10 @@
     "name": "узбекский сум",
     "code": "UZS"
    },
+   "anthem": {
+    "name": "Гимн Узбекистана",
+    "wikidata": "Q120143"
+   },
    "population": {
     "value": 37053428,
     "year": 2025
@@ -4236,6 +5115,10 @@
     "name": "евро",
     "code": "EUR"
    },
+   "anthem": {
+    "name": "Гимн Ватикана",
+    "wikidata": "Q190226"
+   },
    "population": {
     "value": 949,
     "year": 2024
@@ -4250,6 +5133,10 @@
    "currency": {
     "name": "восточно-карибский доллар",
     "code": "XCD"
+   },
+   "anthem": {
+    "name": "Гимн Сент-Винсента и Гренадин",
+    "wikidata": "Q1064024"
    },
    "population": {
     "value": 99924,
@@ -4269,6 +5156,10 @@
    "currency": {
     "name": "суверенный боливар",
     "code": "VES"
+   },
+   "anthem": {
+    "name": "Гимн Венесуэлы",
+    "wikidata": "Q208153"
    },
    "population": {
     "value": 28516896,
@@ -4290,6 +5181,10 @@
     "name": "доллар США",
     "code": "USD"
    },
+   "anthem": {
+    "name": "Боже, храни Короля",
+    "wikidata": "Q40807"
+   },
    "population": {
     "value": 39732,
     "year": 2025
@@ -4305,6 +5200,10 @@
    "currency": {
     "name": "доллар США",
     "code": "USD"
+   },
+   "anthem": {
+    "name": "Гимн Американских Виргинских островов",
+    "wikidata": "Q1209589"
    },
    "population": {
     "value": 103792,
@@ -4325,6 +5224,10 @@
     "name": "вьетнамский донг",
     "code": "VND"
    },
+   "anthem": {
+    "name": "Гимн Вьетнама",
+    "wikidata": "Q208016"
+   },
    "population": {
     "value": 101598527,
     "year": 2025
@@ -4343,6 +5246,10 @@
    "currency": {
     "name": "вату",
     "code": "VUV"
+   },
+   "anthem": {
+    "name": "Yumi Yumi Yumi",
+    "wikidata": "Q272751"
    },
    "population": {
     "value": 335169,
@@ -4364,6 +5271,10 @@
     "name": "французский тихоокеанский франк",
     "code": "XPF"
    },
+   "anthem": {
+    "name": "Марсельеза",
+    "wikidata": "Q41180"
+   },
    "population": {
     "value": 11558,
     "year": 2018
@@ -4378,6 +5289,10 @@
    "currency": {
     "name": "самоанская тала",
     "code": "WST"
+   },
+   "anthem": {
+    "name": "Гимн Самоа",
+    "wikidata": "Q1061851"
    },
    "population": {
     "value": 219306,
@@ -4398,6 +5313,10 @@
     "name": "йеменский риал",
     "code": "YER"
    },
+   "anthem": {
+    "name": "Гимн Йемена",
+    "wikidata": "Q203048"
+   },
    "population": {
     "value": 41773878,
     "year": 2025
@@ -4416,6 +5335,10 @@
    "currency": {
     "name": "южноафриканский рэнд",
     "code": "ZAR"
+   },
+   "anthem": {
+    "name": "Гимн Южно-Африканской Республики",
+    "wikidata": "Q231725"
    },
    "population": {
     "value": 64747319,
@@ -4436,6 +5359,10 @@
     "name": "замбийская квача",
     "code": "ZMW"
    },
+   "anthem": {
+    "name": "Гимн Замбии",
+    "wikidata": "Q463375"
+   },
    "population": {
     "value": 21913874,
     "year": 2025
@@ -4454,6 +5381,9 @@
    "currency": {
     "name": "зимбабвийский золотой",
     "code": "ZWG"
+   },
+   "anthem": {
+    "name": "Гимн Зимбабве"
    },
    "population": {
     "value": 16950795,

@@ -9,6 +9,7 @@ import sys
 from common import DATA, ROOT, natural_earth_features, write_json
 
 SOURCES = ROOT / "content" / "facts"
+SIGHT_IMAGES = ROOT / "content" / "sight_images.json"
 PACKS = DATA / "facts"
 MAX_PACK_KB = 350
 
@@ -41,27 +42,40 @@ PACK_BY_SUBREGION = {
 PACK_BY_ID = {"gs": "america-south", "hm": "africa", "io": "africa", "ioa": "asia-south", "tf": "africa"}
 
 
-def published(content: dict) -> dict:
-    """The facts without their sources: the page does not show them, and anyone can read what is in the artifact."""
+def sight_images() -> dict[str, str]:
+    """Commons file by article title. The file is optional: facts can be packed before images are collected."""
+    return json.loads(SIGHT_IMAGES.read_text(encoding="utf-8")) if SIGHT_IMAGES.is_file() else {}
+
+
+def published(content: dict, images: dict[str, str]) -> dict:
+    """The facts without their sources, which the page does not show, and the sights with their photos."""
 
     def strip(facts: list[dict]) -> list[dict]:
         return [{key: value for key, value in fact.items() if key != "source"} for fact in facts]
+
+    def illustrate(sights: list[dict]) -> list[dict]:
+        return [s | {"image": images[s["wiki"]]} if s.get("wiki") in images else s for s in sights]
 
     result = dict(content)
     if "country" in content:
         result["country"] = strip(content["country"])
     if "cities" in content:
         result["cities"] = {city: strip(facts) for city, facts in content["cities"].items()}
+    if "sights" in content:
+        result["sights"] = illustrate(content["sights"])
+    if "citySights" in content:
+        result["citySights"] = {city: illustrate(sights) for city, sights in content["citySights"].items()}
     return result
 
 
 def main() -> None:
     subregions = {feature["id"]: feature["properties"]["SUBREGION"] for feature in natural_earth_features()}
+    images = sight_images()
     index, packs = {}, {}
     for path in sorted(SOURCES.glob("*.json")):
         id_ = path.stem
         index[id_] = PACK_BY_ID.get(id_) or PACK_BY_SUBREGION[subregions[id_]]
-        packs.setdefault(index[id_], {})[id_] = published(json.loads(path.read_text(encoding="utf-8")))
+        packs.setdefault(index[id_], {})[id_] = published(json.loads(path.read_text(encoding="utf-8")), images)
 
     # Packs of an earlier grouping would stay published otherwise.
     for path in PACKS.glob("*.json"):

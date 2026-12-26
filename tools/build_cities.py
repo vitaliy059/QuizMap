@@ -4,13 +4,14 @@ import csv
 import hashlib
 import json
 import re
+import time
 import unicodedata
 import urllib.parse
 from collections import Counter
 from itertools import batched
 
-from build_countries import latest
-from common import DATA, ROOT, fetch, write_json
+from build_countries import best_ranked, latest
+from common import CACHE, DATA, ROOT, fetch, write_json
 
 BATCH = 50  # the Wikipedia API takes no more titles per request
 TITLES_URL = (
@@ -28,13 +29,25 @@ QUERY = """
         FILTER NOT EXISTS { ?s pq:P518 ?part FILTER(?part != wd:Q10279808) }
       }
     }"""
+# Apart from QUERY: a change there would throw away the cached populations that the overrides were checked against.
+IMAGE_BATCH = 200
+IMAGE_QUERY = """
+    SELECT ?item ?image ?rank WHERE {
+      VALUES ?item { %s }
+      ?item p:P18 ?s. ?s ps:P18 ?image; wikibase:rank ?rank.
+      FILTER(?rank != wikibase:DeprecatedRank)
+    }"""
+PAUSE = 1  # seconds between requests
 # Letters that have no decomposition into a Latin letter and a diacritic.
 LETTERS = str.maketrans({"ı": "i", "ł": "l", "ø": "o", "đ": "d", "ß": "ss", "æ": "ae", "'": "", "’": "", "ʻ": ""})
 
 
 def fetch_batch(kind: str, url: str) -> dict:
     # The hash ties the cached answer to the question: editing the list refetches only what changed.
-    return json.loads(fetch(url, f"cities_{kind}_{hashlib.sha1(url.encode()).hexdigest()[:12]}.json"))
+    name = f"cities_{kind}_{hashlib.sha1(url.encode()).hexdigest()[:12]}.json"
+    if not (CACHE / name).exists():
+        time.sleep(PAUSE)
+    return json.loads(fetch(url, name))
 
 
 def find_items(titles: list[str]) -> dict[str, str]:
@@ -55,15 +68,21 @@ def find_items(titles: list[str]) -> dict[str, str]:
     return items
 
 
-def query_wikidata(qids: list[str]) -> dict[str, list[dict]]:
+def query_wikidata(kind: str, query: str, qids: list[str], size: int) -> dict[str, list[dict]]:
     grouped: dict[str, list[dict]] = {qid: [] for qid in qids}
-    for batch in batched(qids, BATCH):
-        sparql = QUERY % " ".join(f"wd:{qid}" for qid in batch)
+    for batch in batched(qids, size):
+        sparql = query % " ".join(f"wd:{qid}" for qid in batch)
         url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(sparql)
-        for binding in fetch_batch("wikidata", url)["results"]["bindings"]:
+        for binding in fetch_batch(kind, url)["results"]["bindings"]:
             row = {key: cell["value"] for key, cell in binding.items()}
             grouped[row["item"].rsplit("/", 1)[-1]].append(row)
     return grouped
+
+
+def pick_image(rows: list[dict]) -> str | None:
+    """Commons file name; the alphabet decides between equals, because the query keeps no order."""
+    names = sorted(urllib.parse.unquote(row["image"].rsplit("/", 1)[-1]) for row in best_ranked(rows))
+    return names[0] if names else None
 
 
 def slug(title: str) -> str:
@@ -88,7 +107,9 @@ def main() -> None:
         qids[row["id"]] = overrides.get(row["id"], {}).get("wikidata", items[row["nameEn"]])
     if unknown := overrides.keys() - qids.keys():
         raise SystemExit(f"city_overrides.json: unknown cities {sorted(unknown)}")
-    facts = query_wikidata(sorted(set(qids.values())))
+    unique = sorted(set(qids.values()))
+    facts = query_wikidata("wikidata", QUERY, unique, BATCH)
+    images = query_wikidata("images", IMAGE_QUERY, unique, IMAGE_BATCH)
 
     cities = []
     for row in rows:
@@ -105,11 +126,16 @@ def main() -> None:
         population = overrides.get(id_, {}).get("population") or latest([f for f in facts[qid] if "value" in f])
         if population:
             city["population"] = population
+        # A null override drops a picture that is worse than none.
+        if image := overrides.get(id_, {}).get("image", pick_image(images[qid])):
+            city["image"] = image
         cities.append(city | {"wikidata": qid})
 
     write_json(DATA / "cities.json", {"cities": cities}, indent=1)
     missing = [city["id"] for city in cities if "population" not in city]
     print(f"cities.json: {len(cities)} cities\nwithout population ({len(missing)}): {' '.join(missing)}")
+    no_image = [city["id"] for city in cities if "image" not in city]
+    print(f"without image ({len(no_image)}): {' '.join(no_image)}")
 
 
 if __name__ == "__main__":

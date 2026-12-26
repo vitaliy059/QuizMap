@@ -1,6 +1,7 @@
 """Download flags and coats of arms from Wikimedia Commons into site/media.
 
-Writes site/data/media.json (what the site shows) and content/media_sources.json (credits).
+Writes site/data/media.json (what the site shows), content/media_sources.json (where every file came from)
+and site/data/credits.json (the same for the public page).
 """
 
 import hashlib
@@ -151,6 +152,15 @@ def plain(text: str) -> str:
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", text)).split())
 
 
+def credits(sources: dict[str, dict]) -> list[dict]:
+    kinds = {options["folder"]: kind for kind, options in KINDS.items()}
+    result = []
+    for path, source in sources.items():
+        entry = {"id": Path(path).stem, "kind": kinds[Path(path).parent.name], "file": source["file"], "url": source["page"]}
+        result.append(entry | {key: source[key] for key in ("license", "author") if key in source})
+    return sorted(result, key=lambda entry: (entry["id"], entry["kind"]))
+
+
 def main() -> None:
     countries = json.loads((DATA / "countries.json").read_text(encoding="utf-8"))["countries"]
     picked = pick_files(countries)
@@ -199,6 +209,7 @@ def main() -> None:
 
     write_json(DATA / "media.json", dict(sorted(media.items())), indent=1)
     write_json(ROOT / "content" / "media_sources.json", dict(sorted(sources.items())), indent=1)
+    write_json(DATA / "credits.json", credits(sources), indent=1)
 
     for kind in KINDS:
         missing = [c["id"] for c in countries if c["id"] not in picked[kind]]

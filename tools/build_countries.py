@@ -56,6 +56,18 @@ QUERIES = {
                 pq:P585 ?date; wikibase:rank ?rank.
           FILTER(?rank != wikibase:DeprecatedRank)
         }""",
+    # The few anthems without a Russian label have their original title in the English one.
+    "anthems": """
+        SELECT ?item ?name ?rank ?anthem ?article WHERE {
+          VALUES ?item { %s }
+          ?item p:P85 ?s. ?s ps:P85 ?anthem; wikibase:rank ?rank.
+          FILTER(?rank != wikibase:DeprecatedRank)
+          FILTER NOT EXISTS { ?s pq:P582 ?end }
+          OPTIONAL { ?anthem rdfs:label ?ru FILTER(LANG(?ru) = "ru") }
+          OPTIONAL { ?anthem rdfs:label ?en FILTER(LANG(?en) = "en") }
+          BIND(COALESCE(?ru, ?en) AS ?name)
+          OPTIONAL { ?article schema:about ?anthem; schema:isPartOf <https://ru.wikipedia.org/> }
+        }""",
 }
 
 
@@ -116,20 +128,22 @@ def main() -> None:
         else:
             country["kind"] = "un"
 
-        for field in ("capitals", "currencies"):
-            rows = best_ranked(wikidata[field].get(qid, []))
-            options = {row["name"]: row for row in rows}
-            manual = "capital" if field == "capitals" else "currency"
-            if len(options) > 1 and manual not in overrides.get(id_, {}):
+        for query, field in (("capitals", "capital"), ("currencies", "currency"), ("anthems", "anthem")):
+            options = {row["name"]: row for row in best_ranked(wikidata[query].get(qid, []))}
+            if len(options) > 1 and field not in overrides.get(id_, {}):
                 raise SystemExit(f"{id_}: pick one in overrides.json, {field}: " + ", ".join(sorted(options)))
             if options:
                 name, row = min(options.items())
-                if field == "capitals":
-                    country["capital"] = name
-                else:
-                    # Labels are capitalised at random; a currency is a common noun.
+                if field == "capital":
+                    country[field] = name
+                elif field == "currency":
+                    # Labels are capitalised at random; a currency is a common noun, an anthem is a title.
                     name = name[0].lower() + name[1:]
-                    country["currency"] = {"name": name} | ({"code": row["code"]} if "code" in row else {})
+                    country[field] = {"name": name} | ({"code": row["code"]} if "code" in row else {})
+                else:
+                    # The page links to the article through the id, so an id without an article is useless.
+                    name = name[0].upper() + name[1:]
+                    country[field] = {"name": name} | ({"wikidata": row["anthem"]} if "article" in row else {})
 
         # Territories without an ISO code are absent from the World Bank, except Kosovo.
         iso3 = "XKX" if id_ == "kos" else props["ISO_A3_EH"] if len(id_) == 2 else None
