@@ -13,6 +13,15 @@ KINDS = {"un", "observer", "partial", "dependency"}
 # The 1:50m coastline cuts off harbours and small islands; a wrong Wikidata match is much farther away.
 COAST_TOLERANCE_KM = 10
 
+FACTS = DATA / "facts"
+TOPICS = {"история", "география", "культура", "природа", "экономика", "политика", "люди", "спорт", "наука", "символы"}
+SOURCE = re.compile(r"https://(ru|en)\.wikipedia\.org/wiki/(\S+)")
+# [[article]] or [[article|the word as it stands in the sentence]]
+TERM = re.compile(r"\[\[([^\[\]|]*[^\[\]|\s][^\[\]|]*)(?:\|([^\[\]|]*[^\[\]|\s][^\[\]|]*))?\]\]")
+MAX_FACT_LENGTH = 350
+MAX_TERMS = 2
+MAX_NOTE_LENGTH = 100
+
 
 def load(name: str):
     return json.loads((DATA / name).read_text(encoding="utf-8"))
@@ -81,6 +90,115 @@ def check_cities(cities: list[dict], countries: list[dict], topology: dict) -> t
     return problems, warnings
 
 
+def check_fact(fact, is_country: bool) -> tuple[list[str], list[str]]:
+    fields = {"text", "source"} | ({"topic"} if is_country else set())
+    if not isinstance(fact, dict):
+        return ["not an object"], []
+    problems = [f"unexpected field '{field}'" for field in sorted(fact.keys() - fields)]
+    text, source, topic = fact.get("text"), fact.get("source"), fact.get("topic")
+    if not isinstance(source, str) or not SOURCE.fullmatch(source):
+        problems.append(f"source is not a ru/en Wikipedia article address: {source}")
+    if is_country and (not isinstance(topic, str) or topic not in TOPICS):
+        problems.append(f"unknown topic {topic}")
+    if not isinstance(text, str) or not text.strip():
+        return [*problems, "no text"], []
+    # Whatever brackets survive the removal of well-formed terms are broken; "[]" is left by "[[[a]]]".
+    if re.search(r"\[\[|\]\]|\[\]", TERM.sub("", text)):
+        problems.append(f"broken [[term]] markup: {text}")
+    warnings = []
+    # Readers see the text without markup, so that is what has to be short.
+    if (length := len(TERM.sub(lambda term: term[2] or term[1], text))) > MAX_FACT_LENGTH:
+        warnings.append(f"{length} characters long")
+    if (terms := len(TERM.findall(text))) > MAX_TERMS:
+        warnings.append(f"{terms} marked terms")
+    return problems, warnings
+
+
+def check_sight(sight) -> tuple[list[str], list[str]]:
+    if not isinstance(sight, dict):
+        return ["not an object"], []
+    problems = [f"unexpected field '{field}'" for field in sorted(sight.keys() - {"name", "wiki", "note"})]
+    problems += [
+        f"empty or non-text {field}"
+        for field in ("name", "wiki", "note")
+        if (field == "name" or field in sight) and not (isinstance(sight.get(field), str) and sight[field].strip())
+    ]
+    if re.search(r"http|[\[\]]", str(sight.get("wiki", ""))):
+        problems.append(f"wiki must be a plain article title: {sight['wiki']}")
+    length = len(str(sight.get("note", "")))
+    return problems, [f"note is {length} characters long"] if length > MAX_NOTE_LENGTH else []
+
+
+def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], list[str], str]:
+    known = {country["id"] for country in countries}
+    city_country = {city["id"]: city["country"] for city in cities}
+    problems, warnings = [], []
+    totals = dict.fromkeys(("country", "cities", "sights", "citySights"), 0)
+    # Which countries or cities have at least one entry under each key.
+    covered = {key: set() for key in totals}
+    for path in sorted(FACTS.glob("*.json")):
+        id_, name = path.stem, f"facts/{path.name}"
+        if id_ not in known:
+            problems.append(f"{name}: unknown country {id_}")
+        try:
+            content = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError as error:
+            problems.append(f"{name}: not valid JSON: {error}")
+            continue
+        if not isinstance(content, dict):
+            problems.append(f"{name}: the top level must be an object")
+            continue
+        problems += [f"{name}: unexpected key '{key}'" for key in sorted(content.keys() - totals.keys())]
+
+        groups = [(key, id_, key, content[key]) for key in ("country", "sights") if key in content]
+        for key in ("cities", "citySights"):
+            by_city = content.get(key, {})
+            if not isinstance(by_city, dict):
+                problems.append(f"{name}: '{key}' must be an object")
+                continue
+            for city, entries in by_city.items():
+                if city not in city_country:
+                    problems.append(f"{name}: {key}: unknown city {city}")
+                elif city_country[city] != id_:
+                    problems.append(f"{name}: {key}: city {city} belongs to {city_country[city]}")
+                groups.append((key, city, f"{key}.{city}", entries))
+
+        fact_places = {}
+        for key, owner, label, entries in groups:
+            if not isinstance(entries, list):
+                problems.append(f"{name}: {label}: must be a list")
+                continue
+            totals[key] += len(entries)
+            if entries:
+                covered[key].add(owner)
+            is_fact = key in ("country", "cities")
+            # A fact must not repeat anywhere in the file; namesake sights in different cities are fine.
+            first_seen = fact_places if is_fact else {}
+            for number, entry in enumerate(entries, 1):
+                place = f"{label} #{number}"
+                entry_problems, entry_warnings = check_fact(entry, key == "country") if is_fact else check_sight(entry)
+                problems += [f"{name}: {place}: {problem}" for problem in entry_problems]
+                warnings += [f"{name}: {place}: {warning}" for warning in entry_warnings]
+                field = "text" if is_fact else "name"
+                value = entry.get(field) if isinstance(entry, dict) else None
+                if isinstance(value, str) and value.strip():
+                    if (first := first_seen.setdefault(value.strip(), place)) != place:
+                        problems.append(f"{name}: {place}: same {field} as {first}")
+        bare = [city for city, country in city_country.items() if country == id_ and city not in covered["cities"]]
+        if bare:
+            warnings.append(f"{name}: cities without facts: {' '.join(bare)}")
+
+    with_facts = len(covered["country"] & known)
+    summary = (
+        f"facts: {with_facts} countries have them, {len(known) - with_facts} do not; "
+        f"{totals['country']} about countries, {totals['cities']} about cities; "
+        f"{len(city_country.keys() - covered['cities'])} cities without facts\n"
+        f"sights: {totals['sights']} in countries, {totals['citySights']} in cities; "
+        f"{len(city_country.keys() - covered['citySights'])} cities without sights"
+    )
+    return problems, warnings, summary
+
+
 def main() -> None:
     problems = []
     countries = load("countries.json")["countries"]
@@ -115,7 +233,9 @@ def main() -> None:
         problems.append(f"{un_members} UN members instead of 193")
 
     city_problems, warnings = check_cities(cities, countries, topology)
-    problems += city_problems
+    fact_problems, fact_warnings, facts_summary = check_facts(countries, cities)
+    problems += city_problems + fact_problems
+    warnings += fact_warnings
 
     for id_, files in load("media.json").items():
         if id_ not in known:
@@ -130,6 +250,7 @@ def main() -> None:
     for field in ("capital", "currency", "population", "gdpPerCapita"):
         missing = [c["id"] for c in countries if field not in c]
         print(f"without {field} ({len(missing)}): {' '.join(missing)}")
+    print(facts_summary)
     sys.exit(bool(problems))
 
 
