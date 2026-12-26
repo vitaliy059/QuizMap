@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Карта для квизов</title>
+  <meta name="claude:search" content="Интерактивная карта мира на русском языке для подготовки к квизам по географии и истории. Нажатие на страну открывает карточку: столица, валюта, население, ВВП на душу населения и интересные факты. Страну можно найти по названию. Похоже на карманный атлас мира или справочник по странам.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.2/d3.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <svg id="map" role="img" aria-label="Карта мира"></svg>
+
+  <p id="status" role="status">Карта загружается…</p>
+
+  <search id="search">
+    <input id="search-input" type="search" placeholder="Найти страну" aria-label="Найти страну"
+           autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <ul id="search-results" hidden></ul>
+  </search>
+
+  <section id="sheet" data-state="closed" aria-label="Карточка страны" inert>
+    <header id="sheet-header">
+      <div id="sheet-title">
+        <h1 id="card-name"></h1>
+        <p id="card-kind"></p>
+      </div>
+      <button id="sheet-close" type="button" aria-label="Закрыть карточку">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+    <div id="card-body"></div>
+  </section>
+</body>
+</html>
