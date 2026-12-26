@@ -1,4 +1,4 @@
-"""Check site/data for missing fields, id mismatches and broken links. Exits 1 on problems."""
+"""Check site/data and content/facts for missing fields, id mismatches and broken links. Exits 1 on problems."""
 
 import json
 import re
@@ -7,13 +7,13 @@ from itertools import pairwise
 from math import cos, hypot, inf, radians
 
 from build_countries import NO_CARD
+from build_facts import PACKS, SOURCES, published
 from common import DATA
 
 KINDS = {"un", "observer", "partial", "dependency"}
 # The 1:50m coastline cuts off harbours and small islands; a wrong Wikidata match is much farther away.
 COAST_TOLERANCE_KM = 10
 
-FACTS = DATA / "facts"
 TOPICS = {"история", "география", "культура", "природа", "экономика", "политика", "люди", "спорт", "наука", "символы"}
 SOURCE = re.compile(r"https://(ru|en)\.wikipedia\.org/wiki/(\S+)")
 # [[article]] or [[article|the word as it stands in the sentence]]
@@ -136,7 +136,7 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
     totals = dict.fromkeys(("country", "cities", "sights", "citySights"), 0)
     # Which countries or cities have at least one entry under each key.
     covered = {key: set() for key in totals}
-    for path in sorted(FACTS.glob("*.json")):
+    for path in sorted(SOURCES.glob("*.json")):
         id_, name = path.stem, f"facts/{path.name}"
         if id_ not in known:
             problems.append(f"{name}: unknown country {id_}")
@@ -199,6 +199,34 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
     return problems, warnings, summary
 
 
+def check_packs() -> list[str]:
+    """Compare the published packs with their sources, which must be well-formed by now."""
+    if not (PACKS / "index.json").is_file():
+        return ["data/facts/index.json: missing, run build_facts.py"]
+    index = load("facts/index.json")
+    packs = {path.stem: load(f"facts/{path.name}") for path in PACKS.glob("*.json") if path.stem != "index"}
+    sources = {path.stem: path for path in sorted(SOURCES.glob("*.json"))}
+    problems = []
+    for id_, path in sources.items():
+        pack = index.get(id_)
+        if pack is None:
+            problems.append(f"facts/{id_}.json: not in data/facts/index.json")
+        elif pack not in packs:
+            problems.append(f"facts/{id_}.json: pack data/facts/{pack}.json does not exist")
+        elif id_ not in packs[pack]:
+            problems.append(f"facts/{id_}.json: not in its pack data/facts/{pack}.json")
+        elif packs[pack][id_] != published(json.loads(path.read_text(encoding="utf-8"))):
+            problems.append(f"facts/{id_}.json: data/facts/{pack}.json is out of date")
+    problems += [f"data/facts/index.json: {id_} has no source file" for id_ in sorted(index.keys() - sources.keys())]
+    problems += [
+        f"data/facts/{pack}.json: {id_} does not belong there"
+        for pack, countries in sorted(packs.items())
+        for id_ in sorted(countries)
+        if index.get(id_) != pack
+    ]
+    return [f"{problem}, run build_facts.py" for problem in problems]
+
+
 def main() -> None:
     problems = []
     countries = load("countries.json")["countries"]
@@ -234,7 +262,8 @@ def main() -> None:
 
     city_problems, warnings = check_cities(cities, countries, topology)
     fact_problems, fact_warnings, facts_summary = check_facts(countries, cities)
-    problems += city_problems + fact_problems
+    # Malformed sources cannot be packed, so they are reported first.
+    problems += city_problems + (fact_problems or check_packs())
     warnings += fact_warnings
 
     for id_, files in load("media.json").items():

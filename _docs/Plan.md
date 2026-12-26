@@ -10,7 +10,7 @@
 |---|---|
 | Данные | `tools/`, `site/data/` |
 | Интерфейс | `site/index.html`, `site/css/`, `site/js/`, `.claude/launch.json` |
-| Контент | `content/`, `site/data/facts/` |
+| Контент | `content/` |
 | Медиа | `site/media/`, `site/data/media.json` |
 
 Волны:
@@ -88,7 +88,7 @@ _docs/
 
 `media.json` — `{ "kz": { "flag": "media/flags/kz.svg", "arms": "media/arms/kz.webp" } }`; чего у страны нет, того нет и в записи.
 
-`facts/<id>.json`:
+`content/facts/<id>.json` — исходник, по файлу на страну. На сайт факты идут пачками по регионам: `site/data/facts/<пачка>.json` — объект «id страны → её запись без `source`», `site/data/facts/index.json` — «id страны → имя пачки». По файлу на страну публиковать нельзя: в версии артефакта помещается 512 файлов. Формат исходника:
 
 ```json
 {

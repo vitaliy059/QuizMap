@@ -24,7 +24,7 @@
  * @property {string} [wikidata]
  *
  * @typedef {{ country: Country, city?: City }} Place something with a card of its own
- * @typedef {{ text: string, source: string, topic?: string }} Fact source is for checking, the card does not show it
+ * @typedef {{ text: string, topic?: string }} Fact
  * @typedef {{ name: string, wiki?: string, note?: string }} Sight wiki is the title of the Russian article
  * @typedef {{ country?: Fact[], cities?: Record<string, Fact[]>, sights?: Sight[], citySights?: Record<string, Sight[]> }} Facts
  * @typedef {{ flag?: string, arms?: string }} Media
@@ -41,10 +41,14 @@ async function fetchJson(path) {
 /** Country ids have no hyphens, so the two kinds of anchors cannot clash. */
 export const cityHash = (city) => `city-${city.id}`;
 
+/** @type {Record<string, string>} country id -> name of the regional file with its facts */
+let factPacks = {};
+
 export async function loadAtlas() {
-  const [world, countries, cities, media] = await Promise.all(
-    ['world.topo', 'countries', 'cities', 'media'].map((name) => fetchJson(`data/${name}.json`)),
+  const [world, countries, cities, media, packs] = await Promise.all(
+    ['world.topo', 'countries', 'cities', 'media', 'facts/index'].map((name) => fetchJson(`data/${name}.json`)),
   );
+  factPacks = packs ?? {};
   /** @type {Map<string, Place>} by URL anchor */
   const places = new Map(countries.countries.map((country) => [country.id, { country }]));
   for (const city of cities?.cities ?? []) places.set(cityHash(city), { city, country: places.get(city.country).country });
@@ -56,5 +60,21 @@ export async function loadAtlas() {
   };
 }
 
+/** @type {Map<string, Promise<Record<string, Facts> | null>>} promises, so that two quick openings share a request */
+const packRequests = new Map();
+
+function loadPack(name) {
+  if (!packRequests.has(name)) {
+    const request = fetchJson(`data/facts/${name}.json`);
+    packRequests.set(name, request);
+    // A dropped connection must not leave the whole region without facts until a reload.
+    request.catch(() => packRequests.delete(name));
+  }
+  return packRequests.get(name);
+}
+
 /** @returns {Promise<Facts | null>} */
-export const loadFacts = (id) => fetchJson(`data/facts/${id}.json`);
+export async function loadFacts(id) {
+  const name = factPacks[id];
+  return (name && (await loadPack(name))?.[id]) || null;
+}

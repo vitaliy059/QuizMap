@@ -12,7 +12,8 @@ from collections import defaultdict
 from collections.abc import Iterable, Iterator
 from urllib.parse import quote, unquote
 
-from check_data import FACTS, SOURCE, TERM
+from build_facts import SOURCES
+from check_data import SOURCE, TERM
 from common import CACHE, fetch
 
 BATCH = 50  # API limit for anonymous requests
@@ -30,7 +31,7 @@ def normalize(title: str) -> str:
 def collect() -> dict[str, dict[str, list[str]]]:
     """Places where each article is mentioned: language -> title -> places."""
     places = {"ru": defaultdict(list), "en": defaultdict(list)}
-    for path in sorted(FACTS.glob("*.json")):
+    for path in sorted(SOURCES.glob("*.json")):
         try:
             content = json.loads(path.read_text(encoding="utf-8"))
             sights = {"sights": content.get("sights", [])}

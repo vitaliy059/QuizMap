@@ -40,6 +40,7 @@
 
 - Запросы к чужим хостам (`fetch`, XHR, WebSocket) заблокированы, **внешние картинки и аудио не грузятся**. Тайловые карты (OSM и т. п.) поэтому невозможны: карта рисуется вектором из своих геоданных, а флаги, гербы и гимны лежат файлами рядом со страницей и берутся по относительным путям.
 - Скрипты и стили — только инлайн, свои файлы или CDN из белого списка (предпочтительно `cdnjs.cloudflare.com`, также `cdn.jsdelivr.net/npm/`, `unpkg.com`).
+- **В одной версии артефакта не больше 512 файлов.** Сейчас их 494, из них 471 — флаги и гербы. Поэтому факты публикуются пачками по регионам, а не по файлу на страну, и поэтому гимны по файлу на страну сюда не поместятся: сначала придётся объединять медиа или хранить аудио иначе.
 - Одна публикация — до 256 файлов, 32 МБ на файл, 64 МБ всего. Что не влезло, доливается следующими публикациями (режим patch: меняются только названные файлы).
 - В URL проходит только простой якорь `#name` — на нём и строится навигация (`#kz`). Путей и query-строк нет.
 - `alert`/`confirm`/`prompt`, скачивание файлов, геолокация, service worker — недоступны.
@@ -55,11 +56,12 @@ site/                 # публикуется как артефакт как е
   css/style.css
   js/                 # main (связка, якорь), data (загрузка, типы), map, sheet (панель), card, search
   data/               # world.topo.json, countries.json, cities.json, media.json — сгенерировано
-  data/facts/<id>.json # факты и достопримечательности — написаны руками
+  data/facts/         # сгенерировано: десять пачек фактов по регионам и index.json
   media/              # flags/, arms/ — скачано скриптом
 content/cities.csv    # отобранный руками список городов
+content/facts/<id>.json # факты и достопримечательности — написаны руками, по файлу на страну
 content/media_sources.json # откуда каждый флаг и герб, лицензия и автор
-tools/                # uv-проект: build_geo, build_countries, build_cities, build_media, check_data, check_fact_links, overrides.json, city_overrides.json
+tools/                # uv-проект: build_geo, build_countries, build_cities, build_media, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json
 _docs/Plan.md         # план, форматы данных, разделение файлов между агентами
 _docs/Interface.md    # решения по интерфейсу
 _docs/Facts.md        # правила написания и проверки фактов
@@ -72,6 +74,7 @@ _docs/Facts.md        # правила написания и проверки ф
 - Просмотр: конфигурация `quizmap` из `.claude/launch.json` (в git не идёт) либо `uv run --no-project python -m http.server 8137 --directory site`, затем http://localhost:8137. Системный `python` на этой машине — заглушка Windows Store, всё запускается через `uv`.
 - Данные, из корня репозитория: `uv run --directory tools build_geo.py`, `build_countries.py`, `build_cities.py`, `check_data.py`. Проверка данных — основной «тест» проекта, гоняется перед публикацией.
 - Флаги и гербы: `uv run --directory tools build_media.py` (первый прогон — около получаса из-за лимитов Commons, из кэша — секунды). Ручные поправки — `OVERRIDES` в скрипте.
+- Факты: после любой правки в `content/facts/` — `uv run --directory tools build_facts.py`, затем `check_data.py` (он ловит устаревшие пачки).
 - Ссылки в фактах: `uv run --directory tools check_fact_links.py` — с сетью, вручную перед публикацией фактов: проверяет, что статьи из `[[…]]`, `source` и `wiki` существуют. Кэш — `tools/_cache/fact_links_*`.
 - Ответы источников кэшируются в `tools/_cache/`; чтобы обновить цифры, удалить оттуда `wikidata_*`, `worldbank_*` и `cities_*`.
 - `tools/overrides.json` — ручные поправки поверх источников (привычные названия, выбор из нескольких столиц или валют), каждая с причиной.
