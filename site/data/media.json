@@ -1,1 +1,947 @@
-{}
+{
+ "ad": {
+  "flag": "media/flags/ad.svg",
+  "arms": "media/arms/ad.webp"
+ },
+ "ae": {
+  "flag": "media/flags/ae.svg",
+  "arms": "media/arms/ae.webp"
+ },
+ "af": {
+  "flag": "media/flags/af.svg",
+  "arms": "media/arms/af.webp"
+ },
+ "ag": {
+  "flag": "media/flags/ag.svg",
+  "arms": "media/arms/ag.webp"
+ },
+ "ai": {
+  "flag": "media/flags/ai.svg",
+  "arms": "media/arms/ai.webp"
+ },
+ "al": {
+  "flag": "media/flags/al.svg",
+  "arms": "media/arms/al.webp"
+ },
+ "am": {
+  "flag": "media/flags/am.svg",
+  "arms": "media/arms/am.webp"
+ },
+ "ao": {
+  "flag": "media/flags/ao.svg",
+  "arms": "media/arms/ao.webp"
+ },
+ "ar": {
+  "flag": "media/flags/ar.svg",
+  "arms": "media/arms/ar.webp"
+ },
+ "as": {
+  "flag": "media/flags/as.svg",
+  "arms": "media/arms/as.webp"
+ },
+ "at": {
+  "flag": "media/flags/at.svg",
+  "arms": "media/arms/at.webp"
+ },
+ "au": {
+  "flag": "media/flags/au.svg",
+  "arms": "media/arms/au.webp"
+ },
+ "aw": {
+  "flag": "media/flags/aw.svg",
+  "arms": "media/arms/aw.webp"
+ },
+ "ax": {
+  "flag": "media/flags/ax.svg",
+  "arms": "media/arms/ax.webp"
+ },
+ "az": {
+  "flag": "media/flags/az.svg",
+  "arms": "media/arms/az.webp"
+ },
+ "ba": {
+  "flag": "media/flags/ba.svg",
+  "arms": "media/arms/ba.webp"
+ },
+ "bb": {
+  "flag": "media/flags/bb.svg",
+  "arms": "media/arms/bb.webp"
+ },
+ "bd": {
+  "flag": "media/flags/bd.svg",
+  "arms": "media/arms/bd.webp"
+ },
+ "be": {
+  "flag": "media/flags/be.svg",
+  "arms": "media/arms/be.webp"
+ },
+ "bf": {
+  "flag": "media/flags/bf.svg",
+  "arms": "media/arms/bf.webp"
+ },
+ "bg": {
+  "flag": "media/flags/bg.svg",
+  "arms": "media/arms/bg.webp"
+ },
+ "bh": {
+  "flag": "media/flags/bh.svg",
+  "arms": "media/arms/bh.webp"
+ },
+ "bi": {
+  "flag": "media/flags/bi.svg",
+  "arms": "media/arms/bi.webp"
+ },
+ "bj": {
+  "flag": "media/flags/bj.svg",
+  "arms": "media/arms/bj.webp"
+ },
+ "bl": {
+  "flag": "media/flags/bl.svg",
+  "arms": "media/arms/bl.webp"
+ },
+ "bm": {
+  "flag": "media/flags/bm.svg",
+  "arms": "media/arms/bm.webp"
+ },
+ "bn": {
+  "flag": "media/flags/bn.svg",
+  "arms": "media/arms/bn.webp"
+ },
+ "bo": {
+  "flag": "media/flags/bo.svg",
+  "arms": "media/arms/bo.webp"
+ },
+ "br": {
+  "flag": "media/flags/br.svg",
+  "arms": "media/arms/br.webp"
+ },
+ "bs": {
+  "flag": "media/flags/bs.svg",
+  "arms": "media/arms/bs.webp"
+ },
+ "bt": {
+  "flag": "media/flags/bt.svg",
+  "arms": "media/arms/bt.webp"
+ },
+ "bw": {
+  "flag": "media/flags/bw.svg",
+  "arms": "media/arms/bw.webp"
+ },
+ "by": {
+  "flag": "media/flags/by.svg",
+  "arms": "media/arms/by.webp"
+ },
+ "bz": {
+  "flag": "media/flags/bz.svg",
+  "arms": "media/arms/bz.webp"
+ },
+ "ca": {
+  "flag": "media/flags/ca.svg",
+  "arms": "media/arms/ca.webp"
+ },
+ "cd": {
+  "flag": "media/flags/cd.svg",
+  "arms": "media/arms/cd.webp"
+ },
+ "cf": {
+  "flag": "media/flags/cf.svg",
+  "arms": "media/arms/cf.webp"
+ },
+ "cg": {
+  "flag": "media/flags/cg.svg",
+  "arms": "media/arms/cg.webp"
+ },
+ "ch": {
+  "flag": "media/flags/ch.svg",
+  "arms": "media/arms/ch.webp"
+ },
+ "ci": {
+  "flag": "media/flags/ci.svg",
+  "arms": "media/arms/ci.webp"
+ },
+ "ck": {
+  "flag": "media/flags/ck.svg",
+  "arms": "media/arms/ck.webp"
+ },
+ "cl": {
+  "flag": "media/flags/cl.svg",
+  "arms": "media/arms/cl.webp"
+ },
+ "cm": {
+  "flag": "media/flags/cm.svg",
+  "arms": "media/arms/cm.webp"
+ },
+ "cn": {
+  "flag": "media/flags/cn.svg",
+  "arms": "media/arms/cn.webp"
+ },
+ "co": {
+  "flag": "media/flags/co.svg",
+  "arms": "media/arms/co.webp"
+ },
+ "cr": {
+  "flag": "media/flags/cr.svg",
+  "arms": "media/arms/cr.webp"
+ },
+ "cu": {
+  "flag": "media/flags/cu.svg",
+  "arms": "media/arms/cu.webp"
+ },
+ "cv": {
+  "flag": "media/flags/cv.svg",
+  "arms": "media/arms/cv.webp"
+ },
+ "cw": {
+  "flag": "media/flags/cw.svg",
+  "arms": "media/arms/cw.webp"
+ },
+ "cy": {
+  "flag": "media/flags/cy.svg",
+  "arms": "media/arms/cy.webp"
+ },
+ "cyn": {
+  "flag": "media/flags/cyn.svg",
+  "arms": "media/arms/cyn.webp"
+ },
+ "cz": {
+  "flag": "media/flags/cz.svg",
+  "arms": "media/arms/cz.webp"
+ },
+ "de": {
+  "flag": "media/flags/de.svg",
+  "arms": "media/arms/de.webp"
+ },
+ "dj": {
+  "flag": "media/flags/dj.svg",
+  "arms": "media/arms/dj.webp"
+ },
+ "dk": {
+  "flag": "media/flags/dk.svg",
+  "arms": "media/arms/dk.webp"
+ },
+ "dm": {
+  "flag": "media/flags/dm.svg",
+  "arms": "media/arms/dm.webp"
+ },
+ "do": {
+  "flag": "media/flags/do.webp",
+  "arms": "media/arms/do.webp"
+ },
+ "dz": {
+  "flag": "media/flags/dz.svg",
+  "arms": "media/arms/dz.webp"
+ },
+ "ec": {
+  "flag": "media/flags/ec.webp",
+  "arms": "media/arms/ec.webp"
+ },
+ "ee": {
+  "flag": "media/flags/ee.svg",
+  "arms": "media/arms/ee.webp"
+ },
+ "eg": {
+  "flag": "media/flags/eg.svg",
+  "arms": "media/arms/eg.webp"
+ },
+ "er": {
+  "flag": "media/flags/er.svg",
+  "arms": "media/arms/er.webp"
+ },
+ "es": {
+  "flag": "media/flags/es.webp",
+  "arms": "media/arms/es.webp"
+ },
+ "et": {
+  "flag": "media/flags/et.svg",
+  "arms": "media/arms/et.webp"
+ },
+ "fi": {
+  "flag": "media/flags/fi.svg",
+  "arms": "media/arms/fi.webp"
+ },
+ "fj": {
+  "flag": "media/flags/fj.svg",
+  "arms": "media/arms/fj.webp"
+ },
+ "fk": {
+  "flag": "media/flags/fk.svg",
+  "arms": "media/arms/fk.webp"
+ },
+ "fm": {
+  "flag": "media/flags/fm.svg",
+  "arms": "media/arms/fm.webp"
+ },
+ "fo": {
+  "flag": "media/flags/fo.svg",
+  "arms": "media/arms/fo.webp"
+ },
+ "fr": {
+  "flag": "media/flags/fr.svg",
+  "arms": "media/arms/fr.webp"
+ },
+ "ga": {
+  "flag": "media/flags/ga.svg",
+  "arms": "media/arms/ga.webp"
+ },
+ "gb": {
+  "flag": "media/flags/gb.svg",
+  "arms": "media/arms/gb.webp"
+ },
+ "gd": {
+  "flag": "media/flags/gd.svg",
+  "arms": "media/arms/gd.webp"
+ },
+ "ge": {
+  "flag": "media/flags/ge.svg",
+  "arms": "media/arms/ge.webp"
+ },
+ "gg": {
+  "flag": "media/flags/gg.svg",
+  "arms": "media/arms/gg.webp"
+ },
+ "gh": {
+  "flag": "media/flags/gh.svg",
+  "arms": "media/arms/gh.webp"
+ },
+ "gl": {
+  "flag": "media/flags/gl.svg",
+  "arms": "media/arms/gl.webp"
+ },
+ "gm": {
+  "flag": "media/flags/gm.svg",
+  "arms": "media/arms/gm.webp"
+ },
+ "gn": {
+  "flag": "media/flags/gn.svg",
+  "arms": "media/arms/gn.webp"
+ },
+ "gq": {
+  "flag": "media/flags/gq.svg",
+  "arms": "media/arms/gq.webp"
+ },
+ "gr": {
+  "flag": "media/flags/gr.svg",
+  "arms": "media/arms/gr.webp"
+ },
+ "gs": {
+  "flag": "media/flags/gs.svg",
+  "arms": "media/arms/gs.webp"
+ },
+ "gt": {
+  "flag": "media/flags/gt.svg",
+  "arms": "media/arms/gt.webp"
+ },
+ "gu": {
+  "flag": "media/flags/gu.svg",
+  "arms": "media/arms/gu.webp"
+ },
+ "gw": {
+  "flag": "media/flags/gw.svg",
+  "arms": "media/arms/gw.webp"
+ },
+ "gy": {
+  "flag": "media/flags/gy.svg",
+  "arms": "media/arms/gy.webp"
+ },
+ "hk": {
+  "flag": "media/flags/hk.svg",
+  "arms": "media/arms/hk.webp"
+ },
+ "hm": {
+  "flag": "media/flags/hm.svg"
+ },
+ "hn": {
+  "flag": "media/flags/hn.svg",
+  "arms": "media/arms/hn.webp"
+ },
+ "hr": {
+  "flag": "media/flags/hr.svg",
+  "arms": "media/arms/hr.webp"
+ },
+ "ht": {
+  "flag": "media/flags/ht.webp",
+  "arms": "media/arms/ht.webp"
+ },
+ "hu": {
+  "flag": "media/flags/hu.svg",
+  "arms": "media/arms/hu.webp"
+ },
+ "id": {
+  "flag": "media/flags/id.svg",
+  "arms": "media/arms/id.webp"
+ },
+ "ie": {
+  "flag": "media/flags/ie.svg",
+  "arms": "media/arms/ie.webp"
+ },
+ "il": {
+  "flag": "media/flags/il.svg",
+  "arms": "media/arms/il.webp"
+ },
+ "im": {
+  "flag": "media/flags/im.svg",
+  "arms": "media/arms/im.webp"
+ },
+ "in": {
+  "flag": "media/flags/in.svg",
+  "arms": "media/arms/in.webp"
+ },
+ "io": {
+  "flag": "media/flags/io.svg",
+  "arms": "media/arms/io.webp"
+ },
+ "iq": {
+  "flag": "media/flags/iq.svg",
+  "arms": "media/arms/iq.webp"
+ },
+ "ir": {
+  "flag": "media/flags/ir.svg",
+  "arms": "media/arms/ir.webp"
+ },
+ "is": {
+  "flag": "media/flags/is.svg",
+  "arms": "media/arms/is.webp"
+ },
+ "it": {
+  "flag": "media/flags/it.svg",
+  "arms": "media/arms/it.webp"
+ },
+ "je": {
+  "flag": "media/flags/je.svg",
+  "arms": "media/arms/je.webp"
+ },
+ "jm": {
+  "flag": "media/flags/jm.svg",
+  "arms": "media/arms/jm.webp"
+ },
+ "jo": {
+  "flag": "media/flags/jo.svg",
+  "arms": "media/arms/jo.webp"
+ },
+ "jp": {
+  "flag": "media/flags/jp.svg",
+  "arms": "media/arms/jp.webp"
+ },
+ "ke": {
+  "flag": "media/flags/ke.svg",
+  "arms": "media/arms/ke.webp"
+ },
+ "kg": {
+  "flag": "media/flags/kg.svg",
+  "arms": "media/arms/kg.webp"
+ },
+ "kh": {
+  "flag": "media/flags/kh.svg",
+  "arms": "media/arms/kh.webp"
+ },
+ "ki": {
+  "flag": "media/flags/ki.svg",
+  "arms": "media/arms/ki.webp"
+ },
+ "km": {
+  "flag": "media/flags/km.svg",
+  "arms": "media/arms/km.webp"
+ },
+ "kn": {
+  "flag": "media/flags/kn.svg",
+  "arms": "media/arms/kn.webp"
+ },
+ "kos": {
+  "flag": "media/flags/kos.svg",
+  "arms": "media/arms/kos.webp"
+ },
+ "kp": {
+  "flag": "media/flags/kp.svg",
+  "arms": "media/arms/kp.webp"
+ },
+ "kr": {
+  "flag": "media/flags/kr.svg",
+  "arms": "media/arms/kr.webp"
+ },
+ "kw": {
+  "flag": "media/flags/kw.svg",
+  "arms": "media/arms/kw.webp"
+ },
+ "ky": {
+  "flag": "media/flags/ky.svg",
+  "arms": "media/arms/ky.webp"
+ },
+ "kz": {
+  "flag": "media/flags/kz.svg",
+  "arms": "media/arms/kz.webp"
+ },
+ "la": {
+  "flag": "media/flags/la.svg",
+  "arms": "media/arms/la.webp"
+ },
+ "lb": {
+  "flag": "media/flags/lb.svg",
+  "arms": "media/arms/lb.webp"
+ },
+ "lc": {
+  "flag": "media/flags/lc.svg",
+  "arms": "media/arms/lc.webp"
+ },
+ "li": {
+  "flag": "media/flags/li.svg",
+  "arms": "media/arms/li.webp"
+ },
+ "lk": {
+  "flag": "media/flags/lk.svg",
+  "arms": "media/arms/lk.webp"
+ },
+ "lr": {
+  "flag": "media/flags/lr.svg",
+  "arms": "media/arms/lr.webp"
+ },
+ "ls": {
+  "flag": "media/flags/ls.svg",
+  "arms": "media/arms/ls.webp"
+ },
+ "lt": {
+  "flag": "media/flags/lt.svg",
+  "arms": "media/arms/lt.webp"
+ },
+ "lu": {
+  "flag": "media/flags/lu.svg",
+  "arms": "media/arms/lu.webp"
+ },
+ "lv": {
+  "flag": "media/flags/lv.svg",
+  "arms": "media/arms/lv.webp"
+ },
+ "ly": {
+  "flag": "media/flags/ly.svg",
+  "arms": "media/arms/ly.webp"
+ },
+ "ma": {
+  "flag": "media/flags/ma.svg",
+  "arms": "media/arms/ma.webp"
+ },
+ "mc": {
+  "flag": "media/flags/mc.svg",
+  "arms": "media/arms/mc.webp"
+ },
+ "md": {
+  "flag": "media/flags/md.svg",
+  "arms": "media/arms/md.webp"
+ },
+ "me": {
+  "flag": "media/flags/me.svg",
+  "arms": "media/arms/me.webp"
+ },
+ "mf": {
+  "flag": "media/flags/mf.svg",
+  "arms": "media/arms/mf.webp"
+ },
+ "mg": {
+  "flag": "media/flags/mg.svg",
+  "arms": "media/arms/mg.webp"
+ },
+ "mh": {
+  "flag": "media/flags/mh.svg",
+  "arms": "media/arms/mh.webp"
+ },
+ "mk": {
+  "flag": "media/flags/mk.svg",
+  "arms": "media/arms/mk.webp"
+ },
+ "ml": {
+  "flag": "media/flags/ml.svg",
+  "arms": "media/arms/ml.webp"
+ },
+ "mm": {
+  "flag": "media/flags/mm.svg",
+  "arms": "media/arms/mm.webp"
+ },
+ "mn": {
+  "flag": "media/flags/mn.svg",
+  "arms": "media/arms/mn.webp"
+ },
+ "mo": {
+  "flag": "media/flags/mo.svg",
+  "arms": "media/arms/mo.webp"
+ },
+ "mp": {
+  "flag": "media/flags/mp.webp",
+  "arms": "media/arms/mp.webp"
+ },
+ "mr": {
+  "flag": "media/flags/mr.svg",
+  "arms": "media/arms/mr.webp"
+ },
+ "ms": {
+  "flag": "media/flags/ms.svg",
+  "arms": "media/arms/ms.webp"
+ },
+ "mt": {
+  "flag": "media/flags/mt.svg",
+  "arms": "media/arms/mt.webp"
+ },
+ "mu": {
+  "flag": "media/flags/mu.svg",
+  "arms": "media/arms/mu.webp"
+ },
+ "mv": {
+  "flag": "media/flags/mv.svg",
+  "arms": "media/arms/mv.webp"
+ },
+ "mw": {
+  "flag": "media/flags/mw.svg",
+  "arms": "media/arms/mw.webp"
+ },
+ "mx": {
+  "flag": "media/flags/mx.svg",
+  "arms": "media/arms/mx.webp"
+ },
+ "my": {
+  "flag": "media/flags/my.svg",
+  "arms": "media/arms/my.webp"
+ },
+ "mz": {
+  "flag": "media/flags/mz.svg",
+  "arms": "media/arms/mz.webp"
+ },
+ "na": {
+  "flag": "media/flags/na.svg",
+  "arms": "media/arms/na.webp"
+ },
+ "nc": {
+  "flag": "media/flags/nc.svg",
+  "arms": "media/arms/nc.webp"
+ },
+ "ne": {
+  "flag": "media/flags/ne.svg",
+  "arms": "media/arms/ne.webp"
+ },
+ "nf": {
+  "flag": "media/flags/nf.svg",
+  "arms": "media/arms/nf.webp"
+ },
+ "ng": {
+  "flag": "media/flags/ng.svg",
+  "arms": "media/arms/ng.webp"
+ },
+ "ni": {
+  "flag": "media/flags/ni.svg",
+  "arms": "media/arms/ni.webp"
+ },
+ "nl": {
+  "flag": "media/flags/nl.svg",
+  "arms": "media/arms/nl.webp"
+ },
+ "no": {
+  "flag": "media/flags/no.svg",
+  "arms": "media/arms/no.webp"
+ },
+ "np": {
+  "flag": "media/flags/np.svg",
+  "arms": "media/arms/np.webp"
+ },
+ "nr": {
+  "flag": "media/flags/nr.svg",
+  "arms": "media/arms/nr.webp"
+ },
+ "nu": {
+  "flag": "media/flags/nu.svg",
+  "arms": "media/arms/nu.webp"
+ },
+ "nz": {
+  "flag": "media/flags/nz.svg",
+  "arms": "media/arms/nz.webp"
+ },
+ "om": {
+  "flag": "media/flags/om.webp",
+  "arms": "media/arms/om.webp"
+ },
+ "pa": {
+  "flag": "media/flags/pa.svg",
+  "arms": "media/arms/pa.webp"
+ },
+ "pe": {
+  "flag": "media/flags/pe.svg",
+  "arms": "media/arms/pe.webp"
+ },
+ "pf": {
+  "flag": "media/flags/pf.svg",
+  "arms": "media/arms/pf.webp"
+ },
+ "pg": {
+  "flag": "media/flags/pg.svg",
+  "arms": "media/arms/pg.webp"
+ },
+ "ph": {
+  "flag": "media/flags/ph.svg",
+  "arms": "media/arms/ph.webp"
+ },
+ "pk": {
+  "flag": "media/flags/pk.svg",
+  "arms": "media/arms/pk.webp"
+ },
+ "pl": {
+  "flag": "media/flags/pl.svg",
+  "arms": "media/arms/pl.webp"
+ },
+ "pm": {
+  "flag": "media/flags/pm.svg",
+  "arms": "media/arms/pm.webp"
+ },
+ "pn": {
+  "flag": "media/flags/pn.svg",
+  "arms": "media/arms/pn.webp"
+ },
+ "pr": {
+  "flag": "media/flags/pr.svg",
+  "arms": "media/arms/pr.webp"
+ },
+ "ps": {
+  "flag": "media/flags/ps.svg",
+  "arms": "media/arms/ps.webp"
+ },
+ "pt": {
+  "flag": "media/flags/pt.svg",
+  "arms": "media/arms/pt.webp"
+ },
+ "pw": {
+  "flag": "media/flags/pw.svg",
+  "arms": "media/arms/pw.webp"
+ },
+ "py": {
+  "flag": "media/flags/py.svg",
+  "arms": "media/arms/py.webp"
+ },
+ "qa": {
+  "flag": "media/flags/qa.svg",
+  "arms": "media/arms/qa.webp"
+ },
+ "ro": {
+  "flag": "media/flags/ro.svg",
+  "arms": "media/arms/ro.webp"
+ },
+ "rs": {
+  "flag": "media/flags/rs.svg",
+  "arms": "media/arms/rs.webp"
+ },
+ "ru": {
+  "flag": "media/flags/ru.svg",
+  "arms": "media/arms/ru.webp"
+ },
+ "rw": {
+  "flag": "media/flags/rw.svg",
+  "arms": "media/arms/rw.webp"
+ },
+ "sa": {
+  "flag": "media/flags/sa.svg",
+  "arms": "media/arms/sa.webp"
+ },
+ "sb": {
+  "flag": "media/flags/sb.svg",
+  "arms": "media/arms/sb.webp"
+ },
+ "sc": {
+  "flag": "media/flags/sc.svg",
+  "arms": "media/arms/sc.webp"
+ },
+ "sd": {
+  "flag": "media/flags/sd.svg",
+  "arms": "media/arms/sd.webp"
+ },
+ "se": {
+  "flag": "media/flags/se.svg",
+  "arms": "media/arms/se.webp"
+ },
+ "sg": {
+  "flag": "media/flags/sg.svg",
+  "arms": "media/arms/sg.webp"
+ },
+ "sh": {
+  "flag": "media/flags/sh.svg"
+ },
+ "si": {
+  "flag": "media/flags/si.svg",
+  "arms": "media/arms/si.webp"
+ },
+ "sk": {
+  "flag": "media/flags/sk.svg",
+  "arms": "media/arms/sk.webp"
+ },
+ "sl": {
+  "flag": "media/flags/sl.svg",
+  "arms": "media/arms/sl.webp"
+ },
+ "sm": {
+  "flag": "media/flags/sm.svg",
+  "arms": "media/arms/sm.webp"
+ },
+ "sn": {
+  "flag": "media/flags/sn.svg",
+  "arms": "media/arms/sn.webp"
+ },
+ "so": {
+  "flag": "media/flags/so.svg",
+  "arms": "media/arms/so.webp"
+ },
+ "sol": {
+  "flag": "media/flags/sol.svg",
+  "arms": "media/arms/sol.webp"
+ },
+ "sr": {
+  "flag": "media/flags/sr.svg",
+  "arms": "media/arms/sr.webp"
+ },
+ "ss": {
+  "flag": "media/flags/ss.svg",
+  "arms": "media/arms/ss.webp"
+ },
+ "st": {
+  "flag": "media/flags/st.svg",
+  "arms": "media/arms/st.webp"
+ },
+ "sv": {
+  "flag": "media/flags/sv.webp",
+  "arms": "media/arms/sv.webp"
+ },
+ "sx": {
+  "flag": "media/flags/sx.svg",
+  "arms": "media/arms/sx.webp"
+ },
+ "sy": {
+  "flag": "media/flags/sy.svg",
+  "arms": "media/arms/sy.webp"
+ },
+ "sz": {
+  "flag": "media/flags/sz.svg",
+  "arms": "media/arms/sz.webp"
+ },
+ "tc": {
+  "flag": "media/flags/tc.svg",
+  "arms": "media/arms/tc.webp"
+ },
+ "td": {
+  "flag": "media/flags/td.svg",
+  "arms": "media/arms/td.webp"
+ },
+ "tf": {
+  "flag": "media/flags/tf.svg",
+  "arms": "media/arms/tf.webp"
+ },
+ "tg": {
+  "flag": "media/flags/tg.svg",
+  "arms": "media/arms/tg.webp"
+ },
+ "th": {
+  "flag": "media/flags/th.svg",
+  "arms": "media/arms/th.webp"
+ },
+ "tj": {
+  "flag": "media/flags/tj.svg",
+  "arms": "media/arms/tj.webp"
+ },
+ "tl": {
+  "flag": "media/flags/tl.svg",
+  "arms": "media/arms/tl.webp"
+ },
+ "tm": {
+  "flag": "media/flags/tm.svg",
+  "arms": "media/arms/tm.webp"
+ },
+ "tn": {
+  "flag": "media/flags/tn.svg",
+  "arms": "media/arms/tn.webp"
+ },
+ "to": {
+  "flag": "media/flags/to.svg",
+  "arms": "media/arms/to.webp"
+ },
+ "tr": {
+  "flag": "media/flags/tr.svg"
+ },
+ "tt": {
+  "flag": "media/flags/tt.svg",
+  "arms": "media/arms/tt.webp"
+ },
+ "tv": {
+  "flag": "media/flags/tv.svg",
+  "arms": "media/arms/tv.webp"
+ },
+ "tw": {
+  "flag": "media/flags/tw.svg",
+  "arms": "media/arms/tw.webp"
+ },
+ "tz": {
+  "flag": "media/flags/tz.svg",
+  "arms": "media/arms/tz.webp"
+ },
+ "ua": {
+  "flag": "media/flags/ua.svg",
+  "arms": "media/arms/ua.webp"
+ },
+ "ug": {
+  "flag": "media/flags/ug.svg",
+  "arms": "media/arms/ug.webp"
+ },
+ "us": {
+  "flag": "media/flags/us.svg",
+  "arms": "media/arms/us.webp"
+ },
+ "uy": {
+  "flag": "media/flags/uy.svg",
+  "arms": "media/arms/uy.webp"
+ },
+ "uz": {
+  "flag": "media/flags/uz.svg",
+  "arms": "media/arms/uz.webp"
+ },
+ "va": {
+  "flag": "media/flags/va.svg",
+  "arms": "media/arms/va.webp"
+ },
+ "vc": {
+  "flag": "media/flags/vc.svg",
+  "arms": "media/arms/vc.webp"
+ },
+ "ve": {
+  "flag": "media/flags/ve.svg",
+  "arms": "media/arms/ve.webp"
+ },
+ "vg": {
+  "flag": "media/flags/vg.svg",
+  "arms": "media/arms/vg.webp"
+ },
+ "vi": {
+  "flag": "media/flags/vi.svg",
+  "arms": "media/arms/vi.webp"
+ },
+ "vn": {
+  "flag": "media/flags/vn.svg",
+  "arms": "media/arms/vn.webp"
+ },
+ "vu": {
+  "flag": "media/flags/vu.svg",
+  "arms": "media/arms/vu.webp"
+ },
+ "wf": {
+  "flag": "media/flags/wf.svg",
+  "arms": "media/arms/wf.webp"
+ },
+ "ws": {
+  "flag": "media/flags/ws.svg",
+  "arms": "media/arms/ws.webp"
+ },
+ "ye": {
+  "flag": "media/flags/ye.svg",
+  "arms": "media/arms/ye.webp"
+ },
+ "za": {
+  "flag": "media/flags/za.svg",
+  "arms": "media/arms/za.webp"
+ },
+ "zm": {
+  "flag": "media/flags/zm.svg",
+  "arms": "media/arms/zm.webp"
+ },
+ "zw": {
+  "flag": "media/flags/zw.svg",
+  "arms": "media/arms/zw.webp"
+ }
+}
