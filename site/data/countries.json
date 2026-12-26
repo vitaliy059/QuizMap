@@ -1,0 +1,4469 @@
+{
+ "updated": "2026-12-27",
+ "countries": [
+  {
+   "id": "ad",
+   "name": "Андорра",
+   "kind": "un",
+   "capital": "Андорра-ла-Велья",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 82904,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 55144,
+    "year": 2025
+   },
+   "wikidata": "Q228"
+  },
+  {
+   "id": "ae",
+   "name": "ОАЭ",
+   "kind": "un",
+   "capital": "Абу-Даби",
+   "currency": {
+    "name": "дирхам ОАЭ",
+    "code": "AED"
+   },
+   "population": {
+    "value": 11513149,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 53365,
+    "year": 2025
+   },
+   "wikidata": "Q878"
+  },
+  {
+   "id": "af",
+   "name": "Афганистан",
+   "kind": "un",
+   "capital": "Кабул",
+   "currency": {
+    "name": "афгани",
+    "code": "AFN"
+   },
+   "population": {
+    "value": 43844111,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 417,
+    "year": 2024
+   },
+   "wikidata": "Q889"
+  },
+  {
+   "id": "ag",
+   "name": "Антигуа и Барбуда",
+   "kind": "un",
+   "capital": "Сент-Джонс",
+   "currency": {
+    "name": "восточно-карибский доллар",
+    "code": "XCD"
+   },
+   "population": {
+    "value": 94209,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 23877,
+    "year": 2025
+   },
+   "wikidata": "Q781"
+  },
+  {
+   "id": "ai",
+   "name": "Ангилья",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Валли",
+   "currency": {
+    "name": "восточно-карибский доллар",
+    "code": "XCD"
+   },
+   "population": {
+    "value": 16293,
+    "year": 2025
+   },
+   "wikidata": "Q25228"
+  },
+  {
+   "id": "al",
+   "name": "Албания",
+   "kind": "un",
+   "capital": "Тирана",
+   "currency": {
+    "name": "албанский лек",
+    "code": "ALL"
+   },
+   "population": {
+    "value": 2349622,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 12986,
+    "year": 2025
+   },
+   "wikidata": "Q222"
+  },
+  {
+   "id": "am",
+   "name": "Армения",
+   "kind": "un",
+   "capital": "Ереван",
+   "currency": {
+    "name": "армянский драм",
+    "code": "AMD"
+   },
+   "population": {
+    "value": 3086600,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 9495,
+    "year": 2025
+   },
+   "wikidata": "Q399"
+  },
+  {
+   "id": "ao",
+   "name": "Ангола",
+   "kind": "un",
+   "capital": "Луанда",
+   "currency": {
+    "name": "ангольская кванза",
+    "code": "AOA"
+   },
+   "population": {
+    "value": 39040039,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3106,
+    "year": 2025
+   },
+   "wikidata": "Q916"
+  },
+  {
+   "id": "ar",
+   "name": "Аргентина",
+   "kind": "un",
+   "capital": "Буэнос-Айрес",
+   "currency": {
+    "name": "аргентинское песо",
+    "code": "ARS"
+   },
+   "population": {
+    "value": 45851378,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 14944,
+    "year": 2025
+   },
+   "wikidata": "Q414"
+  },
+  {
+   "id": "as",
+   "name": "Американское Самоа",
+   "kind": "dependency",
+   "sovereign": "us",
+   "capital": "Паго-Паго",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 46029,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 18017,
+    "year": 2022
+   },
+   "wikidata": "Q16641"
+  },
+  {
+   "id": "at",
+   "name": "Австрия",
+   "kind": "un",
+   "capital": "Вена",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 9206585,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 63602,
+    "year": 2025
+   },
+   "wikidata": "Q40"
+  },
+  {
+   "id": "atc",
+   "name": "Острова Ашмор и Картье",
+   "kind": "dependency",
+   "sovereign": "au",
+   "wikidata": "Q133888"
+  },
+  {
+   "id": "au",
+   "name": "Австралия",
+   "kind": "un",
+   "capital": "Канберра",
+   "currency": {
+    "name": "австралийский доллар",
+    "code": "AUD"
+   },
+   "population": {
+    "value": 27611026,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 65369,
+    "year": 2025
+   },
+   "wikidata": "Q408"
+  },
+  {
+   "id": "aw",
+   "name": "Аруба",
+   "kind": "dependency",
+   "sovereign": "nl",
+   "capital": "Ораньестад",
+   "currency": {
+    "name": "арубанский флорин",
+    "code": "AWG"
+   },
+   "population": {
+    "value": 109545,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 39785,
+    "year": 2025
+   },
+   "wikidata": "Q21203"
+  },
+  {
+   "id": "ax",
+   "name": "Аландские острова",
+   "kind": "dependency",
+   "sovereign": "fi",
+   "capital": "Мариехамн",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 30836,
+    "year": 2025
+   },
+   "wikidata": "Q5689"
+  },
+  {
+   "id": "az",
+   "name": "Азербайджан",
+   "kind": "un",
+   "capital": "Баку",
+   "currency": {
+    "name": "азербайджанский манат",
+    "code": "AZN"
+   },
+   "population": {
+    "value": 10243620,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7413,
+    "year": 2025
+   },
+   "wikidata": "Q227"
+  },
+  {
+   "id": "ba",
+   "name": "Босния и Герцеговина",
+   "kind": "un",
+   "capital": "Сараево",
+   "currency": {
+    "name": "конвертируемая марка",
+    "code": "BAM"
+   },
+   "population": {
+    "value": 3140095,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 10672,
+    "year": 2025
+   },
+   "wikidata": "Q225"
+  },
+  {
+   "id": "bb",
+   "name": "Барбадос",
+   "kind": "un",
+   "capital": "Бриджтаун",
+   "currency": {
+    "name": "барбадосский доллар",
+    "code": "BBD"
+   },
+   "population": {
+    "value": 282623,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 28365,
+    "year": 2025
+   },
+   "wikidata": "Q244"
+  },
+  {
+   "id": "bd",
+   "name": "Бангладеш",
+   "kind": "un",
+   "capital": "Дакка",
+   "currency": {
+    "name": "бангладешская така",
+    "code": "BDT"
+   },
+   "population": {
+    "value": 175686899,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2597,
+    "year": 2025
+   },
+   "wikidata": "Q902"
+  },
+  {
+   "id": "be",
+   "name": "Бельгия",
+   "kind": "un",
+   "capital": "Брюссель",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 11919402,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 60864,
+    "year": 2025
+   },
+   "wikidata": "Q31"
+  },
+  {
+   "id": "bf",
+   "name": "Буркина-Фасо",
+   "kind": "un",
+   "capital": "Уагадугу",
+   "currency": {
+    "name": "франк КФА BCEAO",
+    "code": "XOF"
+   },
+   "population": {
+    "value": 24074580,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1148,
+    "year": 2025
+   },
+   "wikidata": "Q965"
+  },
+  {
+   "id": "bg",
+   "name": "Болгария",
+   "kind": "un",
+   "capital": "София",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 6430284,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 20431,
+    "year": 2025
+   },
+   "wikidata": "Q219"
+  },
+  {
+   "id": "bh",
+   "name": "Бахрейн",
+   "kind": "un",
+   "capital": "Манама",
+   "currency": {
+    "name": "бахрейнский динар",
+    "code": "BHD"
+   },
+   "population": {
+    "value": 1603260,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 30541,
+    "year": 2025
+   },
+   "wikidata": "Q398"
+  },
+  {
+   "id": "bi",
+   "name": "Бурунди",
+   "kind": "un",
+   "capital": "Гитега",
+   "currency": {
+    "name": "бурундийский франк",
+    "code": "BIF"
+   },
+   "population": {
+    "value": 14390003,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 254,
+    "year": 2025
+   },
+   "wikidata": "Q967"
+  },
+  {
+   "id": "bj",
+   "name": "Бенин",
+   "kind": "un",
+   "capital": "Порто-Ново",
+   "currency": {
+    "name": "франк КФА BCEAO",
+    "code": "XOF"
+   },
+   "population": {
+    "value": 14814460,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1964,
+    "year": 2025
+   },
+   "wikidata": "Q962"
+  },
+  {
+   "id": "bl",
+   "name": "Сен-Бартелеми",
+   "kind": "dependency",
+   "sovereign": "fr",
+   "capital": "Густавия",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 10124,
+    "year": 2018
+   },
+   "wikidata": "Q25362"
+  },
+  {
+   "id": "bm",
+   "name": "Бермудские Острова",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Гамильтон",
+   "currency": {
+    "name": "бермудский доллар",
+    "code": "BMD"
+   },
+   "population": {
+    "value": 64555,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 145922,
+    "year": 2025
+   },
+   "wikidata": "Q23635"
+  },
+  {
+   "id": "bn",
+   "name": "Бруней",
+   "kind": "un",
+   "capital": "Бандар-Сери-Бегаван",
+   "currency": {
+    "name": "брунейский доллар",
+    "code": "BND"
+   },
+   "population": {
+    "value": 466330,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 32160,
+    "year": 2025
+   },
+   "wikidata": "Q921"
+  },
+  {
+   "id": "bo",
+   "name": "Боливия",
+   "kind": "un",
+   "capital": "Сукре",
+   "currency": {
+    "name": "боливиано",
+    "code": "BOB"
+   },
+   "population": {
+    "value": 12581843,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5148,
+    "year": 2025
+   },
+   "wikidata": "Q750"
+  },
+  {
+   "id": "br",
+   "name": "Бразилия",
+   "kind": "un",
+   "capital": "Бразилиа",
+   "currency": {
+    "name": "бразильский реал",
+    "code": "BRL"
+   },
+   "population": {
+    "value": 212812405,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 10713,
+    "year": 2025
+   },
+   "wikidata": "Q155"
+  },
+  {
+   "id": "bs",
+   "name": "Багамские Острова",
+   "kind": "un",
+   "capital": "Нассау",
+   "currency": {
+    "name": "багамский доллар",
+    "code": "BSD"
+   },
+   "population": {
+    "value": 403033,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 42723,
+    "year": 2025
+   },
+   "wikidata": "Q778"
+  },
+  {
+   "id": "bt",
+   "name": "Бутан",
+   "kind": "un",
+   "capital": "Тхимпху",
+   "currency": {
+    "name": "нгултрум",
+    "code": "BTN"
+   },
+   "population": {
+    "value": 796682,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4587,
+    "year": 2025
+   },
+   "wikidata": "Q917"
+  },
+  {
+   "id": "bw",
+   "name": "Ботсвана",
+   "kind": "un",
+   "capital": "Габороне",
+   "currency": {
+    "name": "ботсванская пула",
+    "code": "BWP"
+   },
+   "population": {
+    "value": 2562122,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7777,
+    "year": 2025
+   },
+   "wikidata": "Q963"
+  },
+  {
+   "id": "by",
+   "name": "Беларусь",
+   "kind": "un",
+   "capital": "Минск",
+   "currency": {
+    "name": "белорусский рубль",
+    "code": "BYN"
+   },
+   "population": {
+    "value": 9082690,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 10283,
+    "year": 2025
+   },
+   "wikidata": "Q184"
+  },
+  {
+   "id": "bz",
+   "name": "Белиз",
+   "kind": "un",
+   "capital": "Бельмопан",
+   "currency": {
+    "name": "белизский доллар",
+    "code": "BZD"
+   },
+   "population": {
+    "value": 422924,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7884,
+    "year": 2025
+   },
+   "wikidata": "Q242"
+  },
+  {
+   "id": "ca",
+   "name": "Канада",
+   "kind": "un",
+   "capital": "Оттава",
+   "currency": {
+    "name": "канадский доллар",
+    "code": "CAD"
+   },
+   "population": {
+    "value": 41651653,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 55728,
+    "year": 2025
+   },
+   "wikidata": "Q16"
+  },
+  {
+   "id": "cd",
+   "name": "ДР Конго",
+   "kind": "un",
+   "capital": "Киншаса",
+   "currency": {
+    "name": "конголезский франк",
+    "code": "CDF"
+   },
+   "population": {
+    "value": 112832473,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 823,
+    "year": 2025
+   },
+   "wikidata": "Q974"
+  },
+  {
+   "id": "cf",
+   "name": "ЦАР",
+   "kind": "un",
+   "capital": "Банги",
+   "currency": {
+    "name": "франк КФА BEAC",
+    "code": "XAF"
+   },
+   "population": {
+    "value": 5513282,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 874,
+    "year": 2025
+   },
+   "wikidata": "Q929"
+  },
+  {
+   "id": "cg",
+   "name": "Республика Конго",
+   "kind": "un",
+   "capital": "Браззавиль",
+   "currency": {
+    "name": "франк КФА BEAC",
+    "code": "XAF"
+   },
+   "population": {
+    "value": 6484437,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2515,
+    "year": 2025
+   },
+   "wikidata": "Q971"
+  },
+  {
+   "id": "ch",
+   "name": "Швейцария",
+   "kind": "un",
+   "capital": "Берн",
+   "currency": {
+    "name": "швейцарский франк",
+    "code": "CHF"
+   },
+   "population": {
+    "value": 9087659,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 114829,
+    "year": 2025
+   },
+   "wikidata": "Q39"
+  },
+  {
+   "id": "ci",
+   "name": "Кот-д’Ивуар",
+   "kind": "un",
+   "capital": "Ямусукро",
+   "currency": {
+    "name": "франк КФА BCEAO",
+    "code": "XOF"
+   },
+   "population": {
+    "value": 32711547,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3050,
+    "year": 2025
+   },
+   "wikidata": "Q1008"
+  },
+  {
+   "id": "ck",
+   "name": "Острова Кука",
+   "kind": "dependency",
+   "sovereign": "nz",
+   "capital": "Аваруа",
+   "currency": {
+    "name": "новозеландский доллар",
+    "code": "NZD"
+   },
+   "population": {
+    "value": 14222,
+    "year": 2023
+   },
+   "wikidata": "Q26988"
+  },
+  {
+   "id": "cl",
+   "name": "Чили",
+   "kind": "un",
+   "capital": "Сантьяго",
+   "currency": {
+    "name": "чилийское песо",
+    "code": "CLP"
+   },
+   "population": {
+    "value": 19859921,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 17995,
+    "year": 2025
+   },
+   "wikidata": "Q298"
+  },
+  {
+   "id": "cm",
+   "name": "Камерун",
+   "kind": "un",
+   "capital": "Яунде",
+   "currency": {
+    "name": "франк КФА BEAC",
+    "code": "XAF"
+   },
+   "population": {
+    "value": 29879337,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1983,
+    "year": 2025
+   },
+   "wikidata": "Q1009"
+  },
+  {
+   "id": "cn",
+   "name": "Китай",
+   "kind": "un",
+   "capital": "Пекин",
+   "currency": {
+    "name": "китайский юань",
+    "code": "CNY"
+   },
+   "population": {
+    "value": 1406585000,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 13862,
+    "year": 2025
+   },
+   "wikidata": "Q148"
+  },
+  {
+   "id": "co",
+   "name": "Колумбия",
+   "kind": "un",
+   "capital": "Богота",
+   "currency": {
+    "name": "колумбийское песо",
+    "code": "COP"
+   },
+   "population": {
+    "value": 53425635,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 8556,
+    "year": 2025
+   },
+   "wikidata": "Q739"
+  },
+  {
+   "id": "cr",
+   "name": "Коста-Рика",
+   "kind": "un",
+   "capital": "Сан-Хосе",
+   "currency": {
+    "name": "костариканский колон",
+    "code": "CRC"
+   },
+   "population": {
+    "value": 5152950,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 19970,
+    "year": 2025
+   },
+   "wikidata": "Q800"
+  },
+  {
+   "id": "cu",
+   "name": "Куба",
+   "kind": "un",
+   "capital": "Гавана",
+   "currency": {
+    "name": "кубинское песо",
+    "code": "CUP"
+   },
+   "population": {
+    "value": 10937203,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 9605,
+    "year": 2020
+   },
+   "wikidata": "Q241"
+  },
+  {
+   "id": "cv",
+   "name": "Кабо-Верде",
+   "kind": "un",
+   "capital": "Прая",
+   "currency": {
+    "name": "эскудо Кабо-Верде",
+    "code": "CVE"
+   },
+   "population": {
+    "value": 527326,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5796,
+    "year": 2025
+   },
+   "wikidata": "Q1011"
+  },
+  {
+   "id": "cw",
+   "name": "Кюрасао",
+   "kind": "dependency",
+   "sovereign": "nl",
+   "capital": "Виллемстад",
+   "currency": {
+    "name": "карибский гульден",
+    "code": "XCG"
+   },
+   "population": {
+    "value": 157060,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 24325,
+    "year": 2025
+   },
+   "wikidata": "Q25279"
+  },
+  {
+   "id": "cy",
+   "name": "Кипр",
+   "kind": "un",
+   "capital": "Никосия",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 1370754,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 43880,
+    "year": 2025
+   },
+   "wikidata": "Q229"
+  },
+  {
+   "id": "cyn",
+   "name": "Северный Кипр",
+   "kind": "partial",
+   "capital": "Северная Никосия",
+   "currency": {
+    "name": "турецкая лира",
+    "code": "TRY"
+   },
+   "population": {
+    "value": 489308,
+    "year": 2024
+   },
+   "wikidata": "Q23681"
+  },
+  {
+   "id": "cz",
+   "name": "Чехия",
+   "kind": "un",
+   "capital": "Прага",
+   "currency": {
+    "name": "чешская крона",
+    "code": "CZK"
+   },
+   "population": {
+    "value": 10912670,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 35832,
+    "year": 2025
+   },
+   "wikidata": "Q213"
+  },
+  {
+   "id": "de",
+   "name": "Германия",
+   "kind": "un",
+   "capital": "Берлин",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 83522129,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 61283,
+    "year": 2025
+   },
+   "wikidata": "Q183"
+  },
+  {
+   "id": "dj",
+   "name": "Джибути",
+   "kind": "un",
+   "capital": "Джибути",
+   "currency": {
+    "name": "франк Джибути",
+    "code": "DJF"
+   },
+   "population": {
+    "value": 1184076,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3791,
+    "year": 2025
+   },
+   "wikidata": "Q977"
+  },
+  {
+   "id": "dk",
+   "name": "Дания",
+   "kind": "un",
+   "capital": "Копенгаген",
+   "currency": {
+    "name": "датская крона",
+    "code": "DKK"
+   },
+   "population": {
+    "value": 6009169,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 78372,
+    "year": 2025
+   },
+   "wikidata": "Q35"
+  },
+  {
+   "id": "dm",
+   "name": "Доминика",
+   "kind": "un",
+   "capital": "Розо",
+   "currency": {
+    "name": "восточно-карибский доллар",
+    "code": "XCD"
+   },
+   "population": {
+    "value": 65871,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 11207,
+    "year": 2025
+   },
+   "wikidata": "Q784"
+  },
+  {
+   "id": "do",
+   "name": "Доминиканская Республика",
+   "kind": "un",
+   "capital": "Санто-Доминго",
+   "currency": {
+    "name": "доминиканское песо",
+    "code": "DOP"
+   },
+   "population": {
+    "value": 11520487,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 11059,
+    "year": 2025
+   },
+   "wikidata": "Q786"
+  },
+  {
+   "id": "dz",
+   "name": "Алжир",
+   "kind": "un",
+   "capital": "Алжир",
+   "currency": {
+    "name": "алжирский динар",
+    "code": "DZD"
+   },
+   "population": {
+    "value": 47435312,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 6051,
+    "year": 2025
+   },
+   "wikidata": "Q262"
+  },
+  {
+   "id": "ec",
+   "name": "Эквадор",
+   "kind": "un",
+   "capital": "Кито",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 18289896,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7125,
+    "year": 2025
+   },
+   "wikidata": "Q736"
+  },
+  {
+   "id": "ee",
+   "name": "Эстония",
+   "kind": "un",
+   "capital": "Таллин",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 1365370,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 34656,
+    "year": 2025
+   },
+   "wikidata": "Q191"
+  },
+  {
+   "id": "eg",
+   "name": "Египет",
+   "kind": "un",
+   "capital": "Каир",
+   "currency": {
+    "name": "египетский фунт",
+    "code": "EGP"
+   },
+   "population": {
+    "value": 118365995,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3086,
+    "year": 2025
+   },
+   "wikidata": "Q79"
+  },
+  {
+   "id": "eh",
+   "name": "Западная Сахара",
+   "kind": "partial",
+   "currency": {
+    "name": "марокканский дирхам",
+    "code": "MAD"
+   },
+   "population": {
+    "value": 612000,
+    "year": 2021
+   },
+   "wikidata": "Q6250"
+  },
+  {
+   "id": "er",
+   "name": "Эритрея",
+   "kind": "un",
+   "capital": "Асмэра",
+   "currency": {
+    "name": "эритрейская накфа",
+    "code": "ERN"
+   },
+   "population": {
+    "value": 3607003,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 689,
+    "year": 2011
+   },
+   "wikidata": "Q986"
+  },
+  {
+   "id": "es",
+   "name": "Испания",
+   "kind": "un",
+   "capital": "Мадрид",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 49359198,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 38690,
+    "year": 2025
+   },
+   "wikidata": "Q29"
+  },
+  {
+   "id": "et",
+   "name": "Эфиопия",
+   "kind": "un",
+   "capital": "Аддис-Абеба",
+   "currency": {
+    "name": "эфиопский быр",
+    "code": "ETB"
+   },
+   "population": {
+    "value": 135472051,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 933,
+    "year": 2025
+   },
+   "wikidata": "Q115"
+  },
+  {
+   "id": "fi",
+   "name": "Финляндия",
+   "kind": "un",
+   "capital": "Хельсинки",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 5644426,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 56411,
+    "year": 2025
+   },
+   "wikidata": "Q33"
+  },
+  {
+   "id": "fj",
+   "name": "Фиджи",
+   "kind": "un",
+   "capital": "Сува",
+   "currency": {
+    "name": "доллар Фиджи",
+    "code": "FJD"
+   },
+   "population": {
+    "value": 933154,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 6617,
+    "year": 2025
+   },
+   "wikidata": "Q712"
+  },
+  {
+   "id": "fk",
+   "name": "Фолклендские острова",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Порт-Стэнли",
+   "currency": {
+    "name": "фунт Фолклендских островов",
+    "code": "FKP"
+   },
+   "population": {
+    "value": 3662,
+    "year": 2021
+   },
+   "wikidata": "Q9648"
+  },
+  {
+   "id": "fm",
+   "name": "Микронезия",
+   "kind": "un",
+   "capital": "Паликир",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 113683,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4526,
+    "year": 2025
+   },
+   "wikidata": "Q702"
+  },
+  {
+   "id": "fo",
+   "name": "Фарерские острова",
+   "kind": "dependency",
+   "sovereign": "dk",
+   "capital": "Торсхавн",
+   "currency": {
+    "name": "датская крона",
+    "code": "DKK"
+   },
+   "population": {
+    "value": 54862,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 81150,
+    "year": 2025
+   },
+   "wikidata": "Q4628"
+  },
+  {
+   "id": "fr",
+   "name": "Франция",
+   "kind": "un",
+   "capital": "Париж",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 68997455,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 48985,
+    "year": 2025
+   },
+   "wikidata": "Q142"
+  },
+  {
+   "id": "ga",
+   "name": "Габон",
+   "kind": "un",
+   "capital": "Либревиль",
+   "currency": {
+    "name": "франк КФА BEAC",
+    "code": "XAF"
+   },
+   "population": {
+    "value": 2593130,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 9160,
+    "year": 2025
+   },
+   "wikidata": "Q1000"
+  },
+  {
+   "id": "gb",
+   "name": "Великобритания",
+   "kind": "un",
+   "capital": "Лондон",
+   "currency": {
+    "name": "фунт стерлингов",
+    "code": "GBP"
+   },
+   "population": {
+    "value": 69502000,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 57679,
+    "year": 2025
+   },
+   "wikidata": "Q145"
+  },
+  {
+   "id": "gd",
+   "name": "Гренада",
+   "kind": "un",
+   "capital": "Сент-Джорджес",
+   "currency": {
+    "name": "восточно-карибский доллар",
+    "code": "XCD"
+   },
+   "population": {
+    "value": 117303,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 12449,
+    "year": 2025
+   },
+   "wikidata": "Q769"
+  },
+  {
+   "id": "ge",
+   "name": "Грузия",
+   "kind": "un",
+   "capital": "Тбилиси",
+   "currency": {
+    "name": "грузинский лари",
+    "code": "GEL"
+   },
+   "population": {
+    "value": 3935766,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 10045,
+    "year": 2025
+   },
+   "wikidata": "Q230"
+  },
+  {
+   "id": "gg",
+   "name": "Гернси",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Сент-Питер-Порт",
+   "currency": {
+    "name": "фунт стерлингов",
+    "code": "GBP"
+   },
+   "population": {
+    "value": 67787,
+    "year": 2024
+   },
+   "wikidata": "Q25230"
+  },
+  {
+   "id": "gh",
+   "name": "Гана",
+   "kind": "un",
+   "capital": "Аккра",
+   "currency": {
+    "name": "ганский седи",
+    "code": "GHS"
+   },
+   "population": {
+    "value": 35064272,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3257,
+    "year": 2025
+   },
+   "wikidata": "Q117"
+  },
+  {
+   "id": "gl",
+   "name": "Гренландия",
+   "kind": "dependency",
+   "sovereign": "dk",
+   "capital": "Нуук",
+   "currency": {
+    "name": "датская крона",
+    "code": "DKK"
+   },
+   "population": {
+    "value": 56831,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 58499,
+    "year": 2023
+   },
+   "wikidata": "Q223"
+  },
+  {
+   "id": "gm",
+   "name": "Гамбия",
+   "kind": "un",
+   "capital": "Банжул",
+   "currency": {
+    "name": "гамбийский даласи",
+    "code": "GMD"
+   },
+   "population": {
+    "value": 2822093,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 993,
+    "year": 2025
+   },
+   "wikidata": "Q1005"
+  },
+  {
+   "id": "gn",
+   "name": "Гвинея",
+   "kind": "un",
+   "capital": "Конакри",
+   "currency": {
+    "name": "гвинейский франк",
+    "code": "GNF"
+   },
+   "population": {
+    "value": 15099727,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2811,
+    "year": 2025
+   },
+   "wikidata": "Q1006"
+  },
+  {
+   "id": "gq",
+   "name": "Экваториальная Гвинея",
+   "kind": "un",
+   "capital": "Сьюдад-де-ла-Пас",
+   "currency": {
+    "name": "франк КФА BEAC",
+    "code": "XAF"
+   },
+   "population": {
+    "value": 1938431,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 6615,
+    "year": 2025
+   },
+   "wikidata": "Q983"
+  },
+  {
+   "id": "gr",
+   "name": "Греция",
+   "kind": "un",
+   "capital": "Афины",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 10369461,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 27064,
+    "year": 2025
+   },
+   "wikidata": "Q41"
+  },
+  {
+   "id": "gs",
+   "name": "Южная Георгия и Южные Сандвичевы острова",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Кинг-Эдуард-Пойнт",
+   "currency": {
+    "name": "фунт стерлингов",
+    "code": "GBP"
+   },
+   "population": {
+    "value": 35,
+    "year": 2019
+   },
+   "wikidata": "Q35086"
+  },
+  {
+   "id": "gt",
+   "name": "Гватемала",
+   "kind": "un",
+   "capital": "Гватемала",
+   "currency": {
+    "name": "гватемальский кетсаль",
+    "code": "GTQ"
+   },
+   "population": {
+    "value": 18687881,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 6598,
+    "year": 2025
+   },
+   "wikidata": "Q774"
+  },
+  {
+   "id": "gu",
+   "name": "Гуам",
+   "kind": "dependency",
+   "sovereign": "us",
+   "capital": "Хагатна",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 168999,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 41833,
+    "year": 2022
+   },
+   "wikidata": "Q16635"
+  },
+  {
+   "id": "gw",
+   "name": "Гвинея-Бисау",
+   "kind": "un",
+   "capital": "Бисау",
+   "currency": {
+    "name": "франк КФА BCEAO",
+    "code": "XOF"
+   },
+   "population": {
+    "value": 2249515,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1123,
+    "year": 2025
+   },
+   "wikidata": "Q1007"
+  },
+  {
+   "id": "gy",
+   "name": "Гайана",
+   "kind": "un",
+   "capital": "Джорджтаун",
+   "currency": {
+    "name": "гайанский доллар",
+    "code": "GYD"
+   },
+   "population": {
+    "value": 835986,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 32016,
+    "year": 2025
+   },
+   "wikidata": "Q734"
+  },
+  {
+   "id": "hk",
+   "name": "Гонконг",
+   "kind": "dependency",
+   "sovereign": "cn",
+   "currency": {
+    "name": "гонконгский доллар",
+    "code": "HKD"
+   },
+   "population": {
+    "value": 7498900,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 56950,
+    "year": 2025
+   },
+   "wikidata": "Q8646"
+  },
+  {
+   "id": "hm",
+   "name": "Остров Херд и острова Макдональд",
+   "kind": "dependency",
+   "sovereign": "au",
+   "wikidata": "Q131198"
+  },
+  {
+   "id": "hn",
+   "name": "Гондурас",
+   "kind": "un",
+   "capital": "Тегусигальпа",
+   "currency": {
+    "name": "гондурасская лемпира",
+    "code": "HNL"
+   },
+   "population": {
+    "value": 11005850,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3598,
+    "year": 2025
+   },
+   "wikidata": "Q783"
+  },
+  {
+   "id": "hr",
+   "name": "Хорватия",
+   "kind": "un",
+   "capital": "Загреб",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 3874993,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 27419,
+    "year": 2025
+   },
+   "wikidata": "Q224"
+  },
+  {
+   "id": "ht",
+   "name": "Гаити",
+   "kind": "un",
+   "capital": "Порт-о-Пренс",
+   "currency": {
+    "name": "гаитянский гурд",
+    "code": "HTG"
+   },
+   "population": {
+    "value": 11906095,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2694,
+    "year": 2025
+   },
+   "wikidata": "Q790"
+  },
+  {
+   "id": "hu",
+   "name": "Венгрия",
+   "kind": "un",
+   "capital": "Будапешт",
+   "currency": {
+    "name": "венгерский форинт",
+    "code": "HUF"
+   },
+   "population": {
+    "value": 9513965,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 25908,
+    "year": 2025
+   },
+   "wikidata": "Q28"
+  },
+  {
+   "id": "id",
+   "name": "Индонезия",
+   "kind": "un",
+   "capital": "Джакарта",
+   "currency": {
+    "name": "индонезийская рупия",
+    "code": "IDR"
+   },
+   "population": {
+    "value": 285721236,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5060,
+    "year": 2025
+   },
+   "wikidata": "Q252"
+  },
+  {
+   "id": "ie",
+   "name": "Ирландия",
+   "kind": "un",
+   "capital": "Дублин",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 5475422,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 124328,
+    "year": 2025
+   },
+   "wikidata": "Q27"
+  },
+  {
+   "id": "il",
+   "name": "Израиль",
+   "kind": "un",
+   "capital": "Иерусалим",
+   "currency": {
+    "name": "новый израильский шекель",
+    "code": "ILS"
+   },
+   "population": {
+    "value": 10122800,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 60911,
+    "year": 2025
+   },
+   "wikidata": "Q801"
+  },
+  {
+   "id": "im",
+   "name": "Остров Мэн",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Дуглас",
+   "currency": {
+    "name": "фунт стерлингов",
+    "code": "GBP"
+   },
+   "population": {
+    "value": 84118,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 90015,
+    "year": 2023
+   },
+   "wikidata": "Q9676"
+  },
+  {
+   "id": "in",
+   "name": "Индия",
+   "kind": "un",
+   "capital": "Нью-Дели",
+   "currency": {
+    "name": "индийская рупия",
+    "code": "INR"
+   },
+   "population": {
+    "value": 1463865525,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2670,
+    "year": 2025
+   },
+   "wikidata": "Q668"
+  },
+  {
+   "id": "io",
+   "name": "Британская территория в Индийском океане",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 3000,
+    "year": 2018
+   },
+   "wikidata": "Q43448"
+  },
+  {
+   "id": "ioa",
+   "name": "Австралийские территории в Индийском океане",
+   "kind": "dependency",
+   "sovereign": "au",
+   "wikidata": "Q4824275",
+   "currency": {
+    "name": "австралийский доллар",
+    "code": "AUD"
+   }
+  },
+  {
+   "id": "iq",
+   "name": "Ирак",
+   "kind": "un",
+   "capital": "Багдад",
+   "currency": {
+    "name": "иракский динар",
+    "code": "IQD"
+   },
+   "population": {
+    "value": 47020774,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4875,
+    "year": 2025
+   },
+   "wikidata": "Q796"
+  },
+  {
+   "id": "ir",
+   "name": "Иран",
+   "kind": "un",
+   "capital": "Тегеран",
+   "currency": {
+    "name": "иранский риал",
+    "code": "IRR"
+   },
+   "population": {
+    "value": 92417681,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4796,
+    "year": 2025
+   },
+   "wikidata": "Q794"
+  },
+  {
+   "id": "is",
+   "name": "Исландия",
+   "kind": "un",
+   "capital": "Рейкьявик",
+   "currency": {
+    "name": "исландская крона",
+    "code": "ISK"
+   },
+   "population": {
+    "value": 391884,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 98168,
+    "year": 2025
+   },
+   "wikidata": "Q189"
+  },
+  {
+   "id": "it",
+   "name": "Италия",
+   "kind": "un",
+   "capital": "Рим",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 58943146,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 43422,
+    "year": 2025
+   },
+   "wikidata": "Q38"
+  },
+  {
+   "id": "je",
+   "name": "Джерси",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Сент-Хелиер",
+   "currency": {
+    "name": "фунт стерлингов",
+    "code": "GBP"
+   },
+   "population": {
+    "value": 103267,
+    "year": 2021
+   },
+   "wikidata": "Q785"
+  },
+  {
+   "id": "jm",
+   "name": "Ямайка",
+   "kind": "un",
+   "capital": "Кингстон",
+   "currency": {
+    "name": "ямайский доллар",
+    "code": "JMD"
+   },
+   "population": {
+    "value": 2837077,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 8003,
+    "year": 2025
+   },
+   "wikidata": "Q766"
+  },
+  {
+   "id": "jo",
+   "name": "Иордания",
+   "kind": "un",
+   "capital": "Амман",
+   "currency": {
+    "name": "иорданский динар",
+    "code": "JOD"
+   },
+   "population": {
+    "value": 11520684,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5348,
+    "year": 2025
+   },
+   "wikidata": "Q810"
+  },
+  {
+   "id": "jp",
+   "name": "Япония",
+   "kind": "un",
+   "capital": "Токио",
+   "currency": {
+    "name": "японская иена",
+    "code": "JPY"
+   },
+   "population": {
+    "value": 123366734,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 35951,
+    "year": 2025
+   },
+   "wikidata": "Q17"
+  },
+  {
+   "id": "ke",
+   "name": "Кения",
+   "kind": "un",
+   "capital": "Найроби",
+   "currency": {
+    "name": "кенийский шиллинг",
+    "code": "KES"
+   },
+   "population": {
+    "value": 57532493,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2363,
+    "year": 2025
+   },
+   "wikidata": "Q114"
+  },
+  {
+   "id": "kg",
+   "name": "Кыргызстан",
+   "kind": "un",
+   "capital": "Бишкек",
+   "currency": {
+    "name": "киргизский сом",
+    "code": "KGS"
+   },
+   "population": {
+    "value": 7343064,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3081,
+    "year": 2025
+   },
+   "wikidata": "Q813"
+  },
+  {
+   "id": "kh",
+   "name": "Камбоджа",
+   "kind": "un",
+   "capital": "Пномпень",
+   "currency": {
+    "name": "камбоджийский риель",
+    "code": "KHR"
+   },
+   "population": {
+    "value": 17847982,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2872,
+    "year": 2025
+   },
+   "wikidata": "Q424"
+  },
+  {
+   "id": "ki",
+   "name": "Кирибати",
+   "kind": "un",
+   "capital": "Южная Тарава",
+   "currency": {
+    "name": "австралийский доллар",
+    "code": "AUD"
+   },
+   "population": {
+    "value": 136488,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2804,
+    "year": 2025
+   },
+   "wikidata": "Q710"
+  },
+  {
+   "id": "km",
+   "name": "Коморы",
+   "kind": "un",
+   "capital": "Морони",
+   "currency": {
+    "name": "франк Комор",
+    "code": "KMF"
+   },
+   "population": {
+    "value": 882847,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2034,
+    "year": 2025
+   },
+   "wikidata": "Q970"
+  },
+  {
+   "id": "kn",
+   "name": "Сент-Китс и Невис",
+   "kind": "un",
+   "capital": "Бастер",
+   "currency": {
+    "name": "восточно-карибский доллар",
+    "code": "XCD"
+   },
+   "population": {
+    "value": 46922,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 25010,
+    "year": 2025
+   },
+   "wikidata": "Q763"
+  },
+  {
+   "id": "kos",
+   "name": "Косово",
+   "kind": "partial",
+   "capital": "Приштина",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 1583956,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7880,
+    "year": 2025
+   },
+   "wikidata": "Q1246"
+  },
+  {
+   "id": "kp",
+   "name": "Северная Корея",
+   "kind": "un",
+   "capital": "Пхеньян",
+   "currency": {
+    "name": "вона КНДР",
+    "code": "KPW"
+   },
+   "population": {
+    "value": 26571036,
+    "year": 2025
+   },
+   "wikidata": "Q423"
+  },
+  {
+   "id": "kr",
+   "name": "Южная Корея",
+   "kind": "un",
+   "capital": "Сеул",
+   "currency": {
+    "name": "южнокорейская вона",
+    "code": "KRW"
+   },
+   "population": {
+    "value": 51684564,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 36408,
+    "year": 2025
+   },
+   "wikidata": "Q884"
+  },
+  {
+   "id": "kw",
+   "name": "Кувейт",
+   "kind": "un",
+   "capital": "Эль-Кувейт",
+   "currency": {
+    "name": "кувейтский динар",
+    "code": "KWD"
+   },
+   "population": {
+    "value": 4865298,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 32312,
+    "year": 2025
+   },
+   "wikidata": "Q817"
+  },
+  {
+   "id": "ky",
+   "name": "Каймановы Острова",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Джорджтаун",
+   "currency": {
+    "name": "доллар Каймановых островов",
+    "code": "KYD"
+   },
+   "population": {
+    "value": 75844,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 107017,
+    "year": 2025
+   },
+   "wikidata": "Q5785"
+  },
+  {
+   "id": "kz",
+   "name": "Казахстан",
+   "kind": "un",
+   "capital": "Астана",
+   "currency": {
+    "name": "казахстанский тенге",
+    "code": "KZT"
+   },
+   "population": {
+    "value": 20843754,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 14696,
+    "year": 2025
+   },
+   "wikidata": "Q232"
+  },
+  {
+   "id": "la",
+   "name": "Лаос",
+   "kind": "un",
+   "capital": "Вьентьян",
+   "currency": {
+    "name": "лаосский кип",
+    "code": "LAK"
+   },
+   "population": {
+    "value": 7873046,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2325,
+    "year": 2025
+   },
+   "wikidata": "Q819"
+  },
+  {
+   "id": "lb",
+   "name": "Ливан",
+   "kind": "un",
+   "capital": "Бейрут",
+   "currency": {
+    "name": "ливанский фунт",
+    "code": "LBP"
+   },
+   "population": {
+    "value": 5849421,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 6305,
+    "year": 2025
+   },
+   "wikidata": "Q822"
+  },
+  {
+   "id": "lc",
+   "name": "Сент-Люсия",
+   "kind": "un",
+   "capital": "Кастри",
+   "currency": {
+    "name": "восточно-карибский доллар",
+    "code": "XCD"
+   },
+   "population": {
+    "value": 180149,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 14746,
+    "year": 2025
+   },
+   "wikidata": "Q760"
+  },
+  {
+   "id": "li",
+   "name": "Лихтенштейн",
+   "kind": "un",
+   "capital": "Вадуц",
+   "currency": {
+    "name": "швейцарский франк",
+    "code": "CHF"
+   },
+   "population": {
+    "value": 41057,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 220162,
+    "year": 2024
+   },
+   "wikidata": "Q347"
+  },
+  {
+   "id": "lk",
+   "name": "Шри-Ланка",
+   "kind": "un",
+   "capital": "Шри-Джаяварденепура-Котте",
+   "currency": {
+    "name": "ланкийская рупия",
+    "code": "LKR"
+   },
+   "population": {
+    "value": 21756000,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5002,
+    "year": 2025
+   },
+   "wikidata": "Q854"
+  },
+  {
+   "id": "lr",
+   "name": "Либерия",
+   "kind": "un",
+   "capital": "Монровия",
+   "currency": {
+    "name": "либерийский доллар",
+    "code": "LRD"
+   },
+   "population": {
+    "value": 5731206,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 910,
+    "year": 2025
+   },
+   "wikidata": "Q1014"
+  },
+  {
+   "id": "ls",
+   "name": "Лесото",
+   "kind": "un",
+   "capital": "Масеру",
+   "currency": {
+    "name": "лоти",
+    "code": "LSL"
+   },
+   "population": {
+    "value": 2363325,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1066,
+    "year": 2025
+   },
+   "wikidata": "Q1013"
+  },
+  {
+   "id": "lt",
+   "name": "Литва",
+   "kind": "un",
+   "capital": "Вильнюс",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 2889128,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 33289,
+    "year": 2025
+   },
+   "wikidata": "Q37"
+  },
+  {
+   "id": "lu",
+   "name": "Люксембург",
+   "kind": "un",
+   "capital": "Люксембург",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 686466,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 147360,
+    "year": 2025
+   },
+   "wikidata": "Q32"
+  },
+  {
+   "id": "lv",
+   "name": "Латвия",
+   "kind": "un",
+   "capital": "Рига",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 1852831,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 26623,
+    "year": 2025
+   },
+   "wikidata": "Q211"
+  },
+  {
+   "id": "ly",
+   "name": "Ливия",
+   "kind": "un",
+   "capital": "Триполи",
+   "currency": {
+    "name": "ливийский динар",
+    "code": "LYD"
+   },
+   "population": {
+    "value": 7458555,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5974,
+    "year": 2025
+   },
+   "wikidata": "Q1016"
+  },
+  {
+   "id": "ma",
+   "name": "Марокко",
+   "kind": "un",
+   "capital": "Рабат",
+   "currency": {
+    "name": "марокканский дирхам",
+    "code": "MAD"
+   },
+   "population": {
+    "value": 38430770,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4713,
+    "year": 2025
+   },
+   "wikidata": "Q1028"
+  },
+  {
+   "id": "mc",
+   "name": "Монако",
+   "kind": "un",
+   "capital": "Монако",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 38341,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 312317,
+    "year": 2025
+   },
+   "wikidata": "Q235"
+  },
+  {
+   "id": "md",
+   "name": "Молдова",
+   "kind": "un",
+   "capital": "Кишинёв",
+   "currency": {
+    "name": "молдавский лей",
+    "code": "MDL"
+   },
+   "population": {
+    "value": 2377108,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 8562,
+    "year": 2025
+   },
+   "wikidata": "Q217"
+  },
+  {
+   "id": "me",
+   "name": "Черногория",
+   "kind": "un",
+   "capital": "Подгорица",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 623115,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 14995,
+    "year": 2025
+   },
+   "wikidata": "Q236"
+  },
+  {
+   "id": "mf",
+   "name": "Сен-Мартен",
+   "kind": "dependency",
+   "sovereign": "fr",
+   "capital": "Мариго",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 24941,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 21668,
+    "year": 2021
+   },
+   "wikidata": "Q126125"
+  },
+  {
+   "id": "mg",
+   "name": "Мадагаскар",
+   "kind": "un",
+   "capital": "Антананариву",
+   "currency": {
+    "name": "малагасийский ариари",
+    "code": "MGA"
+   },
+   "population": {
+    "value": 32740678,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 595,
+    "year": 2025
+   },
+   "wikidata": "Q1019"
+  },
+  {
+   "id": "mh",
+   "name": "Маршалловы Острова",
+   "kind": "un",
+   "capital": "Маджуро",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 36282,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 8356,
+    "year": 2025
+   },
+   "wikidata": "Q709"
+  },
+  {
+   "id": "mk",
+   "name": "Северная Македония",
+   "kind": "un",
+   "capital": "Скопье",
+   "currency": {
+    "name": "македонский денар",
+    "code": "MKD"
+   },
+   "population": {
+    "value": 1820509,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 11108,
+    "year": 2025
+   },
+   "wikidata": "Q221"
+  },
+  {
+   "id": "ml",
+   "name": "Мали",
+   "kind": "un",
+   "capital": "Бамако",
+   "currency": {
+    "name": "франк КФА BCEAO",
+    "code": "XOF"
+   },
+   "population": {
+    "value": 25198821,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1196,
+    "year": 2025
+   },
+   "wikidata": "Q912"
+  },
+  {
+   "id": "mm",
+   "name": "Мьянма",
+   "kind": "un",
+   "capital": "Нейпьидо",
+   "currency": {
+    "name": "кьят",
+    "code": "MMK"
+   },
+   "population": {
+    "value": 54850648,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1541,
+    "year": 2025
+   },
+   "wikidata": "Q836"
+  },
+  {
+   "id": "mn",
+   "name": "Монголия",
+   "kind": "un",
+   "capital": "Улан-Батор",
+   "currency": {
+    "name": "монгольский тугрик",
+    "code": "MNT"
+   },
+   "population": {
+    "value": 3572835,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7101,
+    "year": 2025
+   },
+   "wikidata": "Q711"
+  },
+  {
+   "id": "mo",
+   "name": "Макао",
+   "kind": "dependency",
+   "sovereign": "cn",
+   "currency": {
+    "name": "патака",
+    "code": "MOP"
+   },
+   "population": {
+    "value": 685900,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 75289,
+    "year": 2025
+   },
+   "wikidata": "Q14773"
+  },
+  {
+   "id": "mp",
+   "name": "Северные Марианские Острова",
+   "kind": "dependency",
+   "sovereign": "us",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 43541,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 23786,
+    "year": 2022
+   },
+   "wikidata": "Q16644",
+   "capital": "Сайпан"
+  },
+  {
+   "id": "mr",
+   "name": "Мавритания",
+   "kind": "un",
+   "capital": "Нуакшот",
+   "currency": {
+    "name": "мавританская угия",
+    "code": "MRU"
+   },
+   "population": {
+    "value": 5315065,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2325,
+    "year": 2025
+   },
+   "wikidata": "Q1025"
+  },
+  {
+   "id": "ms",
+   "name": "Монтсеррат",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Брейдс",
+   "currency": {
+    "name": "восточно-карибский доллар",
+    "code": "XCD"
+   },
+   "population": {
+    "value": 5440,
+    "year": 2023
+   },
+   "wikidata": "Q13353"
+  },
+  {
+   "id": "mt",
+   "name": "Мальта",
+   "kind": "un",
+   "capital": "Валлетта",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 581252,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 47998,
+    "year": 2025
+   },
+   "wikidata": "Q233"
+  },
+  {
+   "id": "mu",
+   "name": "Маврикий",
+   "kind": "un",
+   "capital": "Порт-Луи",
+   "currency": {
+    "name": "маврикийская рупия",
+    "code": "MUR"
+   },
+   "population": {
+    "value": 1243741,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 14164,
+    "year": 2025
+   },
+   "wikidata": "Q1027"
+  },
+  {
+   "id": "mv",
+   "name": "Мальдивы",
+   "kind": "un",
+   "capital": "Мале",
+   "currency": {
+    "name": "мальдивская руфия",
+    "code": "MVR"
+   },
+   "population": {
+    "value": 529676,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 14617,
+    "year": 2025
+   },
+   "wikidata": "Q826"
+  },
+  {
+   "id": "mw",
+   "name": "Малави",
+   "kind": "un",
+   "capital": "Лилонгве",
+   "currency": {
+    "name": "малавийская квача",
+    "code": "MWK"
+   },
+   "population": {
+    "value": 22216120,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 636,
+    "year": 2025
+   },
+   "wikidata": "Q1020"
+  },
+  {
+   "id": "mx",
+   "name": "Мексика",
+   "kind": "un",
+   "capital": "Мехико",
+   "currency": {
+    "name": "мексиканское песо",
+    "code": "MXN"
+   },
+   "population": {
+    "value": 131946900,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 13907,
+    "year": 2025
+   },
+   "wikidata": "Q96"
+  },
+  {
+   "id": "my",
+   "name": "Малайзия",
+   "kind": "un",
+   "capital": "Куала-Лумпур",
+   "currency": {
+    "name": "малайзийский ринггит",
+    "code": "MYR"
+   },
+   "population": {
+    "value": 35977838,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 13139,
+    "year": 2025
+   },
+   "wikidata": "Q833"
+  },
+  {
+   "id": "mz",
+   "name": "Мозамбик",
+   "kind": "un",
+   "capital": "Мапуту",
+   "currency": {
+    "name": "мозамбикский метикал",
+    "code": "MZN"
+   },
+   "population": {
+    "value": 35631653,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 661,
+    "year": 2025
+   },
+   "wikidata": "Q1029"
+  },
+  {
+   "id": "na",
+   "name": "Намибия",
+   "kind": "un",
+   "capital": "Виндхук",
+   "currency": {
+    "name": "доллар Намибии",
+    "code": "NAD"
+   },
+   "population": {
+    "value": 3092816,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4876,
+    "year": 2025
+   },
+   "wikidata": "Q1030"
+  },
+  {
+   "id": "nc",
+   "name": "Новая Каледония",
+   "kind": "dependency",
+   "sovereign": "fr",
+   "capital": "Нумеа",
+   "currency": {
+    "name": "французский тихоокеанский франк",
+    "code": "XPF"
+   },
+   "population": {
+    "value": 295333,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 29266,
+    "year": 2025
+   },
+   "wikidata": "Q33788"
+  },
+  {
+   "id": "ne",
+   "name": "Нигер",
+   "kind": "un",
+   "capital": "Ниамей",
+   "currency": {
+    "name": "франк КФА BCEAO",
+    "code": "XOF"
+   },
+   "population": {
+    "value": 27917831,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 760,
+    "year": 2025
+   },
+   "wikidata": "Q1032"
+  },
+  {
+   "id": "nf",
+   "name": "Остров Норфолк",
+   "kind": "dependency",
+   "sovereign": "au",
+   "capital": "Кингстон",
+   "currency": {
+    "name": "австралийский доллар",
+    "code": "AUD"
+   },
+   "population": {
+    "value": 2188,
+    "year": 2021
+   },
+   "wikidata": "Q31057"
+  },
+  {
+   "id": "ng",
+   "name": "Нигерия",
+   "kind": "un",
+   "capital": "Абуджа",
+   "currency": {
+    "name": "нигерийская найра",
+    "code": "NGN"
+   },
+   "population": {
+    "value": 237527782,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1224,
+    "year": 2025
+   },
+   "wikidata": "Q1033"
+  },
+  {
+   "id": "ni",
+   "name": "Никарагуа",
+   "kind": "un",
+   "capital": "Манагуа",
+   "currency": {
+    "name": "никарагуанская кордоба",
+    "code": "NIO"
+   },
+   "population": {
+    "value": 7007502,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3173,
+    "year": 2025
+   },
+   "wikidata": "Q811"
+  },
+  {
+   "id": "nl",
+   "name": "Нидерланды",
+   "kind": "un",
+   "capital": "Амстердам",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 18087118,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 73131,
+    "year": 2025
+   },
+   "wikidata": "Q55"
+  },
+  {
+   "id": "no",
+   "name": "Норвегия",
+   "kind": "un",
+   "capital": "Осло",
+   "currency": {
+    "name": "норвежская крона",
+    "code": "NOK"
+   },
+   "population": {
+    "value": 5610870,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 94594,
+    "year": 2025
+   },
+   "wikidata": "Q20"
+  },
+  {
+   "id": "np",
+   "name": "Непал",
+   "kind": "un",
+   "capital": "Катманду",
+   "currency": {
+    "name": "непальская рупия",
+    "code": "NPR"
+   },
+   "population": {
+    "value": 29618118,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1536,
+    "year": 2025
+   },
+   "wikidata": "Q837"
+  },
+  {
+   "id": "nr",
+   "name": "Науру",
+   "kind": "un",
+   "capital": "Ярен",
+   "currency": {
+    "name": "австралийский доллар",
+    "code": "AUD"
+   },
+   "population": {
+    "value": 12025,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 14640,
+    "year": 2025
+   },
+   "wikidata": "Q697"
+  },
+  {
+   "id": "nu",
+   "name": "Ниуэ",
+   "kind": "dependency",
+   "sovereign": "nz",
+   "capital": "Алофи",
+   "currency": {
+    "name": "новозеландский доллар",
+    "code": "NZD"
+   },
+   "population": {
+    "value": 1821,
+    "year": 2025
+   },
+   "wikidata": "Q34020"
+  },
+  {
+   "id": "nz",
+   "name": "Новая Зеландия",
+   "kind": "un",
+   "capital": "Веллингтон",
+   "currency": {
+    "name": "новозеландский доллар",
+    "code": "NZD"
+   },
+   "population": {
+    "value": 5324700,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 49591,
+    "year": 2025
+   },
+   "wikidata": "Q664"
+  },
+  {
+   "id": "om",
+   "name": "Оман",
+   "kind": "un",
+   "capital": "Маскат",
+   "currency": {
+    "name": "оманский риал",
+    "code": "OMR"
+   },
+   "population": {
+    "value": 5494691,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 19970,
+    "year": 2025
+   },
+   "wikidata": "Q842"
+  },
+  {
+   "id": "pa",
+   "name": "Панама",
+   "kind": "un",
+   "capital": "Панама",
+   "currency": {
+    "name": "бальбоа",
+    "code": "PAB"
+   },
+   "population": {
+    "value": 4571189,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 19841,
+    "year": 2025
+   },
+   "wikidata": "Q804"
+  },
+  {
+   "id": "pe",
+   "name": "Перу",
+   "kind": "un",
+   "capital": "Лима",
+   "currency": {
+    "name": "перуанский соль",
+    "code": "PEN"
+   },
+   "population": {
+    "value": 34576665,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 9684,
+    "year": 2025
+   },
+   "wikidata": "Q419"
+  },
+  {
+   "id": "pf",
+   "name": "Французская Полинезия",
+   "kind": "dependency",
+   "sovereign": "fr",
+   "capital": "Папеэте",
+   "currency": {
+    "name": "французский тихоокеанский франк",
+    "code": "XPF"
+   },
+   "population": {
+    "value": 282465,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 24389,
+    "year": 2025
+   },
+   "wikidata": "Q30971"
+  },
+  {
+   "id": "pg",
+   "name": "Папуа — Новая Гвинея",
+   "kind": "un",
+   "capital": "Порт-Морсби",
+   "currency": {
+    "name": "кина",
+    "code": "PGK"
+   },
+   "population": {
+    "value": 10762817,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3076,
+    "year": 2025
+   },
+   "wikidata": "Q691"
+  },
+  {
+   "id": "ph",
+   "name": "Филиппины",
+   "kind": "un",
+   "capital": "Манила",
+   "currency": {
+    "name": "филиппинское песо",
+    "code": "PHP"
+   },
+   "population": {
+    "value": 116786962,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4171,
+    "year": 2025
+   },
+   "wikidata": "Q928"
+  },
+  {
+   "id": "pk",
+   "name": "Пакистан",
+   "kind": "un",
+   "capital": "Исламабад",
+   "currency": {
+    "name": "пакистанская рупия",
+    "code": "PKR"
+   },
+   "population": {
+    "value": 255219554,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1601,
+    "year": 2025
+   },
+   "wikidata": "Q843"
+  },
+  {
+   "id": "pl",
+   "name": "Польша",
+   "kind": "un",
+   "capital": "Варшава",
+   "currency": {
+    "name": "польский злотый",
+    "code": "PLN"
+   },
+   "population": {
+    "value": 36415130,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 28592,
+    "year": 2025
+   },
+   "wikidata": "Q36"
+  },
+  {
+   "id": "pm",
+   "name": "Сен-Пьер и Микелон",
+   "kind": "dependency",
+   "sovereign": "fr",
+   "capital": "Сен-Пьер",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 5974,
+    "year": 2019
+   },
+   "wikidata": "Q34617"
+  },
+  {
+   "id": "pn",
+   "name": "Острова Питкэрн",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Адамстаун",
+   "currency": {
+    "name": "новозеландский доллар",
+    "code": "NZD"
+   },
+   "population": {
+    "value": 47,
+    "year": 2021
+   },
+   "wikidata": "Q35672"
+  },
+  {
+   "id": "pr",
+   "name": "Пуэрто-Рико",
+   "kind": "dependency",
+   "sovereign": "us",
+   "capital": "Сан-Хуан",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 3184835,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 40620,
+    "year": 2025
+   },
+   "wikidata": "Q1183"
+  },
+  {
+   "id": "ps",
+   "name": "Палестина",
+   "kind": "observer",
+   "capital": "Рамалла",
+   "currency": {
+    "name": "новый израильский шекель",
+    "code": "ILS"
+   },
+   "population": {
+    "value": 5413596,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3171,
+    "year": 2025
+   },
+   "wikidata": "Q219060"
+  },
+  {
+   "id": "pt",
+   "name": "Португалия",
+   "kind": "un",
+   "capital": "Лиссабон",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 11405627,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 30568,
+    "year": 2025
+   },
+   "wikidata": "Q45"
+  },
+  {
+   "id": "pw",
+   "name": "Палау",
+   "kind": "un",
+   "capital": "Нгерулмуд",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 17663,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 19910,
+    "year": 2025
+   },
+   "wikidata": "Q695"
+  },
+  {
+   "id": "py",
+   "name": "Парагвай",
+   "kind": "un",
+   "capital": "Асунсьон",
+   "currency": {
+    "name": "парагвайский гуарани",
+    "code": "PYG"
+   },
+   "population": {
+    "value": 7013078,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7027,
+    "year": 2025
+   },
+   "wikidata": "Q733"
+  },
+  {
+   "id": "qa",
+   "name": "Катар",
+   "kind": "un",
+   "capital": "Доха",
+   "currency": {
+    "name": "катарский риал",
+    "code": "QAR"
+   },
+   "population": {
+    "value": 2873401,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 75019,
+    "year": 2025
+   },
+   "wikidata": "Q846"
+  },
+  {
+   "id": "ro",
+   "name": "Румыния",
+   "kind": "un",
+   "capital": "Бухарест",
+   "currency": {
+    "name": "румынский лей",
+    "code": "RON"
+   },
+   "population": {
+    "value": 19042237,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 22671,
+    "year": 2025
+   },
+   "wikidata": "Q218"
+  },
+  {
+   "id": "rs",
+   "name": "Сербия",
+   "kind": "un",
+   "capital": "Белград",
+   "currency": {
+    "name": "сербский динар",
+    "code": "RSD"
+   },
+   "population": {
+    "value": 6549901,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 15504,
+    "year": 2025
+   },
+   "wikidata": "Q403"
+  },
+  {
+   "id": "ru",
+   "name": "Россия",
+   "kind": "un",
+   "capital": "Москва",
+   "currency": {
+    "name": "российский рубль",
+    "code": "RUB"
+   },
+   "population": {
+    "value": 143513328,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 17547,
+    "year": 2025
+   },
+   "wikidata": "Q159"
+  },
+  {
+   "id": "rw",
+   "name": "Руанда",
+   "kind": "un",
+   "capital": "Кигали",
+   "currency": {
+    "name": "руандийский франк",
+    "code": "RWF"
+   },
+   "population": {
+    "value": 14569341,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1124,
+    "year": 2025
+   },
+   "wikidata": "Q1037"
+  },
+  {
+   "id": "sa",
+   "name": "Саудовская Аравия",
+   "kind": "un",
+   "capital": "Эр-Рияд",
+   "currency": {
+    "name": "саудовский риял",
+    "code": "SAR"
+   },
+   "population": {
+    "value": 36973555,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 34445,
+    "year": 2025
+   },
+   "wikidata": "Q851"
+  },
+  {
+   "id": "sb",
+   "name": "Соломоновы Острова",
+   "kind": "un",
+   "capital": "Хониара",
+   "currency": {
+    "name": "доллар Соломоновых Островов",
+    "code": "SBD"
+   },
+   "population": {
+    "value": 838645,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2086,
+    "year": 2025
+   },
+   "wikidata": "Q685"
+  },
+  {
+   "id": "sc",
+   "name": "Сейшельские Острова",
+   "kind": "un",
+   "capital": "Виктория",
+   "currency": {
+    "name": "сейшельская рупия",
+    "code": "SCR"
+   },
+   "population": {
+    "value": 122730,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 19449,
+    "year": 2025
+   },
+   "wikidata": "Q1042"
+  },
+  {
+   "id": "sd",
+   "name": "Судан",
+   "kind": "un",
+   "capital": "Хартум",
+   "currency": {
+    "name": "суданский фунт",
+    "code": "SDG"
+   },
+   "population": {
+    "value": 51662147,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1165,
+    "year": 2025
+   },
+   "wikidata": "Q1049"
+  },
+  {
+   "id": "se",
+   "name": "Швеция",
+   "kind": "un",
+   "capital": "Стокгольм",
+   "currency": {
+    "name": "шведская крона",
+    "code": "SEK"
+   },
+   "population": {
+    "value": 10596620,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 63845,
+    "year": 2025
+   },
+   "wikidata": "Q34"
+  },
+  {
+   "id": "sg",
+   "name": "Сингапур",
+   "kind": "un",
+   "capital": "Сингапур",
+   "currency": {
+    "name": "сингапурский доллар",
+    "code": "SGD"
+   },
+   "population": {
+    "value": 6111175,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 98814,
+    "year": 2025
+   },
+   "wikidata": "Q334"
+  },
+  {
+   "id": "sh",
+   "name": "Острова Святой Елены, Вознесения и Тристан-да-Кунья",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Джеймстаун",
+   "currency": {
+    "name": "фунт Святой Елены",
+    "code": "SHP"
+   },
+   "population": {
+    "value": 5633,
+    "year": 2016
+   },
+   "wikidata": "Q192184"
+  },
+  {
+   "id": "si",
+   "name": "Словения",
+   "kind": "un",
+   "capital": "Любляна",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 2132979,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 37704,
+    "year": 2025
+   },
+   "wikidata": "Q215"
+  },
+  {
+   "id": "sk",
+   "name": "Словакия",
+   "kind": "un",
+   "capital": "Братислава",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 5414429,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 28540,
+    "year": 2025
+   },
+   "wikidata": "Q214"
+  },
+  {
+   "id": "sl",
+   "name": "Сьерра-Леоне",
+   "kind": "un",
+   "capital": "Фритаун",
+   "currency": {
+    "name": "леоне",
+    "code": "SLE"
+   },
+   "population": {
+    "value": 8819794,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 846,
+    "year": 2025
+   },
+   "wikidata": "Q1044"
+  },
+  {
+   "id": "sm",
+   "name": "Сан-Марино",
+   "kind": "un",
+   "capital": "Сан-Марино",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 34109,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 59871,
+    "year": 2023
+   },
+   "wikidata": "Q238"
+  },
+  {
+   "id": "sn",
+   "name": "Сенегал",
+   "kind": "un",
+   "capital": "Дакар",
+   "currency": {
+    "name": "франк КФА BCEAO",
+    "code": "XOF"
+   },
+   "population": {
+    "value": 18931966,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2244,
+    "year": 2025
+   },
+   "wikidata": "Q1041"
+  },
+  {
+   "id": "so",
+   "name": "Сомали",
+   "kind": "un",
+   "capital": "Могадишо",
+   "currency": {
+    "name": "сомалийский шиллинг",
+    "code": "SOS"
+   },
+   "population": {
+    "value": 19654739,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 673,
+    "year": 2025
+   },
+   "wikidata": "Q1045"
+  },
+  {
+   "id": "sol",
+   "name": "Сомалиленд",
+   "kind": "partial",
+   "capital": "Харгейса",
+   "currency": {
+    "name": "сомалилендский шиллинг"
+   },
+   "population": {
+    "value": 6500000,
+    "year": 2024
+   },
+   "wikidata": "Q34754"
+  },
+  {
+   "id": "sr",
+   "name": "Суринам",
+   "kind": "un",
+   "capital": "Парамарибо",
+   "currency": {
+    "name": "суринамский доллар",
+    "code": "SRD"
+   },
+   "population": {
+    "value": 639850,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7416,
+    "year": 2025
+   },
+   "wikidata": "Q730"
+  },
+  {
+   "id": "ss",
+   "name": "Южный Судан",
+   "kind": "un",
+   "capital": "Джуба",
+   "currency": {
+    "name": "южносуданский фунт",
+    "code": "SSP"
+   },
+   "population": {
+    "value": 12188788,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1080,
+    "year": 2015
+   },
+   "wikidata": "Q958"
+  },
+  {
+   "id": "st",
+   "name": "Сан-Томе и Принсипи",
+   "kind": "un",
+   "capital": "Сан-Томе",
+   "currency": {
+    "name": "добра Сан-Томе и Принсипи",
+    "code": "STN"
+   },
+   "population": {
+    "value": 240254,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4044,
+    "year": 2025
+   },
+   "wikidata": "Q1039"
+  },
+  {
+   "id": "sv",
+   "name": "Сальвадор",
+   "kind": "un",
+   "capital": "Сан-Сальвадор",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 6365503,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5767,
+    "year": 2025
+   },
+   "wikidata": "Q792"
+  },
+  {
+   "id": "sx",
+   "name": "Синт-Мартен",
+   "kind": "dependency",
+   "sovereign": "nl",
+   "capital": "Филипсбург",
+   "currency": {
+    "name": "карибский гульден",
+    "code": "XCG"
+   },
+   "population": {
+    "value": 43923,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 43142,
+    "year": 2025
+   },
+   "wikidata": "Q26273"
+  },
+  {
+   "id": "sy",
+   "name": "Сирия",
+   "kind": "un",
+   "capital": "Дамаск",
+   "currency": {
+    "name": "сирийский фунт",
+    "code": "SYP"
+   },
+   "population": {
+    "value": 25731836,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1057,
+    "year": 2022
+   },
+   "wikidata": "Q858"
+  },
+  {
+   "id": "sz",
+   "name": "Эсватини",
+   "kind": "un",
+   "capital": "Мбабане",
+   "currency": {
+    "name": "лилангени",
+    "code": "SZL"
+   },
+   "population": {
+    "value": 1256174,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4300,
+    "year": 2025
+   },
+   "wikidata": "Q1050"
+  },
+  {
+   "id": "tc",
+   "name": "Тёркс и Кайкос",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Коберн-Таун",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 46855,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 39257,
+    "year": 2025
+   },
+   "wikidata": "Q18221"
+  },
+  {
+   "id": "td",
+   "name": "Чад",
+   "kind": "un",
+   "capital": "Нджамена",
+   "currency": {
+    "name": "франк КФА BEAC",
+    "code": "XAF"
+   },
+   "population": {
+    "value": 21003705,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1022,
+    "year": 2025
+   },
+   "wikidata": "Q657"
+  },
+  {
+   "id": "tf",
+   "name": "Французские Южные и Антарктические территории",
+   "kind": "dependency",
+   "sovereign": "fr",
+   "capital": "Порт-о-Франсе",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 196,
+    "year": 2012
+   },
+   "wikidata": "Q129003"
+  },
+  {
+   "id": "tg",
+   "name": "Того",
+   "kind": "un",
+   "capital": "Ломе",
+   "currency": {
+    "name": "франк КФА BCEAO",
+    "code": "XOF"
+   },
+   "population": {
+    "value": 8591626,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1384,
+    "year": 2025
+   },
+   "wikidata": "Q945"
+  },
+  {
+   "id": "th",
+   "name": "Таиланд",
+   "kind": "un",
+   "capital": "Бангкок",
+   "currency": {
+    "name": "тайский бат",
+    "code": "THB"
+   },
+   "population": {
+    "value": 71619863,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 8056,
+    "year": 2025
+   },
+   "wikidata": "Q869"
+  },
+  {
+   "id": "tj",
+   "name": "Таджикистан",
+   "kind": "un",
+   "capital": "Душанбе",
+   "currency": {
+    "name": "таджикский сомони",
+    "code": "TJS"
+   },
+   "population": {
+    "value": 10786734,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1637,
+    "year": 2025
+   },
+   "wikidata": "Q863"
+  },
+  {
+   "id": "tl",
+   "name": "Восточный Тимор",
+   "kind": "un",
+   "capital": "Дили",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 1418517,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1410,
+    "year": 2025
+   },
+   "wikidata": "Q574"
+  },
+  {
+   "id": "tm",
+   "name": "Туркменистан",
+   "kind": "un",
+   "capital": "Ашхабад",
+   "currency": {
+    "name": "туркменский манат",
+    "code": "TMT"
+   },
+   "population": {
+    "value": 7618847,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 6540,
+    "year": 2025
+   },
+   "wikidata": "Q874"
+  },
+  {
+   "id": "tn",
+   "name": "Тунис",
+   "kind": "un",
+   "capital": "Тунис",
+   "currency": {
+    "name": "тунисский динар",
+    "code": "TND"
+   },
+   "population": {
+    "value": 12348573,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4639,
+    "year": 2025
+   },
+   "wikidata": "Q948"
+  },
+  {
+   "id": "to",
+   "name": "Тонга",
+   "kind": "un",
+   "capital": "Нукуалофа",
+   "currency": {
+    "name": "тонганская паанга",
+    "code": "TOP"
+   },
+   "population": {
+    "value": 103742,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 6593,
+    "year": 2025
+   },
+   "wikidata": "Q678"
+  },
+  {
+   "id": "tr",
+   "name": "Турция",
+   "kind": "un",
+   "capital": "Анкара",
+   "currency": {
+    "name": "турецкая лира",
+    "code": "TRY"
+   },
+   "population": {
+    "value": 85878556,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 18664,
+    "year": 2025
+   },
+   "wikidata": "Q43"
+  },
+  {
+   "id": "tt",
+   "name": "Тринидад и Тобаго",
+   "kind": "un",
+   "capital": "Порт-оф-Спейн",
+   "currency": {
+    "name": "доллар Тринидада и Тобаго",
+    "code": "TTD"
+   },
+   "population": {
+    "value": 1367764,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 18955,
+    "year": 2025
+   },
+   "wikidata": "Q754"
+  },
+  {
+   "id": "tv",
+   "name": "Тувалу",
+   "kind": "un",
+   "capital": "Фунафути",
+   "currency": {
+    "name": "австралийский доллар",
+    "code": "AUD"
+   },
+   "population": {
+    "value": 9492,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 7399,
+    "year": 2025
+   },
+   "wikidata": "Q672"
+  },
+  {
+   "id": "tw",
+   "name": "Тайвань",
+   "kind": "partial",
+   "capital": "Тайбэй",
+   "currency": {
+    "name": "новый тайваньский доллар",
+    "code": "TWD"
+   },
+   "population": {
+    "value": 23262544,
+    "year": 2026
+   },
+   "wikidata": "Q865"
+  },
+  {
+   "id": "tz",
+   "name": "Танзания",
+   "kind": "un",
+   "capital": "Додома",
+   "currency": {
+    "name": "танзанийский шиллинг",
+    "code": "TZS"
+   },
+   "population": {
+    "value": 70545865,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1319,
+    "year": 2025
+   },
+   "wikidata": "Q924"
+  },
+  {
+   "id": "ua",
+   "name": "Украина",
+   "kind": "un",
+   "capital": "Киев",
+   "currency": {
+    "name": "украинская гривна",
+    "code": "UAH"
+   },
+   "population": {
+    "value": 38980376,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5866,
+    "year": 2025
+   },
+   "wikidata": "Q212"
+  },
+  {
+   "id": "ug",
+   "name": "Уганда",
+   "kind": "un",
+   "capital": "Кампала",
+   "currency": {
+    "name": "угандийский шиллинг",
+    "code": "UGX"
+   },
+   "population": {
+    "value": 51384894,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1206,
+    "year": 2025
+   },
+   "wikidata": "Q1036"
+  },
+  {
+   "id": "us",
+   "name": "США",
+   "kind": "un",
+   "capital": "Вашингтон",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 341784857,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 90027,
+    "year": 2025
+   },
+   "wikidata": "Q30"
+  },
+  {
+   "id": "uy",
+   "name": "Уругвай",
+   "kind": "un",
+   "capital": "Монтевидео",
+   "currency": {
+    "name": "уругвайское песо",
+    "code": "UYU"
+   },
+   "population": {
+    "value": 3384688,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 25216,
+    "year": 2025
+   },
+   "wikidata": "Q77"
+  },
+  {
+   "id": "uz",
+   "name": "Узбекистан",
+   "kind": "un",
+   "capital": "Ташкент",
+   "currency": {
+    "name": "узбекский сум",
+    "code": "UZS"
+   },
+   "population": {
+    "value": 37053428,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4563,
+    "year": 2025
+   },
+   "wikidata": "Q265"
+  },
+  {
+   "id": "va",
+   "name": "Ватикан",
+   "kind": "observer",
+   "capital": "Ватикан",
+   "currency": {
+    "name": "евро",
+    "code": "EUR"
+   },
+   "population": {
+    "value": 949,
+    "year": 2024
+   },
+   "wikidata": "Q237"
+  },
+  {
+   "id": "vc",
+   "name": "Сент-Винсент и Гренадины",
+   "kind": "un",
+   "capital": "Кингстаун",
+   "currency": {
+    "name": "восточно-карибский доллар",
+    "code": "XCD"
+   },
+   "population": {
+    "value": 99924,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 11964,
+    "year": 2025
+   },
+   "wikidata": "Q757"
+  },
+  {
+   "id": "ve",
+   "name": "Венесуэла",
+   "kind": "un",
+   "capital": "Каракас",
+   "currency": {
+    "name": "суверенный боливар",
+    "code": "VES"
+   },
+   "population": {
+    "value": 28516896,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 3495,
+    "year": 2025
+   },
+   "wikidata": "Q717"
+  },
+  {
+   "id": "vg",
+   "name": "Британские Виргинские Острова",
+   "kind": "dependency",
+   "sovereign": "gb",
+   "capital": "Род-Таун",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 39732,
+    "year": 2025
+   },
+   "wikidata": "Q25305"
+  },
+  {
+   "id": "vi",
+   "name": "Американские Виргинские Острова",
+   "kind": "dependency",
+   "sovereign": "us",
+   "capital": "Шарлотта-Амалия",
+   "currency": {
+    "name": "доллар США",
+    "code": "USD"
+   },
+   "population": {
+    "value": 103792,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 44321,
+    "year": 2022
+   },
+   "wikidata": "Q11703"
+  },
+  {
+   "id": "vn",
+   "name": "Вьетнам",
+   "kind": "un",
+   "capital": "Ханой",
+   "currency": {
+    "name": "вьетнамский донг",
+    "code": "VND"
+   },
+   "population": {
+    "value": 101598527,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5066,
+    "year": 2025
+   },
+   "wikidata": "Q881"
+  },
+  {
+   "id": "vu",
+   "name": "Вануату",
+   "kind": "un",
+   "capital": "Порт-Вила",
+   "currency": {
+    "name": "вату",
+    "code": "VUV"
+   },
+   "population": {
+    "value": 335169,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 4009,
+    "year": 2025
+   },
+   "wikidata": "Q686"
+  },
+  {
+   "id": "wf",
+   "name": "Уоллис и Футуна",
+   "kind": "dependency",
+   "sovereign": "fr",
+   "capital": "Мата-Уту",
+   "currency": {
+    "name": "французский тихоокеанский франк",
+    "code": "XPF"
+   },
+   "population": {
+    "value": 11558,
+    "year": 2018
+   },
+   "wikidata": "Q35555"
+  },
+  {
+   "id": "ws",
+   "name": "Самоа",
+   "kind": "un",
+   "capital": "Апиа",
+   "currency": {
+    "name": "самоанская тала",
+    "code": "WST"
+   },
+   "population": {
+    "value": 219306,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 5873,
+    "year": 2025
+   },
+   "wikidata": "Q683"
+  },
+  {
+   "id": "ye",
+   "name": "Йемен",
+   "kind": "un",
+   "capital": "Сана",
+   "currency": {
+    "name": "йеменский риал",
+    "code": "YER"
+   },
+   "population": {
+    "value": 41773878,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 634,
+    "year": 2018
+   },
+   "wikidata": "Q805"
+  },
+  {
+   "id": "za",
+   "name": "ЮАР",
+   "kind": "un",
+   "capital": "Претория",
+   "currency": {
+    "name": "южноафриканский рэнд",
+    "code": "ZAR"
+   },
+   "population": {
+    "value": 64747319,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 6945,
+    "year": 2025
+   },
+   "wikidata": "Q258"
+  },
+  {
+   "id": "zm",
+   "name": "Замбия",
+   "kind": "un",
+   "capital": "Лусака",
+   "currency": {
+    "name": "замбийская квача",
+    "code": "ZMW"
+   },
+   "population": {
+    "value": 21913874,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 1427,
+    "year": 2025
+   },
+   "wikidata": "Q953"
+  },
+  {
+   "id": "zw",
+   "name": "Зимбабве",
+   "kind": "un",
+   "capital": "Хараре",
+   "currency": {
+    "name": "зимбабвийский золотой",
+    "code": "ZWG"
+   },
+   "population": {
+    "value": 16950795,
+    "year": 2025
+   },
+   "gdpPerCapita": {
+    "value": 2877,
+    "year": 2025
+   },
+   "wikidata": "Q954"
+  }
+ ]
+}
