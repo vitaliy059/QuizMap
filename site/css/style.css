@@ -161,7 +161,8 @@ button, input { font: inherit; color: inherit; }
 /* Four lines of a large name would push the facts out of the half-open card. */
 #sheet-title .long { font-size: 20px; }
 #sheet-title p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
-#sheet-title a { color: inherit; }
+/* Inline padding widens the tap area without moving the lines apart. */
+#sheet-title a { padding: 10px 0; color: inherit; }
 .close {
   flex: none;
   width: 44px;
@@ -201,9 +202,10 @@ button, input { font: inherit; color: inherit; }
 .media img { height: 56px; }
 /* The size is fixed, so nothing moves when the photo arrives. */
 .photo, .thumb { overflow: hidden; background: var(--rule); }
-.photo img, .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.photo img { width: 100%; height: 100%; }
+.photo img, .thumb { object-fit: cover; }
 .photo { width: 100%; height: 160px; margin-bottom: 12px; border-radius: 12px; }
-.thumb { width: 56px; height: 56px; border-radius: 8px; }
+.thumb { display: block; width: 56px; height: 56px; border-radius: 8px; }
 /* A shadow rather than a border: it follows the shape of the flag, and Nepal's is not a rectangle. */
 .flag { filter: drop-shadow(0 0 .7px #fff) drop-shadow(0 0 .7px #ffffff90); }
 /* Some arms are plain black and some come with a white background, so every one gets a white plate. */
@@ -213,6 +215,29 @@ button, input { font: inherit; color: inherit; }
 /* The name of an anthem is long, so it takes the whole row. */
 .props .wide { grid-column: 1 / -1; }
 .props dd { margin: 0; font-size: 15px; line-height: 1.3; overflow-wrap: break-word; }
+/* The track shares the line with the label, so the player adds no height even to a name of two lines,
+   and the button takes the height of both, enough for a finger. */
+.props .wide:has(.player) { display: grid; grid-template-columns: 44px auto 1fr; column-gap: 8px; align-items: center; margin-left: -4px; }
+.props dd:has(.player), .player { display: contents; }
+.wide:has(.player) dt { grid-area: 1 / 2; }
+.track { grid-area: 1 / 3; }
+.anthem { grid-area: 2 / 2 / auto / -1; font-size: 15px; line-height: 1.3; }
+.play { grid-area: 1 / 1 / span 2; width: 44px; height: 44px; padding: 4px; border: 0; background: none; cursor: pointer; }
+.play::before {
+  content: "";
+  display: block;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--accent);
+  /* The sign is cut out of the circle: characters for it turn into emoji on phones. */
+  mask: var(--sign) center / 100% 100% exclude, linear-gradient(#000 0 0);
+  --sign: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M14 10.5v15l12-7.5z'/%3E%3C/svg%3E");
+}
+.play.playing::before { --sign: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M12 11h4v14h-4zM20 11h4v14h-4z'/%3E%3C/svg%3E"); }
+.track { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 12px; white-space: nowrap; }
+.bar { flex: 1; height: 3px; border-radius: 2px; background: linear-gradient(var(--accent) 0 0) 0 / var(--progress) 100% no-repeat var(--rule); }
+.time { font-variant-numeric: tabular-nums; }
+.track a { margin: -8px 0; padding: 8px 0; color: inherit; text-underline-offset: 3px; }
 #card-body h2 { margin: 28px 0 8px; font-size: 18px; line-height: 1.25; }
 /* Sticky: in twenty facts the topic would be long gone from the screen. The offset cancels the padding of the body. */
 #card-body h3 { position: sticky; top: -12px; margin: 16px 0 0; padding: 6px 0; background: var(--surface); color: var(--accent); font-size: 14px; font-weight: 600; line-height: 1.3; }
@@ -228,10 +253,22 @@ button, input { font: inherit; color: inherit; }
 }
 .cities .capital { font-weight: 700; }
 .sights, .facts { margin: 0; padding: 0; list-style: none; overflow-wrap: break-word; text-wrap: pretty; }
-.sights li { padding: 6px 0; line-height: 1.35; }
+.sights li > * {
+  display: grid;
+  grid-template-columns: var(--thumb-column,) 1fr 8px;
+  gap: 12px;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 0;
+  color: inherit;
+  line-height: 1.35;
+  text-decoration: none;
+}
 /* One thumbnail is enough to indent the whole list: the names stay on one line. */
-.sights:has(.thumb) li { display: grid; grid-template-columns: 56px 1fr; gap: 12px; align-items: center; }
-.sights li > div { grid-column: -2; }
+.sights:has(.thumb) { --thumb-column: 56px; }
+.sights li > * > div { grid-column: -3; }
+.sights a::after { content: "›"; color: var(--muted); font-size: 20px; }
+.description { margin: 0; overflow-wrap: break-word; text-wrap: pretty; }
 .sights small { display: block; color: var(--muted); font-size: 14px; }
 .facts li { padding: 10px 0; }
 .facts li + li { border-top: 1px solid var(--rule); }

@@ -1,6 +1,7 @@
-import { cityHash } from './data.js';
+import { cityHash, sightHash } from './data.js';
 import { el } from './dom.js';
 import { articleUrl, linkedArticleUrl, photoUrl } from './links.js';
+import { player } from './player.js';
 
 const KINDS = {
   un: 'Государство — член ООН',
@@ -33,17 +34,25 @@ const wikiLink = (href, word) => el(
 const picture = (image) => el('button', { type: 'button', className: 'picture' }, el('img', { draggable: false, ...image }));
 
 /**
- * The same for a file on Wikimedia Commons; one that fails to load disappears.
+ * The same for a file on Wikimedia Commons, across the whole card; one that fails to load disappears.
  * @param {string} file
- * @param {Partial<HTMLImageElement>} image
+ * @param {string} alt
  */
-function photo(file, className, image) {
-  // `loading` goes before the address, otherwise the download starts at once.
-  const button = picture({ loading: 'lazy', onerror: () => button.remove(), ...image });
-  button.classList.add(className);
+function photo(file, alt) {
+  const button = picture({
+    loading: 'lazy', // goes before the address, otherwise the download starts at once
+    onerror: () => button.remove(),
+    alt,
+    sizes: '(min-width: 800px) 360px, calc(100vw - 40px)',
+    srcset: [500, 960].map((width) => `${photoUrl(file, width)} ${width}w`).join(),
+  });
+  button.classList.add('photo');
   button.dataset.file = file; // the viewer builds its own addresses from it
   return button;
 }
+
+// Not draggable: the browser's own link drag would fight with moving the card by its header.
+const placeLink = (hash, name) => el('a', { href: `#${hash}`, draggable: false }, name);
 
 /** @param {[label: string, value: string | Node | undefined, className?: string][]} rows those without a value are left out */
 const renderProps = (rows) => el('dl', { className: 'props' }, ...rows
@@ -51,28 +60,46 @@ const renderProps = (rows) => el('dl', { className: 'props' }, ...rows
   .map(([label, value, className = '']) => el('div', { className }, el('dt', {}, label), el('dd', {}, value))));
 
 /**
- * @typedef {{ title: string, subtitle: (Node | string)[], body: Node[] }} Card
+ * @typedef {{ title: string, subtitle: (Node | string)[], wiki?: string, body: Node[] }} Card wiki is the address of the article
  *
  * @param {import('./data.js').City} city
  * @param {import('./data.js').Country} country
  * @returns {Card}
  */
-export function cityCard({ name, capital, population, image }, country) {
+export function cityCard({ name, capital, population, wikidata, image }, country) {
   const body = [];
-  if (image) {
-    body.push(photo(image, 'photo', {
-      alt: name,
-      sizes: '(min-width: 800px) 360px, calc(100vw - 40px)',
-      srcset: [500, 960].map((width) => `${photoUrl(image, width)} ${width}w`).join(),
-    }));
-  }
+  if (image) body.push(photo(image, name));
   if (population) body.push(renderProps([['Население', compact(population.value)]]));
   return {
     title: name,
-    // Not draggable: the browser's own link drag would fight with moving the card by its header.
-    subtitle: [capital ? 'Столица · ' : 'Город · ', el('a', { href: `#${country.id}`, draggable: false }, country.name)],
+    subtitle: [capital ? 'Столица · ' : 'Город · ', placeLink(country.id, country.name)],
+    wiki: wikidata && linkedArticleUrl(wikidata),
     body,
   };
+}
+
+/**
+ * @param {import('./data.js').Sight} sight
+ * @param {import('./data.js').Country} country
+ * @param {import('./data.js').City} [city]
+ * @returns {Card}
+ */
+export function sightCard({ name, wiki, note, description = note, image }, country, city) {
+  const body = [];
+  if (image) body.push(photo(image, name));
+  if (description) body.push(el('p', { className: 'description' }, ...renderText(description)));
+  return {
+    title: name,
+    subtitle: [...(city ? [placeLink(cityHash(city), city.name), ' · '] : []), placeLink(country.id, country.name)],
+    wiki: wiki && articleUrl(wiki),
+    body,
+  };
+}
+
+/** @param {import('./data.js').Country['anthem']} anthem */
+function renderAnthem({ name, wikidata, audio }) {
+  const title = wikidata ? wikiLink(linkedArticleUrl(wikidata), name) : name;
+  return audio ? player(audio, name, title) : title;
 }
 
 /**
@@ -83,7 +110,7 @@ export function cityCard({ name, capital, population, image }, country) {
  * @returns {Card}
  */
 export function countryCard(country, sovereign, media, cities) {
-  const { name, kind, capital, currency, population, gdpPerCapita, anthem } = country;
+  const { name, kind, capital, currency, population, gdpPerCapita, anthem, wikidata } = country;
   const body = [];
   const images = [['flag', 'Флаг'], ['arms', 'Герб']].filter(([key]) => media[key]);
   if (images.length) {
@@ -95,7 +122,7 @@ export function countryCard(country, sovereign, media, cities) {
     ['Валюта', currency && (currency.code ? `${currency.name} (${currency.code})` : currency.name)],
     ['Население', population && compact(population.value)],
     ['ВВП на душу', gdpPerCapita && `$${compact(gdpPerCapita.value)}`],
-    ['Гимн', anthem && (anthem.wikidata ? wikiLink(linkedArticleUrl(anthem.wikidata), anthem.name) : anthem.name), 'wide'],
+    ['Гимн', anthem && renderAnthem(anthem), 'wide'],
   ]));
   if (cities.length) {
     const sorted = cities.toSorted((a, b) => b.capital - a.capital || a.rank - b.rank || a.name.localeCompare(b.name, 'ru'));
@@ -105,7 +132,12 @@ export function countryCard(country, sovereign, media, cities) {
         el('a', { href: `#${cityHash(city)}`, className: city.capital ? 'capital' : '' }, city.name)))),
     );
   }
-  return { title: name, subtitle: [sovereign ? `${KINDS[kind]} · ${sovereign.name}` : KINDS[kind]], body };
+  return {
+    title: name,
+    subtitle: [sovereign ? `${KINDS[kind]} · ${sovereign.name}` : KINDS[kind]],
+    wiki: wikidata && linkedArticleUrl(wikidata),
+    body,
+  };
 }
 
 // [[article]] or [[article|the word as it stands in the sentence]]; as in wikis, an ending right after
@@ -123,6 +155,22 @@ function renderText(text) {
   return [...nodes, text.slice(end)];
 }
 
+/** The whole row opens the card of the sight. */
+function renderSight(sight) {
+  const { id, name, note, image } = sight;
+  const content = [el('div', {}, name, ...(note ? [el('small', {}, note)] : []))];
+  if (image) {
+    content.unshift(el('img', {
+      className: 'thumb',
+      loading: 'lazy',
+      alt: '',
+      onerror() { this.remove(); },
+      srcset: `${photoUrl(image, 120)}, ${photoUrl(image, 250)} 2x`,
+    }));
+  }
+  return el('li', {}, id ? el('a', { href: `#${sightHash(sight)}`, draggable: false }, ...content) : el('div', {}, ...content));
+}
+
 /**
  * @param {import('./data.js').Sight[]} [sights]
  * @returns {Node[]}
@@ -131,14 +179,7 @@ export function renderSights(sights = []) {
   if (!sights.length) return [];
   return [
     el('h2', {}, 'Достопримечательности'),
-    el('ul', { className: 'sights' }, ...sights.map(({ name, wiki, note, image }) => el('li', {},
-      ...(image ? [photo(image, 'thumb', {
-        alt: name,
-        srcset: `${photoUrl(image, 120)}, ${photoUrl(image, 250)} 2x`,
-      })] : []),
-      el('div', {},
-        wiki ? wikiLink(articleUrl(wiki), name) : name,
-        ...(note ? [el('small', {}, note)] : []))))),
+    el('ul', { className: 'sights' }, ...sights.map(renderSight)),
   ];
 }
 

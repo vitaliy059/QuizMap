@@ -1,13 +1,13 @@
 import { fetchJson } from './data.js';
 import { el } from './dom.js';
-import { photoPageUrl } from './links.js';
+import { commonsPageUrl } from './links.js';
 
 const KINDS = { flag: 'Флаг', arms: 'Герб' };
 
 /** @param {import('./data.js').Credit} credit */
 const renderCredit = ({ kind, file, author, license }) => el('p', {},
   `${KINDS[kind]}: `,
-  el('a', { href: photoPageUrl(file), target: '_blank', rel: 'noopener' }, file),
+  el('a', { href: commonsPageUrl(file), target: '_blank', rel: 'noopener' }, file),
   el('small', { className: 'author' }, author ?? ''),
   el('small', {}, license));
 

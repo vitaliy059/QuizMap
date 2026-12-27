@@ -11,7 +11,7 @@
  * @property {Stat} [population]
  * @property {Stat} [gdpPerCapita]
  * @property {string} [wikidata]
- * @property {{ name: string, wikidata?: string }} [anthem] wikidata only if there is a Russian article
+ * @property {{ name: string, wikidata?: string, audio?: Recording }} [anthem] wikidata only if there is a Russian article
  *
  * @typedef {object} City
  * @property {string} id
@@ -25,10 +25,12 @@
  * @property {string} [wikidata]
  * @property {string} [image] file name on Wikimedia Commons
  *
- * @typedef {{ country: Country, city?: City }} Place something with a card of its own
+ * @typedef {{ file: string, url: string, mp3?: string, duration: number }} Recording file is a name on Wikimedia Commons,
+ *   url and mp3 are direct addresses of the original and of its MP3 copy, duration is in seconds
+ * @typedef {{ country: Country, city?: City, sight?: Sight }} Place something with a card of its own
  * @typedef {{ text: string, topic?: string }} Fact
- * @typedef {{ name: string, wiki?: string, note?: string, image?: string }} Sight wiki is the title of the Russian article,
- *   image is a file name on Wikimedia Commons
+ * @typedef {{ id: string, name: string, wiki?: string, note?: string, description?: string, image?: string }} Sight
+ *   id begins with the id of the country, wiki is the title of the Russian article, image is a file name on Wikimedia Commons
  * @typedef {{ country?: Fact[], cities?: Record<string, Fact[]>, sights?: Sight[], citySights?: Record<string, Sight[]> }} Facts
  * @typedef {{ flag?: string, arms?: string }} Media
  * @typedef {{ id: string, kind: 'flag' | 'arms', file: string, url: string, license: string, author?: string }} Credit
@@ -42,8 +44,9 @@ export async function fetchJson(path) {
   return response.json();
 }
 
-/** Country ids have no hyphens, so the two kinds of anchors cannot clash. */
+/** Country ids have no hyphens, so the kinds of anchors cannot clash. */
 export const cityHash = (city) => `city-${city.id}`;
+export const sightHash = (sight) => `sight-${sight.id}`;
 
 /** @type {Record<string, string>} country id -> name of the regional file with its facts */
 let factPacks = {};
@@ -81,4 +84,25 @@ function loadPack(name) {
 export async function loadFacts(id) {
   const name = factPacks[id];
   return (name && (await loadPack(name))?.[id]) || null;
+}
+
+/**
+ * Sights live in the packs of facts, so unlike other places they are not known in advance.
+ * @param {string} hash
+ * @param {Map<string, Place>} places
+ * @returns {Promise<Place | undefined>}
+ */
+export async function findSight(hash, places) {
+  const [, countryId] = hash.match(/^sight-([^-]+)-/) ?? [];
+  const facts = countryId && await loadFacts(countryId);
+  if (!facts) return undefined;
+  const groups = [
+    [countryId, facts.sights ?? []],
+    ...Object.entries(facts.citySights ?? {}).map(([id, sights]) => [cityHash({ id }), sights]),
+  ];
+  for (const [owner, sights] of groups) {
+    const sight = sights.find((other) => sightHash(other) === hash);
+    if (sight) return { ...places.get(owner), sight };
+  }
+  return undefined;
 }

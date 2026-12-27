@@ -144,13 +144,16 @@ export function createMap(element, world, places, onSelect) {
     labelScale = k;
     const taken = [];
     const isFree = ([x0, y0, x1, y1]) => taken.every((box) => x1 < box[0] || x0 > box[2] || y1 < box[1] || y0 > box[3]);
-    for (const dot of d3.sort(dots, (dot) => dot.hash !== selected)) {
-      const shown = k >= CITY_SCALES[dot.city.rank] || dot.hash === selected;
+    // The cities of the selected country count as selected: a large one fits the screen only at
+    // a scale where the general rule would leave nothing but its capital.
+    const isSelected = ({ hash, city }) => hash === selected || city.country === selected;
+    for (const dot of d3.sort(dots, (dot) => !isSelected(dot))) {
+      const shown = k >= CITY_SCALES[dot.city.rank] || isSelected(dot);
       let labelled = false;
       if (shown) {
         const [x, y] = dot.center.map((value) => value * k);
         // What is selected keeps its name at any scale, or zooming out would leave a nameless ring.
-        const wanted = k >= DETAIL_SCALE || dot.hash === selected;
+        const wanted = k >= DETAIL_SCALE || isSelected(dot);
         const label = [x + LABEL_OFFSET, y - LABEL_HEIGHT / 2, x + LABEL_OFFSET + dot.labelWidth, y + LABEL_HEIGHT / 2];
         labelled = wanted && isFree(label);
         if (labelled) taken.push(label);

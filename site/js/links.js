@@ -15,4 +15,4 @@ export const linkedArticleUrl = (qid) => `https://www.wikidata.org/wiki/Special:
 export const photoUrl = (file, width) => `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${width}`;
 
 /** The page of a file, with its author and licence. */
-export const photoPageUrl = (file) => `https://commons.wikimedia.org/wiki/File:${wikiTitle(file)}`;
+export const commonsPageUrl = (file) => `https://commons.wikimedia.org/wiki/File:${wikiTitle(file)}`;

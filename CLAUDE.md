@@ -55,7 +55,7 @@
 site/                 # публикуется как артефакт как есть
   index.html
   css/style.css
-  js/                 # main (связка, якорь), data (загрузка, типы), map, sheet (панель), card, search
+  js/                 # main (связка, якорь), data, map, sheet (панель), card, search, player (гимн), links (внешние адреса), dom, credits
   data/               # world.topo.json, countries.json, cities.json, media.json — сгенерировано
   data/facts/         # сгенерировано: десять пачек фактов по регионам и index.json
   media/              # flags/, arms/ — скачано скриптом
