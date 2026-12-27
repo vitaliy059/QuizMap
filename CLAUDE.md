@@ -57,13 +57,13 @@ site/                 # публикуется как артефакт как е
   css/style.css
   js/                 # main (связка, якорь), data, map, sheet (панель), card, search, player (гимн), links (внешние адреса), dom, credits
   data/               # world.topo.json, countries.json, cities.json, media.json — сгенерировано
-  data/facts/         # сгенерировано: десять пачек фактов по регионам и index.json
+  data/facts/         # сгенерировано: одиннадцать пачек фактов по регионам и index.json
   media/              # flags/, arms/ — скачано скриптом
 content/cities.csv    # отобранный руками список городов
 content/facts/<id>.json # факты и достопримечательности — написаны руками, по файлу на страну
 content/media_sources.json # откуда каждый флаг и герб, лицензия и автор
 content/sight_images.json  # сгенерировано: статья достопримечательности → имя файла фото на Commons
-tools/                # uv-проект: build_geo, build_countries, build_cities, build_media, build_images, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json
+tools/                # uv-проект: build_geo, build_countries, build_cities, build_media, build_images, fetch_sight_intros, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json
 _docs/Plan.md         # план, форматы данных, разделение файлов между агентами
 _docs/Interface.md    # решения по интерфейсу
 _docs/Facts.md        # правила написания и проверки фактов
@@ -78,6 +78,8 @@ _docs/Facts.md        # правила написания и проверки ф
 - Флаги и гербы: `uv run --directory tools build_media.py` (первый прогон — около получаса из-за лимитов Commons, из кэша — секунды). Ручные поправки — `OVERRIDES` в скрипте.
 - Фото достопримечательностей: `uv run --directory tools build_images.py` (с сетью, несколько минут) — после добавления достопримечательностей, перед `build_facts.py`. Источников два: главное изображение статьи в русской Википедии, а где оно не годится — P18 из Wikidata. Ручные решения по отдельным фото — списки `KEEP` и `DROP` в скрипте, по именам файлов. Фото города правится полем `image` в `city_overrides.json` (`null` убирает фото).
 - Гимн правится в `overrides.json`, объектом целиком. Название гимна берётся из карточки его статьи в русской Википедии, поправки — в `overrides.json`. Чтобы обновить гимны, удалить из кэша `wikidata_anthems.json` и `wikidata_anthem_articles_*`; фото городов — `cities_images_*`.
+- Вступления статей о достопримечательностях (материал для описаний): `uv run --directory tools fetch_sight_intros.py` → `tools/_cache/sight_intros.json`; первый прогон — больше получаса из-за лимитов Википедии. Текст с пометкой `[начало статьи]` — не вступление, а начало основного текста, может обрываться.
+- Записи гимнов берутся из Wikidata (P51), кэш — `anthem_audio_*`. В `overrides.json` запись задаётся полем `audio` внутри полного объекта `anthem`; `null` убирает запись.
 - Факты: после любой правки в `content/facts/` — `uv run --directory tools build_facts.py`, затем `check_data.py` (он ловит устаревшие пачки).
 - Ссылки в фактах: `uv run --directory tools check_fact_links.py` — с сетью, вручную перед публикацией фактов: проверяет, что статьи из `[[…]]`, `source` и `wiki` существуют. Кэш — `tools/_cache/fact_links_*`.
 - Ответы источников кэшируются в `tools/_cache/`; чтобы обновить цифры, удалить оттуда `wikidata_*`, `worldbank_*` и `cities_*`.

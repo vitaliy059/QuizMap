@@ -28,6 +28,19 @@ ARTICLES_URL = (
     "&prop=revisions&rvprop=content&rvslots=main&titles="
 )
 ARTICLE_BATCH = 20  # whole articles: fifty at once would make an answer of several megabytes
+RECORDINGS_QUERY = """
+    SELECT ?item ?file ?rank WHERE {
+      VALUES ?item { %s }
+      ?item p:P51 ?s. ?s ps:P51 ?file; wikibase:rank ?rank.
+      FILTER(?rank != wikibase:DeprecatedRank)
+    }"""
+FILES_URL = (
+    "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&redirects=1"
+    "&prop=videoinfo&viprop=url|size|mime|derivatives&titles="
+)
+FILE_BATCH = 50  # API limit
+# Shorter is an excerpt, longer a whole concert.
+RECORDING_SECONDS = range(20, 601)
 # "National anthem of X" in its many wordings: says nothing that the country name does not.
 GENERIC_ANTHEM = re.compile(
     r"государственный гимн|национальн(ый гимн|ый марш|ая песня)|^гимн .*республик", re.IGNORECASE
@@ -134,6 +147,86 @@ def infobox_name(text: str) -> str | None:
     return None
 
 
+def ask_recordings(url: str) -> dict:
+    # Apart from wikidata_*: the anthem names were checked against those answers and must not be refetched with these.
+    cache_name = f"anthem_audio_{hashlib.sha1(url.encode()).hexdigest()[:12]}.json"
+    if not (CACHE / cache_name).exists():
+        time.sleep(1)
+    return json.loads(fetch(url, cache_name))
+
+
+def commons_audio(files: list[str]) -> dict[str, dict]:
+    """Addresses and length by Commons file name."""
+    result = {}
+    for batch in batched(files, FILE_BATCH):
+        query = ask_recordings(FILES_URL + urllib.parse.quote("|".join(f"File:{name}" for name in batch)))["query"]
+        moved = {r["from"]: r["to"] for key in ("normalized", "redirects") for r in query.get(key, [])}
+        pages = {page["title"]: page for page in query["pages"]}
+        for name in batch:
+            target = f"File:{name}"
+            while target in moved:
+                target = moved[target]
+            info = pages[target]["videoinfo"][0]
+            # The API appends tracking parameters.
+            url = info["url"].partition("?")[0]
+            audio = {"file": target.removeprefix("File:"), "url": url}
+            # iPhones have not always played Ogg, hence the converted copy.
+            copies = [d["src"].partition("?")[0] for d in info["derivatives"] if d.get("transcodekey") == "mp3"]
+            if info["mime"] == "audio/mpeg":
+                copies = [url]
+            if copies:
+                audio["mp3"] = copies[0]
+            result[name] = audio | {"duration": round(info["duration"])}
+    return result
+
+
+def anthem_recordings(qids: list[str]) -> dict[str, dict]:
+    """A recording by the anthem's Wikidata id, where there is a usable one."""
+    sparql = RECORDINGS_QUERY % " ".join(f"wd:{qid}" for qid in qids)
+    answer = ask_recordings("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(sparql))
+    rows: dict[str, list[dict]] = {}
+    for binding in answer["results"]["bindings"]:
+        row = {key: cell["value"] for key, cell in binding.items()}
+        row["file"] = urllib.parse.unquote(row["file"].rsplit("/", 1)[-1]).replace("_", " ")
+        rows.setdefault(row["item"].rsplit("/", 1)[-1], []).append(row)
+    chosen = {}
+    for qid, options in rows.items():
+        # Instrumental first, then the alphabet, because the query keeps no order.
+        names = sorted({r["file"] for r in best_ranked(options)}, key=lambda n: ("instrumental" not in n.lower(), n))
+        chosen[qid] = names[0]
+        if len(names) > 1:
+            print(f"{qid}: recording {names[0]}, not {', '.join(names[1:])}")
+    audio = commons_audio(sorted(set(chosen.values())))
+    result = {}
+    for qid, name in sorted(chosen.items()):
+        if audio[name]["duration"] in RECORDING_SECONDS:
+            result[qid] = audio[name]
+        else:
+            print(f"{qid}: rejected recording {name}, {audio[name]['duration']} s")
+    return result
+
+
+def add_recordings(countries: list[dict], anthem_rows: dict[str, list[dict]]) -> None:
+    items = {}
+    for country in countries:
+        if anthem := country.get("anthem"):
+            # Without an article the id is not in the data; among several items it is unclear which one was meant.
+            options = {row["anthem"] for row in best_ranked(anthem_rows.get(country["wikidata"], []))}
+            if qid := anthem.get("wikidata") or (options.pop() if len(options) == 1 else None):
+                items[country["id"]] = qid
+    recordings = anthem_recordings(sorted(set(items.values())))
+    missing = []
+    for country in countries:
+        if anthem := country.get("anthem"):
+            # The override wins here too; null means that the recording in Wikidata is a wrong one.
+            audio = anthem.pop("audio") if "audio" in anthem else recordings.get(items.get(country["id"]))
+            if audio:
+                anthem["audio"] = audio
+            else:
+                missing.append(country["id"])
+    print(f"anthems without a recording ({len(missing)}): {' '.join(missing)}")
+
+
 def best_ranked(rows: list[dict]) -> list[dict]:
     preferred = [row for row in rows if row["rank"].endswith("PreferredRank")]
     return preferred or rows
@@ -214,6 +307,8 @@ def main() -> None:
         # A null override removes a field the sources get wrong.
         country |= {k: v for k, v in overrides.get(id_, {}).items() if not k.startswith("_")}
         countries.append({k: v for k, v in country.items() if v is not None})
+
+    add_recordings(countries, wikidata["anthems"])
 
     # "updated" is the age of the downloads, so a re-run from cache gives the same file.
     updated = date.fromtimestamp((CACHE / "wikidata_population.json").stat().st_mtime).isoformat()

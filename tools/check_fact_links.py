@@ -31,6 +31,15 @@ def normalize(title: str) -> str:
 def collect() -> dict[str, dict[str, list[str]]]:
     """Places where each article is mentioned: language -> title -> places."""
     places = {"ru": defaultdict(list), "en": defaultdict(list)}
+
+    def add(place: str, text: str, source: str) -> None:
+        for term in TERM.finditer(text):
+            places["ru"][normalize(term[1])].append(f"{place}: term")
+        if match := SOURCE.fullmatch(source):
+            # Cut the section before decoding: an encoded # is a part of the title.
+            title = unquote(match[2].partition("#")[0])
+            places[match[1]][normalize(title)].append(f"{place}: source")
+
     for path in sorted(SOURCES.glob("*.json")):
         try:
             content = json.loads(path.read_text(encoding="utf-8"))
@@ -38,19 +47,15 @@ def collect() -> dict[str, dict[str, list[str]]]:
             sights |= {f"citySights.{city}": entries for city, entries in content.get("citySights", {}).items()}
             for label, entries in sights.items():
                 for number, sight in enumerate(entries, 1):
+                    place = f"facts/{path.name}: {label} #{number}"
                     if "wiki" in sight:
-                        places["ru"][normalize(sight["wiki"])].append(f"facts/{path.name}: {label} #{number}: wiki")
+                        places["ru"][normalize(sight["wiki"])].append(f"{place}: wiki")
+                    add(place, sight.get("description", ""), sight.get("source", ""))
             facts = {"country": content.get("country", [])}
             facts |= {f"cities.{city}": entries for city, entries in content.get("cities", {}).items()}
             for label, entries in facts.items():
                 for number, fact in enumerate(entries, 1):
-                    place = f"facts/{path.name}: {label} #{number}"
-                    for term in TERM.finditer(fact["text"]):
-                        places["ru"][normalize(term[1])].append(f"{place}: term")
-                    if source := SOURCE.fullmatch(fact["source"]):
-                        # Cut the section before decoding: an encoded # is a part of the title.
-                        title = unquote(source[2].partition("#")[0])
-                        places[source[1]][normalize(title)].append(f"{place}: source")
+                    add(f"facts/{path.name}: {label} #{number}", fact["text"], fact["source"])
         except (ValueError, KeyError, TypeError, AttributeError) as error:
             print(f"facts/{path.name}: malformed, checked partially, see check_data.py ({error!r})")
     return places
@@ -71,10 +76,10 @@ def read_answer(text: str, titles: Iterable[str]) -> dict[str, bool]:
     return answer
 
 
-def batches(titles: Iterable[str]) -> Iterator[list[str]]:
+def batches(titles: Iterable[str], size: int = BATCH) -> Iterator[list[str]]:
     batch = []
     for title in titles:
-        if batch and (len(batch) == BATCH or len(quote("|".join([*batch, title]))) > MAX_QUERY):
+        if batch and (len(batch) == size or len(quote("|".join([*batch, title]))) > MAX_QUERY):
             yield batch
             batch = []
         batch.append(title)

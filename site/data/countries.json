@@ -12,7 +12,13 @@
    },
    "anthem": {
     "name": "Карл Великий",
-    "wikidata": "Q199506"
+    "wikidata": "Q199506",
+    "audio": {
+     "file": "El Gran Carlemany.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/El_Gran_Carlemany.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5b/El_Gran_Carlemany.ogg/El_Gran_Carlemany.ogg.mp3",
+     "duration": 66
+    }
    },
    "population": {
     "value": 82904,
@@ -35,7 +41,13 @@
    },
    "anthem": {
     "name": "Процветай, моя страна",
-    "wikidata": "Q423807"
+    "wikidata": "Q423807",
+    "audio": {
+     "file": "UAE national anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/UAE_national_anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/92/UAE_national_anthem.ogg/UAE_national_anthem.ogg.mp3",
+     "duration": 48
+    }
    },
    "population": {
     "value": 11513149,
@@ -81,7 +93,13 @@
    },
    "anthem": {
     "name": "Прекрасная Антигуа, мы славим тебя",
-    "wikidata": "Q322631"
+    "wikidata": "Q322631",
+    "audio": {
+     "file": "Antigua and Barbuda National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Antigua_and_Barbuda_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/Antigua_and_Barbuda_National_Anthem.ogg/Antigua_and_Barbuda_National_Anthem.ogg.mp3",
+     "duration": 61
+    }
    },
    "population": {
     "value": 94209,
@@ -124,7 +142,13 @@
    },
    "anthem": {
     "name": "Гимн флагу",
-    "wikidata": "Q168731"
+    "wikidata": "Q168731",
+    "audio": {
+     "file": "Hymni i Flamurit instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hymni_i_Flamurit_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/Hymni_i_Flamurit_instrumental.ogg/Hymni_i_Flamurit_instrumental.ogg.mp3",
+     "duration": 66
+    }
    },
    "population": {
     "value": 2349622,
@@ -147,7 +171,13 @@
    },
    "anthem": {
     "name": "Наша Родина",
-    "wikidata": "Q164259"
+    "wikidata": "Q164259",
+    "audio": {
+     "file": "Mer Hayrenik instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Mer_Hayrenik_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c7/Mer_Hayrenik_instrumental.ogg/Mer_Hayrenik_instrumental.ogg.mp3",
+     "duration": 28
+    }
    },
    "population": {
     "value": 3086600,
@@ -170,7 +200,13 @@
    },
    "anthem": {
     "name": "Вперёд, Ангола!",
-    "wikidata": "Q227866"
+    "wikidata": "Q227866",
+    "audio": {
+     "file": "Angolan-National-Anthem- US-Navy-Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Angolan-National-Anthem-_US-Navy-Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dd/Angolan-National-Anthem-_US-Navy-Band.ogg/Angolan-National-Anthem-_US-Navy-Band.ogg.mp3",
+     "duration": 82
+    }
    },
    "population": {
     "value": 39040039,
@@ -193,7 +229,13 @@
    },
    "anthem": {
     "name": "Гимн Аргентины",
-    "wikidata": "Q172495"
+    "wikidata": "Q172495",
+    "audio": {
+     "file": "Himno Nacional Argentino instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Himno_Nacional_Argentino_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cd/Himno_Nacional_Argentino_instrumental.ogg/Himno_Nacional_Argentino_instrumental.ogg.mp3",
+     "duration": 213
+    }
    },
    "population": {
     "value": 45851378,
@@ -240,7 +282,13 @@
    },
    "anthem": {
     "name": "Край гор и вод, страна потоков",
-    "wikidata": "Q126658"
+    "wikidata": "Q126658",
+    "audio": {
+     "file": "Land der Berge Land am Strome instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Land_der_Berge_Land_am_Strome_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/Land_der_Berge_Land_am_Strome_instrumental.ogg/Land_der_Berge_Land_am_Strome_instrumental.ogg.mp3",
+     "duration": 89
+    }
    },
    "population": {
     "value": 9206585,
@@ -270,7 +318,13 @@
    },
    "anthem": {
     "name": "Развивайся, прекрасная Австралия",
-    "wikidata": "Q170601"
+    "wikidata": "Q170601",
+    "audio": {
+     "file": "Advance Australia Fair (1927).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Advance_Australia_Fair_%281927%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/Advance_Australia_Fair_%281927%29.ogg/Advance_Australia_Fair_%281927%29.ogg.mp3",
+     "duration": 194
+    }
    },
    "population": {
     "value": 27611026,
@@ -294,7 +348,13 @@
    },
    "anthem": {
     "name": "Аруба, прекрасная страна",
-    "wikidata": "Q716364"
+    "wikidata": "Q716364",
+    "audio": {
+     "file": "Aruba Dushi Tera instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Aruba_Dushi_Tera_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/92/Aruba_Dushi_Tera_instrumental.ogg/Aruba_Dushi_Tera_instrumental.ogg.mp3",
+     "duration": 127
+    }
    },
    "population": {
     "value": 109545,
@@ -337,7 +397,13 @@
    },
    "anthem": {
     "name": "Марш Азербайджана",
-    "wikidata": "Q483968"
+    "wikidata": "Q483968",
+    "audio": {
+     "file": "Azerbaijan national anthem (vocal version).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Azerbaijan_national_anthem_%28vocal_version%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/31/Azerbaijan_national_anthem_%28vocal_version%29.ogg/Azerbaijan_national_anthem_%28vocal_version%29.ogg.mp3",
+     "duration": 133
+    }
    },
    "population": {
     "value": 10243620,
@@ -383,7 +449,13 @@
    },
    "anthem": {
     "name": "В достатке и во время нужды",
-    "wikidata": "Q505717"
+    "wikidata": "Q505717",
+    "audio": {
+     "file": "United States Navy Band - In Plenty and In Time of Need.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/United_States_Navy_Band_-_In_Plenty_and_In_Time_of_Need.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/95/United_States_Navy_Band_-_In_Plenty_and_In_Time_of_Need.ogg/United_States_Navy_Band_-_In_Plenty_and_In_Time_of_Need.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 282623,
@@ -406,7 +478,13 @@
    },
    "anthem": {
     "name": "Моя золотая Бенгалия",
-    "wikidata": "Q199739"
+    "wikidata": "Q199739",
+    "audio": {
+     "file": "Amar Sonar Bangla - official vocal music of the National anthem of Bangladesh.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Amar_Sonar_Bangla_-_official_vocal_music_of_the_National_anthem_of_Bangladesh.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bc/Amar_Sonar_Bangla_-_official_vocal_music_of_the_National_anthem_of_Bangladesh.ogg/Amar_Sonar_Bangla_-_official_vocal_music_of_the_National_anthem_of_Bangladesh.ogg.mp3",
+     "duration": 175
+    }
    },
    "population": {
     "value": 175686899,
@@ -429,7 +507,13 @@
    },
    "anthem": {
     "name": "Брабансонна",
-    "wikidata": "Q161539"
+    "wikidata": "Q161539",
+    "audio": {
+     "file": "La Brabançonne.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/La_Braban%C3%A7onne.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/84/La_Braban%C3%A7onne.ogg/La_Braban%C3%A7onne.ogg.mp3",
+     "duration": 59
+    }
    },
    "population": {
     "value": 11919402,
@@ -475,7 +559,13 @@
    },
    "anthem": {
     "name": "Милая Родина",
-    "wikidata": "Q182115"
+    "wikidata": "Q182115",
+    "audio": {
+     "file": "Mila Rodino.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Mila_Rodino.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9c/Mila_Rodino.ogg/Mila_Rodino.ogg.mp3",
+     "duration": 87
+    }
    },
    "population": {
     "value": 6430284,
@@ -498,7 +588,13 @@
    },
    "anthem": {
     "name": "Наш Бахрейн",
-    "wikidata": "Q234655"
+    "wikidata": "Q234655",
+    "audio": {
+     "file": "Bahrainona (vocal).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Bahrainona_%28vocal%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/Bahrainona_%28vocal%29.ogg/Bahrainona_%28vocal%29.ogg.mp3",
+     "duration": 49
+    }
    },
    "population": {
     "value": 1603260,
@@ -521,7 +617,13 @@
    },
    "anthem": {
     "name": "Любимое Бурунди",
-    "wikidata": "Q326886"
+    "wikidata": "Q326886",
+    "audio": {
+     "file": "Burundi Bwacu instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Burundi_Bwacu_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/Burundi_Bwacu_instrumental.ogg/Burundi_Bwacu_instrumental.ogg.mp3",
+     "duration": 110
+    }
    },
    "population": {
     "value": 14390003,
@@ -544,7 +646,13 @@
    },
    "anthem": {
     "name": "Восход нового дня",
-    "wikidata": "Q273110"
+    "wikidata": "Q273110",
+    "audio": {
+     "file": "L'Aube Nouvelle.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/L%27Aube_Nouvelle.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/L%27Aube_Nouvelle.ogg/L%27Aube_Nouvelle.ogg.mp3",
+     "duration": 68
+    }
    },
    "population": {
     "value": 14814460,
@@ -568,7 +676,13 @@
    },
    "anthem": {
     "name": "Марсельеза",
-    "wikidata": "Q41180"
+    "wikidata": "Q41180",
+    "audio": {
+     "file": "La Marseillaise.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/La_Marseillaise.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/30/La_Marseillaise.ogg/La_Marseillaise.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 10124,
@@ -611,7 +725,13 @@
    },
    "anthem": {
     "name": "Аллах, храни султана",
-    "wikidata": "Q491552"
+    "wikidata": "Q491552",
+    "audio": {
+     "file": "United States Navy Band - Allah Peliharakan Sultan.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/United_States_Navy_Band_-_Allah_Peliharakan_Sultan.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b2/United_States_Navy_Band_-_Allah_Peliharakan_Sultan.oga/United_States_Navy_Band_-_Allah_Peliharakan_Sultan.oga.mp3",
+     "duration": 65
+    }
    },
    "population": {
     "value": 466330,
@@ -634,7 +754,13 @@
    },
    "anthem": {
     "name": "Гимн Боливии",
-    "wikidata": "Q690016"
+    "wikidata": "Q690016",
+    "audio": {
+     "file": "Himno Nacional de Bolivia instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Himno_Nacional_de_Bolivia_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/Himno_Nacional_de_Bolivia_instrumental.ogg/Himno_Nacional_de_Bolivia_instrumental.ogg.mp3",
+     "duration": 101
+    }
    },
    "population": {
     "value": 12581843,
@@ -657,7 +783,13 @@
    },
    "anthem": {
     "name": "Гимн Бразилии",
-    "wikidata": "Q134654"
+    "wikidata": "Q134654",
+    "audio": {
+     "file": "Hino-Nacional-Brasil-instrumental-mec.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hino-Nacional-Brasil-instrumental-mec.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0d/Hino-Nacional-Brasil-instrumental-mec.ogg/Hino-Nacional-Brasil-instrumental-mec.ogg.mp3",
+     "duration": 201
+    }
    },
    "population": {
     "value": 212812405,
@@ -680,7 +812,13 @@
    },
    "anthem": {
     "name": "Вперёд, Багамы!",
-    "wikidata": "Q273204"
+    "wikidata": "Q273204",
+    "audio": {
+     "file": "National anthem of the Bahamas.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/National_anthem_of_the_Bahamas.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/62/National_anthem_of_the_Bahamas.oga/National_anthem_of_the_Bahamas.oga.mp3",
+     "duration": 75
+    }
    },
    "population": {
     "value": 403033,
@@ -726,7 +864,13 @@
    },
    "anthem": {
     "name": "Счастлива будь, славная земля",
-    "wikidata": "Q221708"
+    "wikidata": "Q221708",
+    "audio": {
+     "file": "United States Navy Band - Fatshe leno la rona.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/United_States_Navy_Band_-_Fatshe_leno_la_rona.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/United_States_Navy_Band_-_Fatshe_leno_la_rona.ogg/United_States_Navy_Band_-_Fatshe_leno_la_rona.ogg.mp3",
+     "duration": 57
+    }
    },
    "population": {
     "value": 2562122,
@@ -749,7 +893,13 @@
    },
    "anthem": {
     "name": "Мы, белорусы",
-    "wikidata": "Q166350"
+    "wikidata": "Q166350",
+    "audio": {
+     "file": "My Belarusy.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/My_Belarusy.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/46/My_Belarusy.ogg/My_Belarusy.ogg.mp3",
+     "duration": 116
+    }
    },
    "population": {
     "value": 9082690,
@@ -772,7 +922,13 @@
    },
    "anthem": {
     "name": "Земля свободных",
-    "wikidata": "Q336345"
+    "wikidata": "Q336345",
+    "audio": {
+     "file": "Land of the Free instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Land_of_the_Free_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/00/Land_of_the_Free_instrumental.ogg/Land_of_the_Free_instrumental.ogg.mp3",
+     "duration": 162
+    }
    },
    "population": {
     "value": 422924,
@@ -795,7 +951,13 @@
    },
    "anthem": {
     "name": "О, Канада",
-    "wikidata": "Q93359"
+    "wikidata": "Q93359",
+    "audio": {
+     "file": "United States Navy Band - O Canada.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/United_States_Navy_Band_-_O_Canada.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b4/United_States_Navy_Band_-_O_Canada.ogg/United_States_Navy_Band_-_O_Canada.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 41651653,
@@ -841,7 +1003,13 @@
    },
    "anthem": {
     "name": "Возрождение",
-    "wikidata": "Q467988"
+    "wikidata": "Q467988",
+    "audio": {
+     "file": "La Renaissance (1960s recording).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/La_Renaissance_%281960s_recording%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/af/La_Renaissance_%281960s_recording%29.ogg/La_Renaissance_%281960s_recording%29.ogg.mp3",
+     "duration": 69
+    }
    },
    "population": {
     "value": 5513282,
@@ -863,7 +1031,13 @@
     "code": "XAF"
    },
    "anthem": {
-    "name": "Конголезка"
+    "name": "Конголезка",
+    "audio": {
+     "file": "National anthem of the Republic of the Congo.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/National_anthem_of_the_Republic_of_the_Congo.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dc/National_anthem_of_the_Republic_of_the_Congo.oga/National_anthem_of_the_Republic_of_the_Congo.oga.mp3",
+     "duration": 75
+    }
    },
    "population": {
     "value": 6484437,
@@ -886,7 +1060,13 @@
    },
    "anthem": {
     "name": "Швейцарский псалом",
-    "wikidata": "Q182536"
+    "wikidata": "Q182536",
+    "audio": {
+     "file": "Swiss Psalm.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Swiss_Psalm.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/00/Swiss_Psalm.ogg/Swiss_Psalm.ogg.mp3",
+     "duration": 84
+    }
    },
    "population": {
     "value": 9087659,
@@ -932,7 +1112,13 @@
    },
    "anthem": {
     "name": "Бог — это Истина",
-    "wikidata": "Q1147730"
+    "wikidata": "Q1147730",
+    "audio": {
+     "file": "National Anthem of the Cook Islands.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/National_Anthem_of_the_Cook_Islands.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/National_Anthem_of_the_Cook_Islands.ogg/National_Anthem_of_the_Cook_Islands.ogg.mp3",
+     "duration": 65
+    }
    },
    "population": {
     "value": 14222,
@@ -951,7 +1137,13 @@
    },
    "anthem": {
     "name": "Гимн Чили",
-    "wikidata": "Q484161"
+    "wikidata": "Q484161",
+    "audio": {
+     "file": "Gob 2022-2026 Material audiovisual Himno Nacional Cantado.mp3",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gob_2022-2026_Material_audiovisual_Himno_Nacional_Cantado.mp3",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gob_2022-2026_Material_audiovisual_Himno_Nacional_Cantado.mp3",
+     "duration": 131
+    }
    },
    "population": {
     "value": 19859921,
@@ -1020,7 +1212,13 @@
    },
    "anthem": {
     "name": "Гимн Колумбии",
-    "wikidata": "Q233391"
+    "wikidata": "Q233391",
+    "audio": {
+     "file": "United States Navy Band - ¡Oh, gloria inmarcesible!.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/United_States_Navy_Band_-_%C2%A1Oh%2C_gloria_inmarcesible%21.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/United_States_Navy_Band_-_%C2%A1Oh%2C_gloria_inmarcesible%21.ogg/United_States_Navy_Band_-_%C2%A1Oh%2C_gloria_inmarcesible%21.ogg.mp3",
+     "duration": 161
+    }
    },
    "population": {
     "value": 53425635,
@@ -1043,7 +1241,13 @@
    },
    "anthem": {
     "name": "Гимн Коста-Рики",
-    "wikidata": "Q471849"
+    "wikidata": "Q471849",
+    "audio": {
+     "file": "Costa Rica National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Costa_Rica_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/79/Costa_Rica_National_Anthem.ogg/Costa_Rica_National_Anthem.ogg.mp3",
+     "duration": 110
+    }
    },
    "population": {
     "value": 5152950,
@@ -1066,7 +1270,13 @@
    },
    "anthem": {
     "name": "Гимн Баямо",
-    "wikidata": "Q237591"
+    "wikidata": "Q237591",
+    "audio": {
+     "file": "La Bayamesa (1945).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/La_Bayamesa_%281945%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/La_Bayamesa_%281945%29.ogg/La_Bayamesa_%281945%29.ogg.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 10937203,
@@ -1089,7 +1299,13 @@
    },
    "anthem": {
     "name": "Песнь свободы",
-    "wikidata": "Q110159"
+    "wikidata": "Q110159",
+    "audio": {
+     "file": "Cântico da Liberdade (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/C%C3%A2ntico_da_Liberdade_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b6/C%C3%A2ntico_da_Liberdade_%28instrumental%29.ogg/C%C3%A2ntico_da_Liberdade_%28instrumental%29.ogg.mp3",
+     "duration": 71
+    }
    },
    "population": {
     "value": 527326,
@@ -1112,7 +1328,13 @@
     "code": "XCG"
    },
    "anthem": {
-    "name": "Гимн Кюрасао"
+    "name": "Гимн Кюрасао",
+    "audio": {
+     "file": "Curacaoanthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Curacaoanthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/Curacaoanthem.ogg/Curacaoanthem.ogg.mp3",
+     "duration": 94
+    }
    },
    "population": {
     "value": 157060,
@@ -1135,7 +1357,13 @@
    },
    "anthem": {
     "name": "Гимн свободе",
-    "wikidata": "Q176665"
+    "wikidata": "Q176665",
+    "audio": {
+     "file": "Hymn to liberty instrumental.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Hymn_to_liberty_instrumental.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/Hymn_to_liberty_instrumental.oga/Hymn_to_liberty_instrumental.oga.mp3",
+     "duration": 45
+    }
    },
    "population": {
     "value": 1370754,
@@ -1158,7 +1386,13 @@
    },
    "anthem": {
     "name": "Марш независимости",
-    "wikidata": "Q344452"
+    "wikidata": "Q344452",
+    "audio": {
+     "file": "Istiklâl Marsi instrumetal.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Istikl%C3%A2l_Marsi_instrumetal.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/99/Istikl%C3%A2l_Marsi_instrumetal.ogg/Istikl%C3%A2l_Marsi_instrumetal.ogg.mp3",
+     "duration": 76
+    }
    },
    "population": {
     "value": 489308,
@@ -1177,7 +1411,13 @@
    },
    "anthem": {
     "name": "Где дом мой?",
-    "wikidata": "Q483590"
+    "wikidata": "Q483590",
+    "audio": {
+     "file": "Kde domov muj.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Kde_domov_muj.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/de/Kde_domov_muj.ogg/Kde_domov_muj.ogg.mp3",
+     "duration": 66
+    }
    },
    "population": {
     "value": 10912670,
@@ -1200,7 +1440,13 @@
    },
    "anthem": {
     "name": "Песнь немцев",
-    "wikidata": "Q4122341"
+    "wikidata": "Q4122341",
+    "audio": {
+     "file": "National anthem of Germany - U.S. Army 1st Armored Division Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/National_anthem_of_Germany_-_U.S._Army_1st_Armored_Division_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/National_anthem_of_Germany_-_U.S._Army_1st_Armored_Division_Band.ogg/National_anthem_of_Germany_-_U.S._Army_1st_Armored_Division_Band.ogg.mp3",
+     "duration": 80
+    }
    },
    "population": {
     "value": 83522129,
@@ -1223,7 +1469,13 @@
    },
    "anthem": {
     "name": "Гимн Джибути",
-    "wikidata": "Q503135"
+    "wikidata": "Q503135",
+    "audio": {
+     "file": "Djibouti anthem Somali lyrics.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Djibouti_anthem_Somali_lyrics.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/Djibouti_anthem_Somali_lyrics.ogg/Djibouti_anthem_Somali_lyrics.ogg.mp3",
+     "duration": 88
+    }
    },
    "population": {
     "value": 1184076,
@@ -1246,7 +1498,13 @@
    },
    "anthem": {
     "name": "Эта прекрасная земля",
-    "wikidata": "Q165747"
+    "wikidata": "Q165747",
+    "audio": {
+     "file": "Der er et yndigt land, Hans Ernst Krøyer, Erik Damskier, 2009-09-30.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Der_er_et_yndigt_land%2C_Hans_Ernst_Kr%C3%B8yer%2C_Erik_Damskier%2C_2009-09-30.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cd/Der_er_et_yndigt_land%2C_Hans_Ernst_Kr%C3%B8yer%2C_Erik_Damskier%2C_2009-09-30.ogg/Der_er_et_yndigt_land%2C_Hans_Ernst_Kr%C3%B8yer%2C_Erik_Damskier%2C_2009-09-30.ogg.mp3",
+     "duration": 56
+    }
    },
    "population": {
     "value": 6009169,
@@ -1269,7 +1527,13 @@
    },
    "anthem": {
     "name": "Остров красоты, остров блеска",
-    "wikidata": "Q684643"
+    "wikidata": "Q684643",
+    "audio": {
+     "file": "National Anthem of Dominica by US Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/National_Anthem_of_Dominica_by_US_Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9a/National_Anthem_of_Dominica_by_US_Navy_Band.ogg/National_Anthem_of_Dominica_by_US_Navy_Band.ogg.mp3",
+     "duration": 49
+    }
    },
    "population": {
     "value": 65871,
@@ -1292,7 +1556,13 @@
    },
    "anthem": {
     "name": "Отважные сыны Кискеи",
-    "wikidata": "Q866223"
+    "wikidata": "Q866223",
+    "audio": {
+     "file": "Dominican Republic National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Dominican_Republic_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bb/Dominican_Republic_National_Anthem.ogg/Dominican_Republic_National_Anthem.ogg.mp3",
+     "duration": 97
+    }
    },
    "population": {
     "value": 11520487,
@@ -1315,7 +1585,13 @@
    },
    "anthem": {
     "name": "Касаман",
-    "wikidata": "Q230228"
+    "wikidata": "Q230228",
+    "audio": {
+     "file": "Kassaman instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kassaman_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/48/Kassaman_instrumental.ogg/Kassaman_instrumental.ogg.mp3",
+     "duration": 73
+    }
    },
    "population": {
     "value": 47435312,
@@ -1338,7 +1614,13 @@
    },
    "anthem": {
     "name": "Приветствуем тебя, Родина!",
-    "wikidata": "Q623039"
+    "wikidata": "Q623039",
+    "audio": {
+     "file": "Anthem of Ecuador.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Anthem_of_Ecuador.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6e/Anthem_of_Ecuador.ogg/Anthem_of_Ecuador.ogg.mp3",
+     "duration": 199
+    }
    },
    "population": {
     "value": 18289896,
@@ -1361,7 +1643,13 @@
    },
    "anthem": {
     "name": "Отчизна, моё счастье и радость моя",
-    "wikidata": "Q166362"
+    "wikidata": "Q166362",
+    "audio": {
+     "file": "Mu isamaa, mu õnn ja rõõm (first vocal recording).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Mu_isamaa%2C_mu_%C3%B5nn_ja_r%C3%B5%C3%B5m_%28first_vocal_recording%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/98/Mu_isamaa%2C_mu_%C3%B5nn_ja_r%C3%B5%C3%B5m_%28first_vocal_recording%29.ogg/Mu_isamaa%2C_mu_%C3%B5nn_ja_r%C3%B5%C3%B5m_%28first_vocal_recording%29.ogg.mp3",
+     "duration": 107
+    }
    },
    "population": {
     "value": 1365370,
@@ -1384,7 +1672,13 @@
    },
    "anthem": {
     "name": "Родина, Родина, Родина",
-    "wikidata": "Q171602"
+    "wikidata": "Q171602",
+    "audio": {
+     "file": "Bilady, Bilady, Bilady.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bilady%2C_Bilady%2C_Bilady.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/Bilady%2C_Bilady%2C_Bilady.ogg/Bilady%2C_Bilady%2C_Bilady.ogg.mp3",
+     "duration": 86
+    }
    },
    "population": {
     "value": 118365995,
@@ -1421,7 +1715,13 @@
    },
    "anthem": {
     "name": "Эритрея, Эритрея, Эритрея",
-    "wikidata": "Q857605"
+    "wikidata": "Q857605",
+    "audio": {
+     "file": "National Anthem of Eritrea by US Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/National_Anthem_of_Eritrea_by_US_Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/National_Anthem_of_Eritrea_by_US_Navy_Band.ogg/National_Anthem_of_Eritrea_by_US_Navy_Band.ogg.mp3",
+     "duration": 119
+    }
    },
    "population": {
     "value": 3607003,
@@ -1467,7 +1767,13 @@
    },
    "anthem": {
     "name": "Вперёд, дорогая мать Эфиопия",
-    "wikidata": "Q373510"
+    "wikidata": "Q373510",
+    "audio": {
+     "file": "Wedefit Gesgeshi Widd Innat Ittyoppya.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Wedefit_Gesgeshi_Widd_Innat_Ittyoppya.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/83/Wedefit_Gesgeshi_Widd_Innat_Ittyoppya.ogg/Wedefit_Gesgeshi_Widd_Innat_Ittyoppya.ogg.mp3",
+     "duration": 84
+    }
    },
    "population": {
     "value": 135472051,
@@ -1490,7 +1796,13 @@
    },
    "anthem": {
     "name": "Наш край",
-    "wikidata": "Q162483"
+    "wikidata": "Q162483",
+    "audio": {
+     "file": "United States Navy Band - Maamme.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/United_States_Navy_Band_-_Maamme.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/United_States_Navy_Band_-_Maamme.ogg/United_States_Navy_Band_-_Maamme.ogg.mp3",
+     "duration": 46
+    }
    },
    "population": {
     "value": 5644426,
@@ -1513,7 +1825,13 @@
    },
    "anthem": {
     "name": "Боже, благослови Фиджи",
-    "wikidata": "Q211130"
+    "wikidata": "Q211130",
+    "audio": {
+     "file": "Fiji National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Fiji_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ca/Fiji_National_Anthem.ogg/Fiji_National_Anthem.ogg.mp3",
+     "duration": 86
+    }
    },
    "population": {
     "value": 933154,
@@ -1556,7 +1874,13 @@
    },
    "anthem": {
     "name": "Патриоты Микронезии",
-    "wikidata": "Q570327"
+    "wikidata": "Q570327",
+    "audio": {
+     "file": "Micronesia National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Micronesia_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6e/Micronesia_National_Anthem.ogg/Micronesia_National_Anthem.ogg.mp3",
+     "duration": 36
+    }
    },
    "population": {
     "value": 113683,
@@ -1580,7 +1904,13 @@
    },
    "anthem": {
     "name": "Ты, прекрасная моя земля",
-    "wikidata": "Q212973"
+    "wikidata": "Q212973",
+    "audio": {
+     "file": "Tú alfagra land mítt.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/T%C3%BA_alfagra_land_m%C3%ADtt.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b1/T%C3%BA_alfagra_land_m%C3%ADtt.ogg/T%C3%BA_alfagra_land_m%C3%ADtt.ogg.mp3",
+     "duration": 70
+    }
    },
    "population": {
     "value": 54862,
@@ -1603,7 +1933,13 @@
    },
    "anthem": {
     "name": "Марсельеза",
-    "wikidata": "Q41180"
+    "wikidata": "Q41180",
+    "audio": {
+     "file": "La Marseillaise.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/La_Marseillaise.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/30/La_Marseillaise.ogg/La_Marseillaise.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 68997455,
@@ -1626,7 +1962,13 @@
    },
    "anthem": {
     "name": "Согласие",
-    "wikidata": "Q242723"
+    "wikidata": "Q242723",
+    "audio": {
+     "file": "La Concorde.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/La_Concorde.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/La_Concorde.ogg/La_Concorde.ogg.mp3",
+     "duration": 105
+    }
    },
    "population": {
     "value": 2593130,
@@ -1672,7 +2014,13 @@
    },
    "anthem": {
     "name": "Привет, Гренада",
-    "wikidata": "Q752655"
+    "wikidata": "Q752655",
+    "audio": {
+     "file": "HailGrenada.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/HailGrenada.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/76/HailGrenada.ogg/HailGrenada.ogg.mp3",
+     "duration": 77
+    }
    },
    "population": {
     "value": 117303,
@@ -1695,7 +2043,13 @@
    },
    "anthem": {
     "name": "Тависуплеба",
-    "wikidata": "Q200079"
+    "wikidata": "Q200079",
+    "audio": {
+     "file": "Tavisupleba instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Tavisupleba_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e3/Tavisupleba_instrumental.ogg/Tavisupleba_instrumental.ogg.mp3",
+     "duration": 81
+    }
    },
    "population": {
     "value": 3935766,
@@ -1738,7 +2092,13 @@
    },
    "anthem": {
     "name": "Боже, сохрани нашу Родину Гану",
-    "wikidata": "Q273260"
+    "wikidata": "Q273260",
+    "audio": {
+     "file": "National Anthem of Ghana.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/National_Anthem_of_Ghana.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/National_Anthem_of_Ghana.ogg/National_Anthem_of_Ghana.ogg.mp3",
+     "duration": 57
+    }
    },
    "population": {
     "value": 35064272,
@@ -1808,7 +2168,13 @@
    },
    "anthem": {
     "name": "Свобода",
-    "wikidata": "Q747890"
+    "wikidata": "Q747890",
+    "audio": {
+     "file": "Liberté.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Libert%C3%A9.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/Libert%C3%A9.oga/Libert%C3%A9.oga.mp3",
+     "duration": 72
+    }
    },
    "population": {
     "value": 15099727,
@@ -1831,7 +2197,13 @@
    },
    "anthem": {
     "name": "Идёмте по пути нашего великого счастья",
-    "wikidata": "Q837310"
+    "wikidata": "Q837310",
+    "audio": {
+     "file": "Equatorial Guinea's national anthem, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Equatorial_Guinea%27s_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2c/Equatorial_Guinea%27s_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga/Equatorial_Guinea%27s_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 114
+    }
    },
    "population": {
     "value": 1938431,
@@ -1854,7 +2226,13 @@
    },
    "anthem": {
     "name": "Гимн свободе",
-    "wikidata": "Q176665"
+    "wikidata": "Q176665",
+    "audio": {
+     "file": "Hymn to liberty instrumental.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Hymn_to_liberty_instrumental.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/Hymn_to_liberty_instrumental.oga/Hymn_to_liberty_instrumental.oga.mp3",
+     "duration": 45
+    }
    },
    "population": {
     "value": 10369461,
@@ -1897,7 +2275,13 @@
    },
    "anthem": {
     "name": "Гимн Гватемалы",
-    "wikidata": "Q266593"
+    "wikidata": "Q266593",
+    "audio": {
+     "file": "National anthem of Guatemala, by the U.S. Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/National_anthem_of_Guatemala%2C_by_the_U.S._Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/National_anthem_of_Guatemala%2C_by_the_U.S._Navy_Band.oga/National_anthem_of_Guatemala%2C_by_the_U.S._Navy_Band.oga.mp3",
+     "duration": 98
+    }
    },
    "population": {
     "value": 18687881,
@@ -1967,7 +2351,13 @@
    },
    "anthem": {
     "name": "Милая земля Гайаны, её рек и равнин",
-    "wikidata": "Q858680"
+    "wikidata": "Q858680",
+    "audio": {
+     "file": "National Anthem of Guyana.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/National_Anthem_of_Guyana.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/85/National_Anthem_of_Guyana.ogg/National_Anthem_of_Guyana.ogg.mp3",
+     "duration": 53
+    }
    },
    "population": {
     "value": 835986,
@@ -2020,7 +2410,13 @@
    },
    "anthem": {
     "name": "Гимн Гондураса",
-    "wikidata": "Q842503"
+    "wikidata": "Q842503",
+    "audio": {
+     "file": "Honduras National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Honduras_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b3/Honduras_National_Anthem.ogg/Honduras_National_Anthem.ogg.mp3",
+     "duration": 167
+    }
    },
    "population": {
     "value": 11005850,
@@ -2043,7 +2439,13 @@
    },
    "anthem": {
     "name": "Наша прекрасная родина",
-    "wikidata": "Q146502"
+    "wikidata": "Q146502",
+    "audio": {
+     "file": "Lijepa nasa domovino instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Lijepa_nasa_domovino_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/Lijepa_nasa_domovino_instrumental.ogg/Lijepa_nasa_domovino_instrumental.ogg.mp3",
+     "duration": 59
+    }
    },
    "population": {
     "value": 3874993,
@@ -2066,7 +2468,13 @@
    },
    "anthem": {
     "name": "Дессалиния",
-    "wikidata": "Q214459"
+    "wikidata": "Q214459",
+    "audio": {
+     "file": "Haiti National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Haiti_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Haiti_National_Anthem.ogg/Haiti_National_Anthem.ogg.mp3",
+     "duration": 37
+    }
    },
    "population": {
     "value": 11906095,
@@ -2089,7 +2497,13 @@
    },
    "anthem": {
     "name": "Гимн Венгрии",
-    "wikidata": "Q45788"
+    "wikidata": "Q45788",
+    "audio": {
+     "file": "Himnusz 1920s.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Himnusz_1920s.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/Himnusz_1920s.ogg/Himnusz_1920s.ogg.mp3",
+     "duration": 65
+    }
    },
    "population": {
     "value": 9513965,
@@ -2112,7 +2526,13 @@
    },
    "anthem": {
     "name": "Великая Индонезия",
-    "wikidata": "Q142260"
+    "wikidata": "Q142260",
+    "audio": {
+     "file": "Indonesia Raya Simfoni dan Vokal 3 Bait.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Indonesia_Raya_Simfoni_dan_Vokal_3_Bait.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1a/Indonesia_Raya_Simfoni_dan_Vokal_3_Bait.ogg/Indonesia_Raya_Simfoni_dan_Vokal_3_Bait.ogg.mp3",
+     "duration": 270
+    }
    },
    "population": {
     "value": 285721236,
@@ -2135,7 +2555,13 @@
    },
    "anthem": {
     "name": "Песнь солдата",
-    "wikidata": "Q160672"
+    "wikidata": "Q160672",
+    "audio": {
+     "file": "Ireland National Anthem (Amhrán na bhFiann) 1960s.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ireland_National_Anthem_%28Amhr%C3%A1n_na_bhFiann%29_1960s.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/27/Ireland_National_Anthem_%28Amhr%C3%A1n_na_bhFiann%29_1960s.ogg/Ireland_National_Anthem_%28Amhr%C3%A1n_na_bhFiann%29_1960s.ogg.mp3",
+     "duration": 86
+    }
    },
    "population": {
     "value": 5475422,
@@ -2158,7 +2584,13 @@
    },
    "anthem": {
     "name": "Атиква",
-    "wikidata": "Q130865"
+    "wikidata": "Q130865",
+    "audio": {
+     "file": "Hatikvah instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Hatikvah_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Hatikvah_instrumental.ogg/Hatikvah_instrumental.ogg.mp3",
+     "duration": 74
+    }
    },
    "population": {
     "value": 10122800,
@@ -2182,7 +2614,13 @@
    },
    "anthem": {
     "name": "Гимн острова Мэн",
-    "wikidata": "Q699190"
+    "wikidata": "Q699190",
+    "audio": {
+     "file": "Arrane Ashoonagh Vannin.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Arrane_Ashoonagh_Vannin.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/99/Arrane_Ashoonagh_Vannin.ogg/Arrane_Ashoonagh_Vannin.ogg.mp3",
+     "duration": 41
+    }
    },
    "population": {
     "value": 84118,
@@ -2205,7 +2643,13 @@
    },
    "anthem": {
     "name": "Джанаганамана",
-    "wikidata": "Q83099"
+    "wikidata": "Q83099",
+    "audio": {
+     "file": "Jana Gana Mana instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Jana_Gana_Mana_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/Jana_Gana_Mana_instrumental.ogg/Jana_Gana_Mana_instrumental.ogg.mp3",
+     "duration": 64
+    }
    },
    "population": {
     "value": 1463865525,
@@ -2281,7 +2725,13 @@
    },
    "anthem": {
     "name": "Гимн Ирана",
-    "wikidata": "Q211047"
+    "wikidata": "Q211047",
+    "audio": {
+     "file": "Sorud-e Mellí-e Yomhurí-e Eslamí-e Irán (instrumental).oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sorud-e_Mell%C3%AD-e_Yomhur%C3%AD-e_Eslam%C3%AD-e_Ir%C3%A1n_%28instrumental%29.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f2/Sorud-e_Mell%C3%AD-e_Yomhur%C3%AD-e_Eslam%C3%AD-e_Ir%C3%A1n_%28instrumental%29.oga/Sorud-e_Mell%C3%AD-e_Yomhur%C3%AD-e_Eslam%C3%AD-e_Ir%C3%A1n_%28instrumental%29.oga.mp3",
+     "duration": 56
+    }
    },
    "population": {
     "value": 92417681,
@@ -2304,7 +2754,13 @@
    },
    "anthem": {
     "name": "Бог нашей страны",
-    "wikidata": "Q170582"
+    "wikidata": "Q170582",
+    "audio": {
+     "file": "Lofsöngur (first recording).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Lofs%C3%B6ngur_%28first_recording%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/Lofs%C3%B6ngur_%28first_recording%29.ogg/Lofs%C3%B6ngur_%28first_recording%29.ogg.mp3",
+     "duration": 86
+    }
    },
    "population": {
     "value": 391884,
@@ -2327,7 +2783,13 @@
    },
    "anthem": {
     "name": "Песнь итальянцев",
-    "wikidata": "Q187"
+    "wikidata": "Q187",
+    "audio": {
+     "file": "Inno di Mameli instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Inno_di_Mameli_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Inno_di_Mameli_instrumental.ogg/Inno_di_Mameli_instrumental.ogg.mp3",
+     "duration": 92
+    }
    },
    "population": {
     "value": 58943146,
@@ -2369,7 +2831,13 @@
    },
    "anthem": {
     "name": "Ямайка, любимая нами земля",
-    "wikidata": "Q204643"
+    "wikidata": "Q204643",
+    "audio": {
+     "file": "\"Jamaica, Land We Love\", performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%22Jamaica%2C_Land_We_Love%22%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7a/%22Jamaica%2C_Land_We_Love%22%2C_performed_by_the_United_States_Navy_Band.oga/%22Jamaica%2C_Land_We_Love%22%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 81
+    }
    },
    "population": {
     "value": 2837077,
@@ -2392,7 +2860,13 @@
    },
    "anthem": {
     "name": "Слава королю Иордании",
-    "wikidata": "Q283407"
+    "wikidata": "Q283407",
+    "audio": {
+     "file": "National anthem of Jordan instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/National_anthem_of_Jordan_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/National_anthem_of_Jordan_instrumental.ogg/National_anthem_of_Jordan_instrumental.ogg.mp3",
+     "duration": 36
+    }
    },
    "population": {
     "value": 11520684,
@@ -2415,7 +2889,13 @@
    },
    "anthem": {
     "name": "Кими га ё",
-    "wikidata": "Q81534"
+    "wikidata": "Q81534",
+    "audio": {
+     "file": "Kimi ga Yo instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kimi_ga_Yo_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a3/Kimi_ga_Yo_instrumental.ogg/Kimi_ga_Yo_instrumental.ogg.mp3",
+     "duration": 59
+    }
    },
    "population": {
     "value": 123366734,
@@ -2438,7 +2918,13 @@
    },
    "anthem": {
     "name": "О, бог всетворящий",
-    "wikidata": "Q202635"
+    "wikidata": "Q202635",
+    "audio": {
+     "file": "National anthem of Kenya, performed by the United States Navy Band.wav",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/National_anthem_of_Kenya%2C_performed_by_the_United_States_Navy_Band.wav",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/29/National_anthem_of_Kenya%2C_performed_by_the_United_States_Navy_Band.wav/National_anthem_of_Kenya%2C_performed_by_the_United_States_Navy_Band.wav.mp3",
+     "duration": 112
+    }
    },
    "population": {
     "value": 57532493,
@@ -2461,7 +2947,13 @@
    },
    "anthem": {
     "name": "Гимн Кыргызстана",
-    "wikidata": "Q413650"
+    "wikidata": "Q413650",
+    "audio": {
+     "file": "Kyrgyzstan National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Kyrgyzstan_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/Kyrgyzstan_National_Anthem.ogg/Kyrgyzstan_National_Anthem.ogg.mp3",
+     "duration": 168
+    }
    },
    "population": {
     "value": 7343064,
@@ -2484,7 +2976,13 @@
    },
    "anthem": {
     "name": "Величественное Королевство",
-    "wikidata": "Q631618"
+    "wikidata": "Q631618",
+    "audio": {
+     "file": "United States Navy Band - Nokoreach.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/United_States_Navy_Band_-_Nokoreach.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/af/United_States_Navy_Band_-_Nokoreach.ogg/United_States_Navy_Band_-_Nokoreach.ogg.mp3",
+     "duration": 90
+    }
    },
    "population": {
     "value": 17847982,
@@ -2530,7 +3028,13 @@
    },
    "anthem": {
     "name": "Союз великих островов",
-    "wikidata": "Q690008"
+    "wikidata": "Q690008",
+    "audio": {
+     "file": "National anthem of the Comoros, performed by the U.S. Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/National_anthem_of_the_Comoros%2C_performed_by_the_U.S._Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ad/National_anthem_of_the_Comoros%2C_performed_by_the_U.S._Navy_Band.oga/National_anthem_of_the_Comoros%2C_performed_by_the_U.S._Navy_Band.oga.mp3",
+     "duration": 97
+    }
    },
    "population": {
     "value": 882847,
@@ -2553,7 +3057,13 @@
    },
    "anthem": {
     "name": "О земля красоты!",
-    "wikidata": "Q1050025"
+    "wikidata": "Q1050025",
+    "audio": {
+     "file": "United States Navy Band - O Land of Beauty.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/United_States_Navy_Band_-_O_Land_of_Beauty.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3f/United_States_Navy_Band_-_O_Land_of_Beauty.ogg/United_States_Navy_Band_-_O_Land_of_Beauty.ogg.mp3",
+     "duration": 63
+    }
    },
    "population": {
     "value": 46922,
@@ -2576,7 +3086,13 @@
    },
    "anthem": {
     "name": "Европа",
-    "wikidata": "Q579160"
+    "wikidata": "Q579160",
+    "audio": {
+     "file": "National Anthem of the Republic of Kosovo.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/National_Anthem_of_the_Republic_of_Kosovo.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0a/National_Anthem_of_the_Republic_of_Kosovo.ogg/National_Anthem_of_the_Republic_of_Kosovo.ogg.mp3",
+     "duration": 57
+    }
    },
    "population": {
     "value": 1583956,
@@ -2618,7 +3134,13 @@
    },
    "anthem": {
     "name": "Эгукка",
-    "wikidata": "Q193233"
+    "wikidata": "Q193233",
+    "audio": {
+     "file": "National anthem of South Korea, performed by the United States Navy Band.wav",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/National_anthem_of_South_Korea%2C_performed_by_the_United_States_Navy_Band.wav",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0d/National_anthem_of_South_Korea%2C_performed_by_the_United_States_Navy_Band.wav/National_anthem_of_South_Korea%2C_performed_by_the_United_States_Navy_Band.wav.mp3",
+     "duration": 57
+    }
    },
    "population": {
     "value": 51684564,
@@ -2641,7 +3163,13 @@
    },
    "anthem": {
     "name": "Гимн Кувейта",
-    "wikidata": "Q311367"
+    "wikidata": "Q311367",
+    "audio": {
+     "file": "National anthem of Kuwait (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_anthem_of_Kuwait_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/National_anthem_of_Kuwait_%28instrumental%29.ogg/National_anthem_of_Kuwait_%28instrumental%29.ogg.mp3",
+     "duration": 35
+    }
    },
    "population": {
     "value": 4865298,
@@ -2688,7 +3216,13 @@
    },
    "anthem": {
     "name": "Менің Қазақстаным («Мой Казахстан»)",
-    "wikidata": "Q754928"
+    "wikidata": "Q754928",
+    "audio": {
+     "file": "Kazakhstan National Anthem 2012.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Kazakhstan_National_Anthem_2012.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a9/Kazakhstan_National_Anthem_2012.ogg/Kazakhstan_National_Anthem_2012.ogg.mp3",
+     "duration": 92
+    }
    },
    "population": {
     "value": 20843754,
@@ -2711,7 +3245,13 @@
    },
    "anthem": {
     "name": "Гимн Лаоса",
-    "wikidata": "Q623034"
+    "wikidata": "Q623034",
+    "audio": {
+     "file": "National Anthem of Laos.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/National_Anthem_of_Laos.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/National_Anthem_of_Laos.ogg/National_Anthem_of_Laos.ogg.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 7873046,
@@ -2734,7 +3274,13 @@
    },
    "anthem": {
     "name": "Гимн Ливана",
-    "wikidata": "Q329961"
+    "wikidata": "Q329961",
+    "audio": {
+     "file": "Lebanese national anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Lebanese_national_anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/Lebanese_national_anthem.ogg/Lebanese_national_anthem.ogg.mp3",
+     "duration": 51
+    }
    },
    "population": {
     "value": 5849421,
@@ -2757,7 +3303,13 @@
    },
    "anthem": {
     "name": "Сыновья и дочери Сент-Люсии",
-    "wikidata": "Q876575"
+    "wikidata": "Q876575",
+    "audio": {
+     "file": "National Anthem of Saint Lucia.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/National_Anthem_of_Saint_Lucia.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6f/National_Anthem_of_Saint_Lucia.ogg/National_Anthem_of_Saint_Lucia.ogg.mp3",
+     "duration": 43
+    }
    },
    "population": {
     "value": 180149,
@@ -2803,7 +3355,13 @@
    },
    "anthem": {
     "name": "Мать Шри-Ланка",
-    "wikidata": "Q745806"
+    "wikidata": "Q745806",
+    "audio": {
+     "file": "Sri Lankan national anthem, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Sri_Lankan_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Sri_Lankan_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga/Sri_Lankan_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 173
+    }
    },
    "population": {
     "value": 21756000,
@@ -2826,7 +3384,13 @@
    },
    "anthem": {
     "name": "Вся слава Либерии, слава!",
-    "wikidata": "Q324342"
+    "wikidata": "Q324342",
+    "audio": {
+     "file": "Liberia National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Liberia_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Liberia_National_Anthem.ogg/Liberia_National_Anthem.ogg.mp3",
+     "duration": 88
+    }
    },
    "population": {
     "value": 5731206,
@@ -2849,7 +3413,13 @@
    },
    "anthem": {
     "name": "Лесото, земля отцов наших",
-    "wikidata": "Q463986"
+    "wikidata": "Q463986",
+    "audio": {
+     "file": "National anthem of Lesotho, performed by the U.S. Navy Band.wav",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/National_anthem_of_Lesotho%2C_performed_by_the_U.S._Navy_Band.wav",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/aa/National_anthem_of_Lesotho%2C_performed_by_the_U.S._Navy_Band.wav/National_anthem_of_Lesotho%2C_performed_by_the_U.S._Navy_Band.wav.mp3",
+     "duration": 43
+    }
    },
    "population": {
     "value": 2363325,
@@ -2872,7 +3442,13 @@
    },
    "anthem": {
     "name": "Национальная песнь",
-    "wikidata": "Q43978"
+    "wikidata": "Q43978",
+    "audio": {
+     "file": "Tautiška giesme instrumental.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tauti%C5%A1ka_giesme_instrumental.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ab/Tauti%C5%A1ka_giesme_instrumental.oga/Tauti%C5%A1ka_giesme_instrumental.oga.mp3",
+     "duration": 107
+    }
    },
    "population": {
     "value": 2889128,
@@ -2895,7 +3471,13 @@
    },
    "anthem": {
     "name": "Наше Отечество",
-    "wikidata": "Q202166"
+    "wikidata": "Q202166",
+    "audio": {
+     "file": "Luxembourg National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Luxembourg_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/45/Luxembourg_National_Anthem.ogg/Luxembourg_National_Anthem.ogg.mp3",
+     "duration": 84
+    }
    },
    "population": {
     "value": 686466,
@@ -2918,7 +3500,13 @@
    },
    "anthem": {
     "name": "Боже, благослови Латвию!",
-    "wikidata": "Q156914"
+    "wikidata": "Q156914",
+    "audio": {
+     "file": "Latvian National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Latvian_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/Latvian_National_Anthem.ogg/Latvian_National_Anthem.ogg.mp3",
+     "duration": 105
+    }
    },
    "population": {
     "value": 1852831,
@@ -2941,7 +3529,13 @@
    },
    "anthem": {
     "name": "Ливия, Ливия, Ливия",
-    "wikidata": "Q45861"
+    "wikidata": "Q45861",
+    "audio": {
+     "file": "Libya, Libya, Libya instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Libya%2C_Libya%2C_Libya_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1d/Libya%2C_Libya%2C_Libya_instrumental.ogg/Libya%2C_Libya%2C_Libya_instrumental.ogg.mp3",
+     "duration": 68
+    }
    },
    "population": {
     "value": 7458555,
@@ -2964,7 +3558,13 @@
    },
    "anthem": {
     "name": "Гимн шерифов",
-    "wikidata": "Q238826"
+    "wikidata": "Q238826",
+    "audio": {
+     "file": "National Anthem of Morocco.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/National_Anthem_of_Morocco.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3f/National_Anthem_of_Morocco.ogg/National_Anthem_of_Morocco.ogg.mp3",
+     "duration": 68
+    }
    },
    "population": {
     "value": 38430770,
@@ -2987,7 +3587,13 @@
    },
    "anthem": {
     "name": "Гимн Монако",
-    "wikidata": "Q336321"
+    "wikidata": "Q336321",
+    "audio": {
+     "file": "Monaco National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Monaco_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c2/Monaco_National_Anthem.ogg/Monaco_National_Anthem.ogg.mp3",
+     "duration": 78
+    }
    },
    "population": {
     "value": 38341,
@@ -3033,7 +3639,13 @@
    },
    "anthem": {
     "name": "О, светлая зорька мая",
-    "wikidata": "Q157999"
+    "wikidata": "Q157999",
+    "audio": {
+     "file": "National Anthem of Montenegro.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/National_Anthem_of_Montenegro.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/National_Anthem_of_Montenegro.ogg/National_Anthem_of_Montenegro.ogg.mp3",
+     "duration": 125
+    }
    },
    "population": {
     "value": 623115,
@@ -3057,7 +3669,13 @@
    },
    "anthem": {
     "name": "Марсельеза",
-    "wikidata": "Q41180"
+    "wikidata": "Q41180",
+    "audio": {
+     "file": "La Marseillaise.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/La_Marseillaise.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/30/La_Marseillaise.ogg/La_Marseillaise.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 24941,
@@ -3080,7 +3698,13 @@
    },
    "anthem": {
     "name": "Гимн Мадагаскара",
-    "wikidata": "Q273106"
+    "wikidata": "Q273106",
+    "audio": {
+     "file": "Ry Tanindrazanay malala ô! (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Ry_Tanindrazanay_malala_%C3%B4%21_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dd/Ry_Tanindrazanay_malala_%C3%B4%21_%28instrumental%29.ogg/Ry_Tanindrazanay_malala_%C3%B4%21_%28instrumental%29.ogg.mp3",
+     "duration": 62
+    }
    },
    "population": {
     "value": 32740678,
@@ -3103,7 +3727,13 @@
    },
    "anthem": {
     "name": "Маршалловы Острова навсегда",
-    "wikidata": "Q858826"
+    "wikidata": "Q858826",
+    "audio": {
+     "file": "National Anthem of Marshall Islands by US Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/National_Anthem_of_Marshall_Islands_by_US_Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a3/National_Anthem_of_Marshall_Islands_by_US_Navy_Band.ogg/National_Anthem_of_Marshall_Islands_by_US_Navy_Band.ogg.mp3",
+     "duration": 138
+    }
    },
    "population": {
     "value": 36282,
@@ -3149,7 +3779,13 @@
    },
    "anthem": {
     "name": "За Африку и за тебя, Мали",
-    "wikidata": "Q243996"
+    "wikidata": "Q243996",
+    "audio": {
+     "file": "Malian national anthem, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Malian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f7/Malian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga/Malian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 25198821,
@@ -3172,7 +3808,13 @@
    },
    "anthem": {
     "name": "До скончания веков",
-    "wikidata": "Q214449"
+    "wikidata": "Q214449",
+    "audio": {
+     "file": "U.S. Navy Band - Kaba Ma Kyei.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/U.S._Navy_Band_-_Kaba_Ma_Kyei.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/U.S._Navy_Band_-_Kaba_Ma_Kyei.oga/U.S._Navy_Band_-_Kaba_Ma_Kyei.oga.mp3",
+     "duration": 39
+    }
    },
    "population": {
     "value": 54850648,
@@ -3241,7 +3883,13 @@
    },
    "anthem": {
     "name": "Там, посреди моря",
-    "wikidata": "Q1522013"
+    "wikidata": "Q1522013",
+    "audio": {
+     "file": "Regional anthem of the Northern Mariana Islands, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Regional_anthem_of_the_Northern_Mariana_Islands%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/34/Regional_anthem_of_the_Northern_Mariana_Islands%2C_performed_by_the_United_States_Navy_Band.oga/Regional_anthem_of_the_Northern_Mariana_Islands%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 88
+    }
    },
    "population": {
     "value": 43541,
@@ -3265,7 +3913,13 @@
    },
    "anthem": {
     "name": "Гимн Мавритании",
-    "wikidata": "Q845284"
+    "wikidata": "Q845284",
+    "audio": {
+     "file": "United States Navy Band - Bilāda l-ʾubāti l-hudāti l-kirām.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/United_States_Navy_Band_-_Bil%C4%81da_l-%CA%BEub%C4%81ti_l-hud%C4%81ti_l-kir%C4%81m.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/93/United_States_Navy_Band_-_Bil%C4%81da_l-%CA%BEub%C4%81ti_l-hud%C4%81ti_l-kir%C4%81m.ogg/United_States_Navy_Band_-_Bil%C4%81da_l-%CA%BEub%C4%81ti_l-hud%C4%81ti_l-kir%C4%81m.ogg.mp3",
+     "duration": 87
+    }
    },
    "population": {
     "value": 5315065,
@@ -3308,7 +3962,13 @@
    },
    "anthem": {
     "name": "Гимн Мальты",
-    "wikidata": "Q192792"
+    "wikidata": "Q192792",
+    "audio": {
+     "file": "Malta anthem (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Malta_anthem_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/80/Malta_anthem_%28instrumental%29.ogg/Malta_anthem_%28instrumental%29.ogg.mp3",
+     "duration": 81
+    }
    },
    "population": {
     "value": 581252,
@@ -3330,7 +3990,13 @@
     "code": "MUR"
    },
    "anthem": {
-    "name": "Родина"
+    "name": "Родина",
+    "audio": {
+     "file": "Motherland (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Motherland_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/75/Motherland_%28instrumental%29.ogg/Motherland_%28instrumental%29.ogg.mp3",
+     "duration": 59
+    }
    },
    "population": {
     "value": 1243741,
@@ -3353,7 +4019,13 @@
    },
    "anthem": {
     "name": "Приветствуем нашу страну",
-    "wikidata": "Q660117"
+    "wikidata": "Q660117",
+    "audio": {
+     "file": "Gaumii salaam.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Gaumii_salaam.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Gaumii_salaam.ogg/Gaumii_salaam.ogg.mp3",
+     "duration": 68
+    }
    },
    "population": {
     "value": 529676,
@@ -3376,7 +4048,13 @@
    },
    "anthem": {
     "name": "Боже, благослови Малави",
-    "wikidata": "Q215077"
+    "wikidata": "Q215077",
+    "audio": {
+     "file": "Malawian national anthem.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Malawian_national_anthem.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/dd/Malawian_national_anthem.oga/Malawian_national_anthem.oga.mp3",
+     "duration": 52
+    }
    },
    "population": {
     "value": 22216120,
@@ -3399,7 +4077,13 @@
    },
    "anthem": {
     "name": "Гимн Мексики",
-    "wikidata": "Q200742"
+    "wikidata": "Q200742",
+    "audio": {
+     "file": "Himno Nacional Mexicano instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Himno_Nacional_Mexicano_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9d/Himno_Nacional_Mexicano_instrumental.ogg/Himno_Nacional_Mexicano_instrumental.ogg.mp3",
+     "duration": 102
+    }
    },
    "population": {
     "value": 131946900,
@@ -3422,7 +4106,13 @@
    },
    "anthem": {
     "name": "Моя страна",
-    "wikidata": "Q648596"
+    "wikidata": "Q648596",
+    "audio": {
+     "file": "Negaraku instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Negaraku_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/Negaraku_instrumental.ogg/Negaraku_instrumental.ogg.mp3",
+     "duration": 59
+    }
    },
    "population": {
     "value": 35977838,
@@ -3445,7 +4135,13 @@
    },
    "anthem": {
     "name": "Любимая Родина",
-    "wikidata": "Q682613"
+    "wikidata": "Q682613",
+    "audio": {
+     "file": "Mozambican national anthem, performed by the United States Navy Band.wav",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mozambican_national_anthem%2C_performed_by_the_United_States_Navy_Band.wav",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9f/Mozambican_national_anthem%2C_performed_by_the_United_States_Navy_Band.wav/Mozambican_national_anthem%2C_performed_by_the_United_States_Navy_Band.wav.mp3",
+     "duration": 61
+    }
    },
    "population": {
     "value": 35631653,
@@ -3468,7 +4164,13 @@
    },
    "anthem": {
     "name": "Намибия, земля храбрых",
-    "wikidata": "Q233961"
+    "wikidata": "Q233961",
+    "audio": {
+     "file": "Namibia, Land of the Brave (OGG).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Namibia%2C_Land_of_the_Brave_%28OGG%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/Namibia%2C_Land_of_the_Brave_%28OGG%29.ogg/Namibia%2C_Land_of_the_Brave_%28OGG%29.ogg.mp3",
+     "duration": 88
+    }
    },
    "population": {
     "value": 3092816,
@@ -3514,7 +4216,13 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Честь Отечества"
+    "name": "Честь Отечества",
+    "audio": {
+     "file": "THE HONOR OF THE FATHERLAND.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/THE_HONOR_OF_THE_FATHERLAND.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/10/THE_HONOR_OF_THE_FATHERLAND.ogg/THE_HONOR_OF_THE_FATHERLAND.ogg.mp3",
+     "duration": 108
+    }
    },
    "population": {
     "value": 27917831,
@@ -3556,7 +4264,13 @@
     "code": "NGN"
    },
    "anthem": {
-    "name": "Нигерия, мы приветствуем тебя"
+    "name": "Нигерия, мы приветствуем тебя",
+    "audio": {
+     "file": "Nigeria We Hail Thee.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Nigeria_We_Hail_Thee.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/26/Nigeria_We_Hail_Thee.ogg/Nigeria_We_Hail_Thee.ogg.mp3",
+     "duration": 88
+    }
    },
    "population": {
     "value": 237527782,
@@ -3579,7 +4293,13 @@
    },
    "anthem": {
     "name": "Приветствуем тебя, Никарагуа",
-    "wikidata": "Q745219"
+    "wikidata": "Q745219",
+    "audio": {
+     "file": "National Anthem of Nicaragua by US Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/National_Anthem_of_Nicaragua_by_US_Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/db/National_Anthem_of_Nicaragua_by_US_Navy_Band.ogg/National_Anthem_of_Nicaragua_by_US_Navy_Band.ogg.mp3",
+     "duration": 56
+    }
    },
    "population": {
     "value": 7007502,
@@ -3602,7 +4322,13 @@
    },
    "anthem": {
     "name": "Вильгельмус",
-    "wikidata": "Q131713"
+    "wikidata": "Q131713",
+    "audio": {
+     "file": "Wilhelmus koor.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Wilhelmus_koor.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e3/Wilhelmus_koor.oga/Wilhelmus_koor.oga.mp3",
+     "duration": 122
+    }
    },
    "population": {
     "value": 18087118,
@@ -3625,7 +4351,13 @@
    },
    "anthem": {
     "name": "Да, мы любим этот край",
-    "wikidata": "Q133198"
+    "wikidata": "Q133198",
+    "audio": {
+     "file": "Norway (National Anthem).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Norway_%28National_Anthem%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f6/Norway_%28National_Anthem%29.ogg/Norway_%28National_Anthem%29.ogg.mp3",
+     "duration": 62
+    }
    },
    "population": {
     "value": 5610870,
@@ -3648,7 +4380,13 @@
    },
    "anthem": {
     "name": "Мы — тысячи цветов",
-    "wikidata": "Q371559"
+    "wikidata": "Q371559",
+    "audio": {
+     "file": "Sayaun Thunga Phool Ka (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sayaun_Thunga_Phool_Ka_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ef/Sayaun_Thunga_Phool_Ka_%28instrumental%29.ogg/Sayaun_Thunga_Phool_Ka_%28instrumental%29.ogg.mp3",
+     "duration": 70
+    }
    },
    "population": {
     "value": 29618118,
@@ -3671,7 +4409,13 @@
    },
    "anthem": {
     "name": "Науру, родина наша",
-    "wikidata": "Q209951"
+    "wikidata": "Q209951",
+    "audio": {
+     "file": "Nauru Bwiema.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Nauru_Bwiema.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Nauru_Bwiema.ogg/Nauru_Bwiema.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 12025,
@@ -3695,7 +4439,13 @@
    },
    "anthem": {
     "name": "Господь на небесах",
-    "wikidata": "Q179078"
+    "wikidata": "Q179078",
+    "audio": {
+     "file": "Ko e Iki he Lagi - Anthem of Niue (Instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Ko_e_Iki_he_Lagi_-_Anthem_of_Niue_%28Instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/48/Ko_e_Iki_he_Lagi_-_Anthem_of_Niue_%28Instrumental%29.ogg/Ko_e_Iki_he_Lagi_-_Anthem_of_Niue_%28Instrumental%29.ogg.mp3",
+     "duration": 63
+    }
    },
    "population": {
     "value": 1821,
@@ -3714,7 +4464,13 @@
    },
    "anthem": {
     "name": "Боже, защити Новую Зеландию",
-    "wikidata": "Q202137"
+    "wikidata": "Q202137",
+    "audio": {
+     "file": "God Defend New Zealand instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/God_Defend_New_Zealand_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d6/God_Defend_New_Zealand_instrumental.ogg/God_Defend_New_Zealand_instrumental.ogg.mp3",
+     "duration": 63
+    }
    },
    "population": {
     "value": 5324700,
@@ -3737,7 +4493,13 @@
    },
    "anthem": {
     "name": "Гимн Омана",
-    "wikidata": "Q634111"
+    "wikidata": "Q634111",
+    "audio": {
+     "file": "Peace to the Sultan (نشيد السلام السلطاني).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Peace_to_the_Sultan_%28%D9%86%D8%B4%D9%8A%D8%AF_%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86%D9%8A%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5a/Peace_to_the_Sultan_%28%D9%86%D8%B4%D9%8A%D8%AF_%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86%D9%8A%29.ogg/Peace_to_the_Sultan_%28%D9%86%D8%B4%D9%8A%D8%AF_%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86%D9%8A%29.ogg.mp3",
+     "duration": 114
+    }
    },
    "population": {
     "value": 5494691,
@@ -3760,7 +4522,13 @@
    },
    "anthem": {
     "name": "Гимн перешейка",
-    "wikidata": "Q753873"
+    "wikidata": "Q753873",
+    "audio": {
+     "file": "Panama National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Panama_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Panama_National_Anthem.ogg/Panama_National_Anthem.ogg.mp3",
+     "duration": 110
+    }
    },
    "population": {
     "value": 4571189,
@@ -3783,7 +4551,13 @@
    },
    "anthem": {
     "name": "Гимн Перу",
-    "wikidata": "Q4944"
+    "wikidata": "Q4944",
+    "audio": {
+     "file": "United States Navy Band - Marcha Nacional del Perú.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/United_States_Navy_Band_-_Marcha_Nacional_del_Per%C3%BA.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cc/United_States_Navy_Band_-_Marcha_Nacional_del_Per%C3%BA.ogg/United_States_Navy_Band_-_Marcha_Nacional_del_Per%C3%BA.ogg.mp3",
+     "duration": 189
+    }
    },
    "population": {
     "value": 34576665,
@@ -3852,7 +4626,13 @@
    },
    "anthem": {
     "name": "Избранная земля",
-    "wikidata": "Q212725"
+    "wikidata": "Q212725",
+    "audio": {
+     "file": "Lupang Hinirang instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Lupang_Hinirang_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2b/Lupang_Hinirang_instrumental.ogg/Lupang_Hinirang_instrumental.ogg.mp3",
+     "duration": 62
+    }
    },
    "population": {
     "value": 116786962,
@@ -3875,7 +4655,13 @@
    },
    "anthem": {
     "name": "Кауми Тарана",
-    "wikidata": "Q213267"
+    "wikidata": "Q213267",
+    "audio": {
+     "file": "Pakistani national anthem - United States Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Pakistani_national_anthem_-_United_States_Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3a/Pakistani_national_anthem_-_United_States_Navy_Band.ogg/Pakistani_national_anthem_-_United_States_Navy_Band.ogg.mp3",
+     "duration": 82
+    }
    },
    "population": {
     "value": 255219554,
@@ -3898,7 +4684,13 @@
    },
    "anthem": {
     "name": "Марш Домбровского",
-    "wikidata": "Q482988"
+    "wikidata": "Q482988",
+    "audio": {
+     "file": "Mazurek Dąbrowskiego (official instrumental).oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mazurek_D%C4%85browskiego_%28official_instrumental%29.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/Mazurek_D%C4%85browskiego_%28official_instrumental%29.oga/Mazurek_D%C4%85browskiego_%28official_instrumental%29.oga.mp3",
+     "duration": 46
+    }
    },
    "population": {
     "value": 36415130,
@@ -3922,7 +4714,13 @@
    },
    "anthem": {
     "name": "Марсельеза",
-    "wikidata": "Q41180"
+    "wikidata": "Q41180",
+    "audio": {
+     "file": "La Marseillaise.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/La_Marseillaise.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/30/La_Marseillaise.ogg/La_Marseillaise.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 5974,
@@ -3962,7 +4760,13 @@
    },
    "anthem": {
     "name": "Пуэрториканка",
-    "wikidata": "Q1075941"
+    "wikidata": "Q1075941",
+    "audio": {
+     "file": "United States Navy Band - La Borinqueña.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/United_States_Navy_Band_-_La_Borinque%C3%B1a.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8d/United_States_Navy_Band_-_La_Borinque%C3%B1a.ogg/United_States_Navy_Band_-_La_Borinque%C3%B1a.ogg.mp3",
+     "duration": 93
+    }
    },
    "population": {
     "value": 3184835,
@@ -3985,7 +4789,13 @@
    },
    "anthem": {
     "name": "Фидаи",
-    "wikidata": "Q845207"
+    "wikidata": "Q845207",
+    "audio": {
+     "file": "Anthem of Palestine.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Anthem_of_Palestine.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f1/Anthem_of_Palestine.ogg/Anthem_of_Palestine.ogg.mp3",
+     "duration": 58
+    }
    },
    "population": {
     "value": 5413596,
@@ -4017,7 +4827,13 @@
    "wikidata": "Q45",
    "anthem": {
     "name": "Португеза",
-    "wikidata": "Q161049"
+    "wikidata": "Q161049",
+    "audio": {
+     "file": "A Portuguesa.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/A_Portuguesa.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/58/A_Portuguesa.ogg/A_Portuguesa.ogg.mp3",
+     "duration": 70
+    }
    }
   },
   {
@@ -4054,7 +4870,13 @@
    },
    "anthem": {
     "name": "Парагвайцы, Республика или смерть!",
-    "wikidata": "Q626220"
+    "wikidata": "Q626220",
+    "audio": {
+     "file": "Paraguayan National Anthem.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Paraguayan_National_Anthem.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a6/Paraguayan_National_Anthem.oga/Paraguayan_National_Anthem.oga.mp3",
+     "duration": 191
+    }
    },
    "population": {
     "value": 7013078,
@@ -4077,7 +4899,13 @@
    },
    "anthem": {
     "name": "Мир эмиру",
-    "wikidata": "Q309476"
+    "wikidata": "Q309476",
+    "audio": {
+     "file": "National anthem of Qatar.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/National_anthem_of_Qatar.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ec/National_anthem_of_Qatar.ogg/National_anthem_of_Qatar.ogg.mp3",
+     "duration": 87
+    }
    },
    "population": {
     "value": 2873401,
@@ -4100,7 +4928,13 @@
    },
    "anthem": {
     "name": "Пробудись, румын!",
-    "wikidata": "Q184540"
+    "wikidata": "Q184540",
+    "audio": {
+     "file": "Desteapta-te, romane!.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Desteapta-te%2C_romane%21.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/77/Desteapta-te%2C_romane%21.ogg/Desteapta-te%2C_romane%21.ogg.mp3",
+     "duration": 139
+    }
    },
    "population": {
     "value": 19042237,
@@ -4123,7 +4957,13 @@
    },
    "anthem": {
     "name": "Боже праведный",
-    "wikidata": "Q185190"
+    "wikidata": "Q185190",
+    "audio": {
+     "file": "Serbian national anthem, instrumental.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Serbian_national_anthem%2C_instrumental.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8e/Serbian_national_anthem%2C_instrumental.oga/Serbian_national_anthem%2C_instrumental.oga.mp3",
+     "duration": 103
+    }
    },
    "population": {
     "value": 6549901,
@@ -4146,7 +4986,13 @@
    },
    "anthem": {
     "name": "Гимн России",
-    "wikidata": "Q1225991"
+    "wikidata": "Q1225991",
+    "audio": {
+     "file": "Russian Anthem chorus.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Russian_Anthem_chorus.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/Russian_Anthem_chorus.ogg/Russian_Anthem_chorus.ogg.mp3",
+     "duration": 213
+    }
    },
    "population": {
     "value": 143513328,
@@ -4169,7 +5015,13 @@
    },
    "anthem": {
     "name": "Прекрасная Руанда",
-    "wikidata": "Q503118"
+    "wikidata": "Q503118",
+    "audio": {
+     "file": "Hymne National du Rwanda.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hymne_National_du_Rwanda.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Hymne_National_du_Rwanda.ogg/Hymne_National_du_Rwanda.ogg.mp3",
+     "duration": 139
+    }
    },
    "population": {
     "value": 14569341,
@@ -4192,7 +5044,13 @@
    },
    "anthem": {
     "name": "Да здравствует король",
-    "wikidata": "Q235316"
+    "wikidata": "Q235316",
+    "audio": {
+     "file": "Saudi Arabian national anthem, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Saudi_Arabian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Saudi_Arabian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga/Saudi_Arabian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 38
+    }
    },
    "population": {
     "value": 36973555,
@@ -4238,7 +5096,13 @@
    },
    "anthem": {
     "name": "Встанем вместе, все сейшельцы",
-    "wikidata": "Q849850"
+    "wikidata": "Q849850",
+    "audio": {
+     "file": "Koste Seselwa (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Koste_Seselwa_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/81/Koste_Seselwa_%28instrumental%29.ogg/Koste_Seselwa_%28instrumental%29.ogg.mp3",
+     "duration": 67
+    }
    },
    "population": {
     "value": 122730,
@@ -4261,7 +5125,13 @@
    },
    "anthem": {
     "name": "Мы — армия Аллаха, армия Отчизны",
-    "wikidata": "Q548242"
+    "wikidata": "Q548242",
+    "audio": {
+     "file": "Sudanese national anthem, performed by the U.S. Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Sudanese_national_anthem%2C_performed_by_the_U.S._Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9c/Sudanese_national_anthem%2C_performed_by_the_U.S._Navy_Band.oga/Sudanese_national_anthem%2C_performed_by_the_U.S._Navy_Band.oga.mp3",
+     "duration": 46
+    }
    },
    "population": {
     "value": 51662147,
@@ -4284,7 +5154,13 @@
    },
    "anthem": {
     "name": "Ты древняя, Ты свободная",
-    "wikidata": "Q133261"
+    "wikidata": "Q133261",
+    "audio": {
+     "file": "Du gamla, du fria.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Du_gamla%2C_du_fria.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/Du_gamla%2C_du_fria.ogg/Du_gamla%2C_du_fria.ogg.mp3",
+     "duration": 100
+    }
    },
    "population": {
     "value": 10596620,
@@ -4307,7 +5183,13 @@
    },
    "anthem": {
     "name": "Вперёд, Сингапур",
-    "wikidata": "Q209973"
+    "wikidata": "Q209973",
+    "audio": {
+     "file": "Majulah Singapura.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Majulah_Singapura.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Majulah_Singapura.ogg/Majulah_Singapura.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 6111175,
@@ -4350,7 +5232,13 @@
    },
    "anthem": {
     "name": "Здравица",
-    "wikidata": "Q169215"
+    "wikidata": "Q169215",
+    "audio": {
+     "file": "Slovenia's national anthem, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Slovenia%27s_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/30/Slovenia%27s_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga/Slovenia%27s_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 56
+    }
    },
    "population": {
     "value": 2132979,
@@ -4373,7 +5261,13 @@
    },
    "anthem": {
     "name": "Над Татрами молнии сверкают",
-    "wikidata": "Q166944"
+    "wikidata": "Q166944",
+    "audio": {
+     "file": "Nad Tatrou sa blýska.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Nad_Tatrou_sa_bl%C3%BDska.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e8/Nad_Tatrou_sa_bl%C3%BDska.ogg/Nad_Tatrou_sa_bl%C3%BDska.ogg.mp3",
+     "duration": 33
+    }
    },
    "population": {
     "value": 5414429,
@@ -4396,7 +5290,13 @@
    },
    "anthem": {
     "name": "Превозносим тебя, о царство свободы",
-    "wikidata": "Q549704"
+    "wikidata": "Q549704",
+    "audio": {
+     "file": "Sierra Leone's national anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sierra_Leone%27s_national_anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/69/Sierra_Leone%27s_national_anthem.ogg/Sierra_Leone%27s_national_anthem.ogg.mp3",
+     "duration": 46
+    }
    },
    "population": {
     "value": 8819794,
@@ -4419,7 +5319,13 @@
    },
    "anthem": {
     "name": "Гимн Сан-Марино",
-    "wikidata": "Q336291"
+    "wikidata": "Q336291",
+    "audio": {
+     "file": "Inno Nazionale della Repubblica.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Inno_Nazionale_della_Repubblica.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Inno_Nazionale_della_Repubblica.ogg/Inno_Nazionale_della_Repubblica.ogg.mp3",
+     "duration": 94
+    }
    },
    "population": {
     "value": 34109,
@@ -4465,7 +5371,13 @@
    },
    "anthem": {
     "name": "Хвалите родину",
-    "wikidata": "Q4484804"
+    "wikidata": "Q4484804",
+    "audio": {
+     "file": "Somali national anthem, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Somali_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/Somali_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga/Somali_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 66
+    }
    },
    "population": {
     "value": 19654739,
@@ -4506,7 +5418,13 @@
    },
    "anthem": {
     "name": "Гимн Суринама",
-    "wikidata": "Q327108"
+    "wikidata": "Q327108",
+    "audio": {
+     "file": "Surinamese national anthem, performed by the U.S. Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Surinamese_national_anthem%2C_performed_by_the_U.S._Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d9/Surinamese_national_anthem%2C_performed_by_the_U.S._Navy_Band.ogg/Surinamese_national_anthem%2C_performed_by_the_U.S._Navy_Band.ogg.mp3",
+     "duration": 54
+    }
    },
    "population": {
     "value": 639850,
@@ -4529,7 +5447,13 @@
    },
    "anthem": {
     "name": "Гимн Южного Судана",
-    "wikidata": "Q145497"
+    "wikidata": "Q145497",
+    "audio": {
+     "file": "South Sudan Oyee! (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/South_Sudan_Oyee%21_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/South_Sudan_Oyee%21_%28instrumental%29.ogg/South_Sudan_Oyee%21_%28instrumental%29.ogg.mp3",
+     "duration": 77
+    }
    },
    "population": {
     "value": 12188788,
@@ -4551,7 +5475,13 @@
     "code": "STN"
    },
    "anthem": {
-    "name": "Полная независимость"
+    "name": "Полная независимость",
+    "audio": {
+     "file": "Independência total (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Independ%C3%AAncia_total_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Independ%C3%AAncia_total_%28instrumental%29.ogg/Independ%C3%AAncia_total_%28instrumental%29.ogg.mp3",
+     "duration": 125
+    }
    },
    "population": {
     "value": 240254,
@@ -4574,7 +5504,13 @@
    },
    "anthem": {
     "name": "Гимн Сальвадора",
-    "wikidata": "Q505728"
+    "wikidata": "Q505728",
+    "audio": {
+     "file": "El Salvador National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/El_Salvador_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4e/El_Salvador_National_Anthem.ogg/El_Salvador_National_Anthem.ogg.mp3",
+     "duration": 254
+    }
    },
    "population": {
     "value": 6365503,
@@ -4597,7 +5533,13 @@
     "code": "XCG"
    },
    "anthem": {
-    "name": "О милая земля Сен-Мартена"
+    "name": "О милая земля Сен-Мартена",
+    "audio": {
+     "file": "Sint Maarten National Anthem (Instrumental) Oh Sweet Sint Maarten Land.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Sint_Maarten_National_Anthem_%28Instrumental%29_Oh_Sweet_Sint_Maarten_Land.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a5/Sint_Maarten_National_Anthem_%28Instrumental%29_Oh_Sweet_Sint_Maarten_Land.ogg/Sint_Maarten_National_Anthem_%28Instrumental%29_Oh_Sweet_Sint_Maarten_Land.ogg.mp3",
+     "duration": 61
+    }
    },
    "population": {
     "value": 43923,
@@ -4620,7 +5562,13 @@
    },
    "anthem": {
     "name": "Во имя славы и Родины",
-    "wikidata": "Q309468"
+    "wikidata": "Q309468",
+    "audio": {
+     "file": "National Anthem of Syria.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/National_Anthem_of_Syria.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fc/National_Anthem_of_Syria.ogg/National_Anthem_of_Syria.ogg.mp3",
+     "duration": 66
+    }
    },
    "population": {
     "value": 25731836,
@@ -4643,7 +5591,13 @@
    },
    "anthem": {
     "name": "О Господь, дарующий блаженство свати",
-    "wikidata": "Q580374"
+    "wikidata": "Q580374",
+    "audio": {
+     "file": "National anthem of the Kingdom of Eswatini.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/National_anthem_of_the_Kingdom_of_Eswatini.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6a/National_anthem_of_the_Kingdom_of_Eswatini.ogg/National_anthem_of_the_Kingdom_of_Eswatini.ogg.mp3",
+     "duration": 68
+    }
    },
    "population": {
     "value": 1256174,
@@ -4690,7 +5644,13 @@
    },
    "anthem": {
     "name": "Гимн Чада",
-    "wikidata": "Q213733"
+    "wikidata": "Q213733",
+    "audio": {
+     "file": "La Tchadienne (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/La_Tchadienne_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8d/La_Tchadienne_%28instrumental%29.ogg/La_Tchadienne_%28instrumental%29.ogg.mp3",
+     "duration": 61
+    }
    },
    "population": {
     "value": 21003705,
@@ -4752,7 +5712,13 @@
    },
    "anthem": {
     "name": "Гимн Таиланда",
-    "wikidata": "Q207868"
+    "wikidata": "Q207868",
+    "audio": {
+     "file": "Phleng Chat Thai (Fine Art Department Orchestra) - Rabbit Gramophone record N.123.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Phleng_Chat_Thai_%28Fine_Art_Department_Orchestra%29_-_Rabbit_Gramophone_record_N.123.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/45/Phleng_Chat_Thai_%28Fine_Art_Department_Orchestra%29_-_Rabbit_Gramophone_record_N.123.ogg/Phleng_Chat_Thai_%28Fine_Art_Department_Orchestra%29_-_Rabbit_Gramophone_record_N.123.ogg.mp3",
+     "duration": 95
+    }
    },
    "population": {
     "value": 71619863,
@@ -4775,7 +5741,13 @@
    },
    "anthem": {
     "name": "Гимн Таджикистана",
-    "wikidata": "Q191802"
+    "wikidata": "Q191802",
+    "audio": {
+     "file": "Tajikistan anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tajikistan_anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/Tajikistan_anthem.ogg/Tajikistan_anthem.ogg.mp3",
+     "duration": 115
+    }
    },
    "population": {
     "value": 10786734,
@@ -4798,7 +5770,13 @@
    },
    "anthem": {
     "name": "Отечество",
-    "wikidata": "Q327746"
+    "wikidata": "Q327746",
+    "audio": {
+     "file": "East Timorese national anthem.wav",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/East_Timorese_national_anthem.wav",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/East_Timorese_national_anthem.wav/East_Timorese_national_anthem.wav.mp3",
+     "duration": 129
+    }
    },
    "population": {
     "value": 1418517,
@@ -4821,7 +5799,13 @@
    },
    "anthem": {
     "name": "Гимн Туркменистана",
-    "wikidata": "Q26693"
+    "wikidata": "Q26693",
+    "audio": {
+     "file": "National anthem of Turkmenistan, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/National_anthem_of_Turkmenistan%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f0/National_anthem_of_Turkmenistan%2C_performed_by_the_United_States_Navy_Band.oga/National_anthem_of_Turkmenistan%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 120
+    }
    },
    "population": {
     "value": 7618847,
@@ -4844,7 +5828,13 @@
    },
    "anthem": {
     "name": "Защитники Отечества",
-    "wikidata": "Q682679"
+    "wikidata": "Q682679",
+    "audio": {
+     "file": "Humat al-Hima.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Humat_al-Hima.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/23/Humat_al-Hima.ogg/Humat_al-Hima.ogg.mp3",
+     "duration": 52
+    }
    },
    "population": {
     "value": 12348573,
@@ -4867,7 +5857,13 @@
    },
    "anthem": {
     "name": "Песня короля островов Тонга",
-    "wikidata": "Q755676"
+    "wikidata": "Q755676",
+    "audio": {
+     "file": "Ko e fasi ʻo e tuʻi ʻo e ʻOtu Tonga.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Ko_e_fasi_%CA%BBo_e_tu%CA%BBi_%CA%BBo_e_%CA%BBOtu_Tonga.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/18/Ko_e_fasi_%CA%BBo_e_tu%CA%BBi_%CA%BBo_e_%CA%BBOtu_Tonga.ogg/Ko_e_fasi_%CA%BBo_e_tu%CA%BBi_%CA%BBo_e_%CA%BBOtu_Tonga.ogg.mp3",
+     "duration": 49
+    }
    },
    "population": {
     "value": 103742,
@@ -4890,7 +5886,13 @@
    },
    "anthem": {
     "name": "Марш независимости",
-    "wikidata": "Q344452"
+    "wikidata": "Q344452",
+    "audio": {
+     "file": "Istiklâl Marsi instrumetal.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Istikl%C3%A2l_Marsi_instrumetal.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/99/Istikl%C3%A2l_Marsi_instrumetal.ogg/Istikl%C3%A2l_Marsi_instrumetal.ogg.mp3",
+     "duration": 76
+    }
    },
    "population": {
     "value": 85878556,
@@ -4959,7 +5961,13 @@
    },
    "anthem": {
     "name": "Гимн Китайской Республики",
-    "wikidata": "Q864979"
+    "wikidata": "Q864979",
+    "audio": {
+     "file": "National anthem of the Republic of China (Taiwan) 中華民國國歌(演奏版).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/National_anthem_of_the_Republic_of_China_%28Taiwan%29_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E6%AD%8C%28%E6%BC%94%E5%A5%8F%E7%89%88%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/be/National_anthem_of_the_Republic_of_China_%28Taiwan%29_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E6%AD%8C%28%E6%BC%94%E5%A5%8F%E7%89%88%29.ogg/National_anthem_of_the_Republic_of_China_%28Taiwan%29_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%9C%8B%E6%AD%8C%28%E6%BC%94%E5%A5%8F%E7%89%88%29.ogg.mp3",
+     "duration": 83
+    }
    },
    "population": {
     "value": 23262544,
@@ -4978,7 +5986,13 @@
    },
    "anthem": {
     "name": "Боже, благослови Африку",
-    "wikidata": "Q154035"
+    "wikidata": "Q154035",
+    "audio": {
+     "file": "Tanzanian national anthem, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tanzanian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c4/Tanzanian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga/Tanzanian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 52
+    }
    },
    "population": {
     "value": 70545865,
@@ -5024,7 +6038,13 @@
    },
    "anthem": {
     "name": "О, Уганда, прекрасная страна",
-    "wikidata": "Q110193"
+    "wikidata": "Q110193",
+    "audio": {
+     "file": "Ugandan national anthem, performed by the U.S. Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Ugandan_national_anthem%2C_performed_by_the_U.S._Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/64/Ugandan_national_anthem%2C_performed_by_the_U.S._Navy_Band.ogg/Ugandan_national_anthem%2C_performed_by_the_U.S._Navy_Band.ogg.mp3",
+     "duration": 44
+    }
    },
    "population": {
     "value": 51384894,
@@ -5047,7 +6067,13 @@
    },
    "anthem": {
     "name": "Знамя, усыпанное звёздами",
-    "wikidata": "Q44696"
+    "wikidata": "Q44696",
+    "audio": {
+     "file": "Star Spangled Banner instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Star_Spangled_Banner_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/65/Star_Spangled_Banner_instrumental.ogg/Star_Spangled_Banner_instrumental.ogg.mp3",
+     "duration": 78
+    }
    },
    "population": {
     "value": 341784857,
@@ -5070,7 +6096,13 @@
    },
    "anthem": {
     "name": "Уругвайцы, отчизна либо могила!",
-    "wikidata": "Q336306"
+    "wikidata": "Q336306",
+    "audio": {
+     "file": "HimnoNacionalUruguay.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/HimnoNacionalUruguay.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/bb/HimnoNacionalUruguay.ogg/HimnoNacionalUruguay.ogg.mp3",
+     "duration": 271
+    }
    },
    "population": {
     "value": 3384688,
@@ -5093,7 +6125,13 @@
    },
    "anthem": {
     "name": "Гимн Узбекистана",
-    "wikidata": "Q120143"
+    "wikidata": "Q120143",
+    "audio": {
+     "file": "Uzbekistan anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Uzbekistan_anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/af/Uzbekistan_anthem.ogg/Uzbekistan_anthem.ogg.mp3",
+     "duration": 149
+    }
    },
    "population": {
     "value": 37053428,
@@ -5116,7 +6154,13 @@
    },
    "anthem": {
     "name": "Понтификальный гимн и марш",
-    "wikidata": "Q190226"
+    "wikidata": "Q190226",
+    "audio": {
+     "file": "United States Navy Band - Inno e Marcia Pontificale.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/United_States_Navy_Band_-_Inno_e_Marcia_Pontificale.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d1/United_States_Navy_Band_-_Inno_e_Marcia_Pontificale.ogg/United_States_Navy_Band_-_Inno_e_Marcia_Pontificale.ogg.mp3",
+     "duration": 193
+    }
    },
    "population": {
     "value": 949,
@@ -5135,7 +6179,13 @@
    },
    "anthem": {
     "name": "Сент-Винсент, такая прекрасная земля",
-    "wikidata": "Q1064024"
+    "wikidata": "Q1064024",
+    "audio": {
+     "file": "National anthem of Saint Vincent and the Grenadines, performed by the United States Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/National_anthem_of_Saint_Vincent_and_the_Grenadines%2C_performed_by_the_United_States_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b3/National_anthem_of_Saint_Vincent_and_the_Grenadines%2C_performed_by_the_United_States_Navy_Band.oga/National_anthem_of_Saint_Vincent_and_the_Grenadines%2C_performed_by_the_United_States_Navy_Band.oga.mp3",
+     "duration": 51
+    }
    },
    "population": {
     "value": 99924,
@@ -5158,7 +6208,13 @@
    },
    "anthem": {
     "name": "Слава храброму народу",
-    "wikidata": "Q208153"
+    "wikidata": "Q208153",
+    "audio": {
+     "file": "Gloria al Bravo Pueblo instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Gloria_al_Bravo_Pueblo_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6f/Gloria_al_Bravo_Pueblo_instrumental.ogg/Gloria_al_Bravo_Pueblo_instrumental.ogg.mp3",
+     "duration": 91
+    }
    },
    "population": {
     "value": 28516896,
@@ -5202,7 +6258,13 @@
    },
    "anthem": {
     "name": "Марш Виргинских островов",
-    "wikidata": "Q1209589"
+    "wikidata": "Q1209589",
+    "audio": {
+     "file": "Regional anthem of the United States Virgin Islands.wav",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Regional_anthem_of_the_United_States_Virgin_Islands.wav",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/74/Regional_anthem_of_the_United_States_Virgin_Islands.wav/Regional_anthem_of_the_United_States_Virgin_Islands.wav.mp3",
+     "duration": 144
+    }
    },
    "population": {
     "value": 103792,
@@ -5225,7 +6287,13 @@
    },
    "anthem": {
     "name": "Марш наступающей армии",
-    "wikidata": "Q208016"
+    "wikidata": "Q208016",
+    "audio": {
+     "file": "Vietnamese Tiến Quân Ca.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Vietnamese_Ti%E1%BA%BFn_Qu%C3%A2n_Ca.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c0/Vietnamese_Ti%E1%BA%BFn_Qu%C3%A2n_Ca.ogg/Vietnamese_Ti%E1%BA%BFn_Qu%C3%A2n_Ca.ogg.mp3",
+     "duration": 62
+    }
    },
    "population": {
     "value": 101598527,
@@ -5248,7 +6316,13 @@
    },
    "anthem": {
     "name": "Мы, мы, мы",
-    "wikidata": "Q272751"
+    "wikidata": "Q272751",
+    "audio": {
+     "file": "United States Navy Band - Yumi, Yumi, Yumi.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/United_States_Navy_Band_-_Yumi%2C_Yumi%2C_Yumi.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/United_States_Navy_Band_-_Yumi%2C_Yumi%2C_Yumi.ogg/United_States_Navy_Band_-_Yumi%2C_Yumi%2C_Yumi.ogg.mp3",
+     "duration": 59
+    }
    },
    "population": {
     "value": 335169,
@@ -5272,7 +6346,13 @@
    },
    "anthem": {
     "name": "Марсельеза",
-    "wikidata": "Q41180"
+    "wikidata": "Q41180",
+    "audio": {
+     "file": "La Marseillaise.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/La_Marseillaise.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/30/La_Marseillaise.ogg/La_Marseillaise.ogg.mp3",
+     "duration": 79
+    }
    },
    "population": {
     "value": 11558,
@@ -5314,7 +6394,13 @@
    },
    "anthem": {
     "name": "О мир, повторяй мой гимн!",
-    "wikidata": "Q203048"
+    "wikidata": "Q203048",
+    "audio": {
+     "file": "National Anthem of the Republic of Yemen.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/National_Anthem_of_the_Republic_of_Yemen.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/35/National_Anthem_of_the_Republic_of_Yemen.oga/National_Anthem_of_the_Republic_of_Yemen.oga.mp3",
+     "duration": 95
+    }
    },
    "population": {
     "value": 41773878,
@@ -5337,7 +6423,13 @@
    },
    "anthem": {
     "name": "Боже, благослови Африку / Голос Южной Африки",
-    "wikidata": "Q231725"
+    "wikidata": "Q231725",
+    "audio": {
+     "file": "South African national anthem.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/South_African_national_anthem.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1d/South_African_national_anthem.oga/South_African_national_anthem.oga.mp3",
+     "duration": 123
+    }
    },
    "population": {
     "value": 64747319,
@@ -5360,7 +6452,13 @@
    },
    "anthem": {
     "name": "Стой и пой о Замбии, гордой и свободной",
-    "wikidata": "Q463375"
+    "wikidata": "Q463375",
+    "audio": {
+     "file": "National anthem of Zambia.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/National_anthem_of_Zambia.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/25/National_anthem_of_Zambia.oga/National_anthem_of_Zambia.oga.mp3",
+     "duration": 117
+    }
    },
    "population": {
     "value": 21913874,
@@ -5382,7 +6480,13 @@
     "code": "ZWG"
    },
    "anthem": {
-    "name": "Гимн Зимбабве"
+    "name": "Гимн Зимбабве",
+    "audio": {
+     "file": "National Anthem of Zimbabwe.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/National_Anthem_of_Zimbabwe.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/97/National_Anthem_of_Zimbabwe.ogg/National_Anthem_of_Zimbabwe.ogg.mp3",
+     "duration": 97
+    }
    },
    "population": {
     "value": 16950795,

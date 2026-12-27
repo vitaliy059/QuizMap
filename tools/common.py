@@ -1,8 +1,10 @@
 """Shared paths, cached downloads and the country id rule."""
 
 import json
+import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -19,6 +21,12 @@ NATURAL_EARTH_URL = (
     "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/" + NATURAL_EARTH
 )
 USER_AGENT = "QuizMapDataBuilder/0.1 (personal study project; python-urllib)"
+# ё goes the way of е: Russian texts use them interchangeably, and an address must not depend on that.
+LATIN = str.maketrans({
+    "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "e", "ж": "zh", "з": "z", "и": "i", "й": "y",
+    "к": "k", "л": "l", "м": "m", "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u", "ф": "f",
+    "х": "kh", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "shch", "ъ": "", "ы": "y", "ь": "", "э": "e", "ю": "yu", "я": "ya",
+})
 
 
 def fetch(url: str, cache_name: str) -> str:
@@ -27,16 +35,16 @@ def fetch(url: str, cache_name: str) -> str:
     if not path.exists():
         CACHE.mkdir(exist_ok=True)
         request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-        for attempt in range(5):
+        for attempt in range(8):
             try:
                 with urllib.request.urlopen(request, timeout=90) as response:
                     path.write_bytes(response.read())
                 break
             except urllib.error.HTTPError as error:
                 # Public APIs throttle bursts; anything else is a real failure.
-                if error.code not in (429, 502, 503, 504) or attempt == 4:
+                if error.code not in (429, 502, 503, 504) or attempt == 7:
                     raise
-                time.sleep(int(error.headers.get("Retry-After") or 5 * (attempt + 1)))
+                time.sleep(max(int(error.headers.get("Retry-After") or 0), 5 * (attempt + 1)))
     return path.read_text(encoding="utf-8")
 
 
@@ -55,6 +63,14 @@ def country_id(props: dict) -> str:
     if code in ("-99", "XK") or (code == "AU" and props["ADM0_A3"] != "AUS"):
         return props["ADM0_A3"].lower()
     return code.lower()
+
+
+def slug(name: str) -> str:
+    """A Russian name as lowercase Latin letters, digits and hyphens. Empty if nothing in it can be transliterated."""
+    # й and ё have to be single characters for the table; foreign letters (é) only lose their accents.
+    latin = unicodedata.normalize("NFC", name).lower().translate(LATIN)
+    latin = re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFKD", latin))
+    return re.sub(r"[^a-z0-9]+", "-", latin).strip("-")
 
 
 def write_json(path: Path, value, **kwargs) -> None:

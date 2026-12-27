@@ -5,13 +5,14 @@ An artifact version holds at most 512 files, so a file per country does not fit.
 
 import json
 import sys
+from collections import defaultdict
 
-from common import DATA, ROOT, natural_earth_features, write_json
+from common import DATA, ROOT, natural_earth_features, slug, write_json
 
 SOURCES = ROOT / "content" / "facts"
 SIGHT_IMAGES = ROOT / "content" / "sight_images.json"
 PACKS = DATA / "facts"
-MAX_PACK_KB = 350
+MAX_PACK_KB = 600
 
 # Neighbours share a pack: whoever browses a region downloads it once.
 PACK_BY_SUBREGION = {
@@ -24,11 +25,11 @@ PACK_BY_SUBREGION = {
     "Eastern Asia": "asia-central",
     "Southern Asia": "asia-south",
     "South-Eastern Asia": "asia-south",
-    "Northern Africa": "africa",
-    "Western Africa": "africa",
-    "Middle Africa": "africa",
-    "Eastern Africa": "africa",
-    "Southern Africa": "africa",
+    "Northern Africa": "africa-north-west",
+    "Western Africa": "africa-north-west",
+    "Middle Africa": "africa-south-east",
+    "Eastern Africa": "africa-south-east",
+    "Southern Africa": "africa-south-east",
     "Northern America": "america-north",
     "Central America": "america-north",
     "Caribbean": "america-north",
@@ -39,7 +40,13 @@ PACK_BY_SUBREGION = {
     "Polynesia": "oceania",
 }
 # Natural Earth files these islands under "Seven seas" instead of a subregion.
-PACK_BY_ID = {"gs": "america-south", "hm": "africa", "io": "africa", "ioa": "asia-south", "tf": "africa"}
+PACK_BY_ID = {
+    "gs": "america-south",
+    "hm": "africa-south-east",
+    "io": "africa-south-east",
+    "ioa": "asia-south",
+    "tf": "africa-south-east",
+}
 
 
 def sight_images() -> dict[str, str]:
@@ -47,14 +54,42 @@ def sight_images() -> dict[str, str]:
     return json.loads(SIGHT_IMAGES.read_text(encoding="utf-8")) if SIGHT_IMAGES.is_file() else {}
 
 
-def published(content: dict, images: dict[str, str]) -> dict:
-    """The facts without their sources, which the page does not show, and the sights with their photos."""
+def sight_ids(country: str, content: dict) -> dict[tuple[str | None, str], str]:
+    """Ids for the page address, by city (None for the country's own sights) and name.
 
-    def strip(facts: list[dict]) -> list[dict]:
-        return [{key: value for key, value in fact.items() if key != "source"} for fact in facts]
+    They depend on names only, never on the order in the file: a link must survive an edit of the list.
+    """
+    by_slug = defaultdict(list)
+    for city, sights in ((None, content.get("sights", [])), *content.get("citySights", {}).items()):
+        for sight in sights:
+            if not (name_slug := slug(sight["name"])):
+                sys.exit(f"facts/{country}.json: cannot make an id from the sight name '{sight['name']}'")
+            by_slug[name_slug].append((city, sight["name"]))
+    by_id = defaultdict(list)
+    for name_slug, places in by_slug.items():
+        for city, name in places:
+            # All namesakes get their city, not just the second one: "second" would depend on the order.
+            suffix = f"-{city}" if city and len(places) > 1 else ""
+            by_id[f"{country}-{name_slug}{suffix}"].append((city, name))
+    return {
+        place: id_ if number == 1 else f"{id_}-{number}"
+        for id_, places in by_id.items()
+        for number, place in enumerate(sorted(places, key=lambda place: place[1]), 1)
+    }
 
-    def illustrate(sights: list[dict]) -> list[dict]:
-        return [s | {"image": images[s["wiki"]]} if s.get("wiki") in images else s for s in sights]
+
+def published(country: str, content: dict, images: dict[str, str]) -> dict:
+    """The entries without their sources, which the page does not show; the sights also get ids and photos."""
+    ids = sight_ids(country, content)
+
+    def strip(entries: list[dict]) -> list[dict]:
+        return [{key: value for key, value in entry.items() if key != "source"} for entry in entries]
+
+    def complete(sights: list[dict], city: str | None = None) -> list[dict]:
+        return [
+            {"id": ids[city, s["name"]]} | s | ({"image": images[s["wiki"]]} if s.get("wiki") in images else {})
+            for s in strip(sights)
+        ]
 
     result = dict(content)
     if "country" in content:
@@ -62,9 +97,9 @@ def published(content: dict, images: dict[str, str]) -> dict:
     if "cities" in content:
         result["cities"] = {city: strip(facts) for city, facts in content["cities"].items()}
     if "sights" in content:
-        result["sights"] = illustrate(content["sights"])
+        result["sights"] = complete(content["sights"])
     if "citySights" in content:
-        result["citySights"] = {city: illustrate(sights) for city, sights in content["citySights"].items()}
+        result["citySights"] = {city: complete(sights, city) for city, sights in content["citySights"].items()}
     return result
 
 
@@ -75,7 +110,7 @@ def main() -> None:
     for path in sorted(SOURCES.glob("*.json")):
         id_ = path.stem
         index[id_] = PACK_BY_ID.get(id_) or PACK_BY_SUBREGION[subregions[id_]]
-        packs.setdefault(index[id_], {})[id_] = published(json.loads(path.read_text(encoding="utf-8")), images)
+        packs.setdefault(index[id_], {})[id_] = published(id_, json.loads(path.read_text(encoding="utf-8")), images)
 
     # Packs of an earlier grouping would stay published otherwise.
     for path in PACKS.glob("*.json"):

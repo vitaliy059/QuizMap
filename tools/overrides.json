@@ -53,6 +53,7 @@
   "kr": {"name": "Южная Корея", "anthem": {"name": "Эгукка", "wikidata": "Q193233"}, "_why": "anthem: the infobox gives two translations instead of the name"},
   "kz": {"anthem": {"name": "Менің Қазақстаным («Мой Казахстан»)", "wikidata": "Q754928"}, "_why": "anthem: known in Kazakhstan by the original title"},
   "lc": {"anthem": {"name": "Сыновья и дочери Сент-Люсии", "wikidata": "Q876575"}, "_why": "anthem: no infobox name, taken from the text"},
+  "li": {"anthem": {"name": "Над молодым Рейном", "wikidata": "Q193873", "audio": null}, "_why": "anthem: the recording in Wikidata is the British anthem, which only shares the melody"},
   "lk": {"capital": "Шри-Джаяварденепура-Котте"},
   "ls": {"currency": {"name": "лоти", "code": "LSL"}},
   "ma": {"anthem": {"name": "Гимн шерифов", "wikidata": "Q238826"}, "_why": "anthem: capital letter in the infobox"},

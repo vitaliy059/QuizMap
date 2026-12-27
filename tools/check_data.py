@@ -3,12 +3,13 @@
 import json
 import re
 import sys
+from collections import Counter
 from itertools import pairwise
 from math import cos, hypot, inf, radians
 
 from build_countries import NO_CARD
 from build_facts import PACKS, SOURCES, published, sight_images
-from common import DATA
+from common import DATA, slug
 
 KINDS = {"un", "observer", "partial", "dependency"}
 # The 1:50m coastline cuts off harbours and small islands; a wrong Wikidata match is much farther away.
@@ -16,9 +17,11 @@ COAST_TOLERANCE_KM = 10
 
 TOPICS = {"история", "география", "культура", "природа", "экономика", "политика", "люди", "спорт", "наука", "символы"}
 SOURCE = re.compile(r"https://(ru|en)\.wikipedia\.org/wiki/(\S+)")
+ANCHOR = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 # [[article]] or [[article|the word as it stands in the sentence]]
 TERM = re.compile(r"\[\[([^\[\]|]*[^\[\]|\s][^\[\]|]*)(?:\|([^\[\]|]*[^\[\]|\s][^\[\]|]*))?\]\]")
 MAX_FACT_LENGTH = 350
+MAX_DESCRIPTION_LENGTH = 600
 MAX_TERMS = 2
 MAX_NOTE_LENGTH = 100
 
@@ -63,9 +66,25 @@ def distance_km(lon: float, lat: float, rings: list[list[tuple[float, float]]]) 
     return 0 if inside else nearest * 111.2
 
 
-def bad_image(image) -> bool:
+def bad_file_name(name) -> bool:
     """The page builds the address itself, so only a bare Commons file name works."""
-    return not isinstance(image, str) or not image.strip() or image.startswith("File:") or "http" in image
+    return not isinstance(name, str) or not name.strip() or name.startswith("File:") or "http" in name
+
+
+def check_audio(audio) -> list[str]:
+    if not isinstance(audio, dict):
+        return ["not an object"]
+    problems = [f"unexpected field '{field}'" for field in sorted(audio.keys() - {"file", "url", "mp3", "duration"})]
+    if bad_file_name(audio.get("file")):
+        problems.append(f"file is not a Commons file name: {audio.get('file')}")
+    problems += [
+        f"{field} is not an address on upload.wikimedia.org: {audio.get(field)}"
+        for field in ("url", "mp3")
+        if (field == "url" or field in audio) and not str(audio.get(field)).startswith("https://upload.wikimedia.org/")
+    ]
+    if type(audio.get("duration")) is not int or audio["duration"] <= 0:
+        problems.append(f"duration is not a positive whole number: {audio.get('duration')}")
+    return problems
 
 
 def check_cities(cities: list[dict], countries: list[dict], topology: dict) -> tuple[list[str], list[str]]:
@@ -82,13 +101,13 @@ def check_cities(cities: list[dict], countries: list[dict], topology: dict) -> t
     warnings = []
     for city in cities:
         id_, country, lat, lon = city["id"], city["country"], city["lat"], city["lon"]
-        if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", id_):
+        if not ANCHOR.fullmatch(id_):
             problems.append(f"{id_}: a city id must fit the URL anchor")
         if city["rank"] not in (1, 2, 3):
             problems.append(f"{id_}: unknown rank {city['rank']}")
         if not (-90 <= lat <= 90 and -180 <= lon <= 180):
             problems.append(f"{id_}: coordinates out of range")
-        if "image" in city and bad_image(city["image"]):
+        if "image" in city and bad_file_name(city["image"]):
             problems.append(f"{id_}: image is not a Commons file name: {city['image']}")
         if country not in known:
             problems.append(f"{id_}: unknown country {country}")
@@ -97,34 +116,45 @@ def check_cities(cities: list[dict], countries: list[dict], topology: dict) -> t
     return problems, warnings
 
 
-def check_fact(fact, is_country: bool) -> tuple[list[str], list[str]]:
-    fields = {"text", "source"} | ({"topic"} if is_country else set())
-    if not isinstance(fact, dict):
-        return ["not an object"], []
-    problems = [f"unexpected field '{field}'" for field in sorted(fact.keys() - fields)]
-    text, source, topic = fact.get("text"), fact.get("source"), fact.get("topic")
-    if not isinstance(source, str) or not SOURCE.fullmatch(source):
-        problems.append(f"source is not a ru/en Wikipedia article address: {source}")
-    if is_country and (not isinstance(topic, str) or topic not in TOPICS):
-        problems.append(f"unknown topic {topic}")
+def check_source(source) -> list[str]:
+    if isinstance(source, str) and SOURCE.fullmatch(source):
+        return []
+    return [f"source is not a ru/en Wikipedia article address: {source}"]
+
+
+def check_text(text, max_length: int) -> tuple[list[str], list[str]]:
     if not isinstance(text, str) or not text.strip():
-        return [*problems, "no text"], []
+        return ["no text"], []
+    problems, warnings = [], []
     # Whatever brackets survive the removal of well-formed terms are broken; "[]" is left by "[[[a]]]".
     if re.search(r"\[\[|\]\]|\[\]", TERM.sub("", text)):
         problems.append(f"broken [[term]] markup: {text}")
-    warnings = []
     # Readers see the text without markup, so that is what has to be short.
-    if (length := len(TERM.sub(lambda term: term[2] or term[1], text))) > MAX_FACT_LENGTH:
+    if (length := len(TERM.sub(lambda term: term[2] or term[1], text))) > max_length:
         warnings.append(f"{length} characters long")
     if (terms := len(TERM.findall(text))) > MAX_TERMS:
         warnings.append(f"{terms} marked terms")
     return problems, warnings
 
 
+def check_fact(fact, is_country: bool) -> tuple[list[str], list[str]]:
+    fields = {"text", "source"} | ({"topic"} if is_country else set())
+    if not isinstance(fact, dict):
+        return ["not an object"], []
+    problems = [f"unexpected field '{field}'" for field in sorted(fact.keys() - fields)]
+    problems += check_source(fact.get("source"))
+    topic = fact.get("topic")
+    if is_country and (not isinstance(topic, str) or topic not in TOPICS):
+        problems.append(f"unknown topic {topic}")
+    text_problems, warnings = check_text(fact.get("text"), MAX_FACT_LENGTH)
+    return problems + text_problems, warnings
+
+
 def check_sight(sight) -> tuple[list[str], list[str]]:
     if not isinstance(sight, dict):
         return ["not an object"], []
-    problems = [f"unexpected field '{field}'" for field in sorted(sight.keys() - {"name", "wiki", "note"})]
+    fields = {"name", "wiki", "note", "description", "source"}
+    problems = [f"unexpected field '{field}'" for field in sorted(sight.keys() - fields)]
     problems += [
         f"empty or non-text {field}"
         for field in ("name", "wiki", "note")
@@ -132,17 +162,28 @@ def check_sight(sight) -> tuple[list[str], list[str]]:
     ]
     if re.search(r"http|[\[\]]", str(sight.get("wiki", ""))):
         problems.append(f"wiki must be a plain article title: {sight['wiki']}")
-    length = len(str(sight.get("note", "")))
-    return problems, [f"note is {length} characters long"] if length > MAX_NOTE_LENGTH else []
+    name = sight.get("name")
+    if isinstance(name, str) and name.strip() and not slug(name):
+        problems.append(f"no id can be made from the name: {name}")
+    warnings = []
+    if (length := len(str(sight.get("note", "")))) > MAX_NOTE_LENGTH:
+        warnings.append(f"note is {length} characters long")
+    if "source" in sight:
+        problems += check_source(sight["source"])
+    if "description" in sight:
+        text_problems, text_warnings = check_text(sight["description"], MAX_DESCRIPTION_LENGTH)
+        problems += [f"description: {problem}" for problem in text_problems]
+        warnings += [f"description: {warning}" for warning in text_warnings]
+    return problems, warnings
 
 
 def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], list[str], str]:
     known = {country["id"] for country in countries}
     city_country = {city["id"]: city["country"] for city in cities}
     images = sight_images()
-    problems = [f"sight_images.json: {title}: bad file name {name}" for title, name in images.items() if bad_image(name)]
+    problems = [f"sight_images.json: {title}: bad file name {name}" for title, name in images.items() if bad_file_name(name)]
     warnings = []
-    with_article = with_image = 0
+    with_article = with_image = with_description = 0
     totals = dict.fromkeys(("country", "cities", "sights", "citySights"), 0)
     # Which countries or cities have at least one entry under each key.
     covered = {key: set() for key in totals}
@@ -189,9 +230,10 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
                 entry_problems, entry_warnings = check_fact(entry, key == "country") if is_fact else check_sight(entry)
                 problems += [f"{name}: {place}: {problem}" for problem in entry_problems]
                 warnings += [f"{name}: {place}: {warning}" for warning in entry_warnings]
-                if not is_fact and isinstance(entry, dict) and "wiki" in entry:
-                    with_article += 1
-                    with_image += entry["wiki"] in images
+                if not is_fact and isinstance(entry, dict):
+                    with_article += "wiki" in entry
+                    with_image += entry.get("wiki") in images
+                    with_description += "description" in entry
                 field = "text" if is_fact else "name"
                 value = entry.get(field) if isinstance(entry, dict) else None
                 if isinstance(value, str) and value.strip():
@@ -208,7 +250,8 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
         f"{len(city_country.keys() - covered['cities'])} cities without facts\n"
         f"sights: {totals['sights']} in countries, {totals['citySights']} in cities; "
         f"{len(city_country.keys() - covered['citySights'])} cities without sights\n"
-        f"sight photos: {with_image} of {with_article} sights with an article"
+        f"sight photos: {with_image} of {with_article} sights with an article\n"
+        f"sight descriptions: {with_description} of {totals['sights'] + totals['citySights']} sights"
     )
     return problems, warnings, summary
 
@@ -230,7 +273,7 @@ def check_packs() -> list[str]:
             problems.append(f"facts/{id_}.json: pack data/facts/{pack}.json does not exist")
         elif id_ not in packs[pack]:
             problems.append(f"facts/{id_}.json: not in its pack data/facts/{pack}.json")
-        elif packs[pack][id_] != published(json.loads(path.read_text(encoding="utf-8")), images):
+        elif packs[pack][id_] != published(id_, json.loads(path.read_text(encoding="utf-8")), images):
             problems.append(f"facts/{id_}.json: data/facts/{pack}.json is out of date")
     problems += [f"data/facts/index.json: {id_} has no source file" for id_ in sorted(index.keys() - sources.keys())]
     problems += [
@@ -239,7 +282,18 @@ def check_packs() -> list[str]:
         for id_ in sorted(countries)
         if index.get(id_) != pack
     ]
-    return [f"{problem}, run build_facts.py" for problem in problems]
+    problems = [f"{problem}, run build_facts.py" for problem in problems]
+    # Rebuilding does not help here: the names in the sources have to change.
+    ids = Counter(
+        sight.get("id")
+        for countries in packs.values()
+        for content in countries.values()
+        for sights in (content.get("sights", []), *content.get("citySights", {}).values())
+        for sight in sights
+    )
+    problems += [f"data/facts: duplicate sight id {id_}" for id_, count in ids.items() if count > 1]
+    problems += [f"data/facts: sight id {i} does not fit the URL anchor" for i in ids if not ANCHOR.fullmatch(str(i))]
+    return problems
 
 
 def main() -> None:
@@ -273,6 +327,8 @@ def main() -> None:
                 problems.append(f"{id_}: implausible {field}")
         if "anthem" in country and not str(country["anthem"].get("name") or "").strip():
             problems.append(f"{id_}: anthem without a name")
+        if "audio" in country.get("anthem", {}):
+            problems += [f"{id_}: anthem audio: {problem}" for problem in check_audio(country["anthem"]["audio"])]
 
     if (un_members := sum(c.get("kind") == "un" for c in countries)) != 193:
         problems.append(f"{un_members} UN members instead of 193")
@@ -298,6 +354,8 @@ def main() -> None:
         print(f"without {field} ({len(missing)}): {' '.join(missing)}")
     anthems = [c["anthem"] for c in countries if "anthem" in c]
     print(f"anthems: {len(anthems)} countries, {sum('wikidata' in a for a in anthems)} with an article")
+    recordings = [a["audio"] for a in anthems if "audio" in a]
+    print(f"anthem recordings: {len(recordings)} countries, {sum('mp3' in r for r in recordings)} with an MP3")
     print(f"city photos: {sum('image' in c for c in cities)} of {len(cities)}")
     print(facts_summary)
     sys.exit(bool(problems))
