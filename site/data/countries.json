@@ -123,7 +123,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 16293,
@@ -259,7 +265,13 @@
    },
    "anthem": {
     "name": "Американское Самоа",
-    "wikidata": "Q179197"
+    "wikidata": "Q179197",
+    "audio": {
+     "file": "Anthem of American Samoa (Instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Anthem_of_American_Samoa_%28Instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/2a/Anthem_of_American_Samoa_%28Instrumental%29.ogg/Anthem_of_American_Samoa_%28Instrumental%29.ogg.mp3",
+     "duration": 127
+    }
    },
    "population": {
     "value": 46029,
@@ -536,7 +548,13 @@
    },
    "anthem": {
     "name": "Одна ночь",
-    "wikidata": "Q464551"
+    "wikidata": "Q464551",
+    "audio": {
+     "file": "National anthem of Burkina Faso.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/National_anthem_of_Burkina_Faso.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/National_anthem_of_Burkina_Faso.oga/National_anthem_of_Burkina_Faso.oga.mp3",
+     "duration": 107
+    }
    },
    "population": {
     "value": 24074580,
@@ -702,7 +720,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 64555,
@@ -841,7 +865,13 @@
    },
    "anthem": {
     "name": "Королевство дракона-громовержца",
-    "wikidata": "Q235441"
+    "wikidata": "Q235441",
+    "audio": {
+     "file": "National Anthem of Bhutan “Druk tsendhen”.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Anthem_of_Bhutan_%E2%80%9CDruk_tsendhen%E2%80%9D.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/National_Anthem_of_Bhutan_%E2%80%9CDruk_tsendhen%E2%80%9D.ogg/National_Anthem_of_Bhutan_%E2%80%9CDruk_tsendhen%E2%80%9D.ogg.mp3",
+     "duration": 104
+    }
    },
    "population": {
     "value": 796682,
@@ -980,7 +1010,13 @@
    },
    "anthem": {
     "name": "Восстаньте, конголезцы",
-    "wikidata": "Q222294"
+    "wikidata": "Q222294",
+    "audio": {
+     "file": "Debout Congolais.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Debout_Congolais.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8a/Debout_Congolais.ogg/Debout_Congolais.ogg.mp3",
+     "duration": 89
+    }
    },
    "population": {
     "value": 112832473,
@@ -1088,7 +1124,13 @@
     "code": "XOF"
    },
    "anthem": {
-    "name": "Песнь Абиджана"
+    "name": "Песнь Абиджана",
+    "audio": {
+     "file": "United States Navy Band - National Anthem of Côte D'Ivoire \"L'Abidjanaise\".ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/United_States_Navy_Band_-_National_Anthem_of_C%C3%B4te_D%27Ivoire_%22L%27Abidjanaise%22.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/67/United_States_Navy_Band_-_National_Anthem_of_C%C3%B4te_D%27Ivoire_%22L%27Abidjanaise%22.ogg/United_States_Navy_Band_-_National_Anthem_of_C%C3%B4te_D%27Ivoire_%22L%27Abidjanaise%22.ogg.mp3",
+     "duration": 69
+    }
    },
    "population": {
     "value": 32711547,
@@ -1189,7 +1231,13 @@
    },
    "anthem": {
     "name": "Марш добровольцев",
-    "wikidata": "Q156136"
+    "wikidata": "Q156136",
+    "audio": {
+     "file": "March of the Volunteers instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/March_of_the_Volunteers_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/March_of_the_Volunteers_instrumental.ogg/March_of_the_Volunteers_instrumental.ogg.mp3",
+     "duration": 44
+    }
    },
    "population": {
     "value": 1406585000,
@@ -1744,7 +1792,13 @@
    },
    "anthem": {
     "name": "Королевский марш",
-    "wikidata": "Q130940"
+    "wikidata": "Q130940",
+    "audio": {
+     "file": "Marcha Real-Royal March by US Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Marcha_Real-Royal_March_by_US_Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c8/Marcha_Real-Royal_March_by_US_Navy_Band.ogg/Marcha_Real-Royal_March_by_US_Navy_Band.ogg.mp3",
+     "duration": 62
+    }
    },
    "population": {
     "value": 49359198,
@@ -1855,7 +1909,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 3662,
@@ -1991,7 +2051,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 69502000,
@@ -2073,7 +2139,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 67787,
@@ -2122,7 +2194,13 @@
    },
    "anthem": {
     "name": "Наша страна, ставшая такой старой",
-    "wikidata": "Q223537"
+    "wikidata": "Q223537",
+    "audio": {
+     "file": "Nunarput.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Nunarput.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e1/Nunarput.ogg/Nunarput.ogg.mp3",
+     "duration": 39
+    }
    },
    "population": {
     "value": 56831,
@@ -2145,7 +2223,13 @@
    },
    "anthem": {
     "name": "За Гамбию, нашу Родину",
-    "wikidata": "Q273244"
+    "wikidata": "Q273244",
+    "audio": {
+     "file": "For The Gambia Our Homeland (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/For_The_Gambia_Our_Homeland_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/05/For_The_Gambia_Our_Homeland_%28instrumental%29.ogg/For_The_Gambia_Our_Homeland_%28instrumental%29.ogg.mp3",
+     "duration": 80
+    }
    },
    "population": {
     "value": 2822093,
@@ -2256,7 +2340,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 35,
@@ -2305,7 +2395,13 @@
    },
    "anthem": {
     "name": "Встаньте, гуамцы",
-    "wikidata": "Q646622"
+    "wikidata": "Q646622",
+    "audio": {
+     "file": "Stand Ye Guamanians.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Stand_Ye_Guamanians.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1b/Stand_Ye_Guamanians.oga/Stand_Ye_Guamanians.oga.mp3",
+     "duration": 48
+    }
    },
    "population": {
     "value": 168999,
@@ -2380,7 +2476,13 @@
    },
    "anthem": {
     "name": "Марш добровольцев",
-    "wikidata": "Q156136"
+    "wikidata": "Q156136",
+    "audio": {
+     "file": "March of the Volunteers instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/March_of_the_Volunteers_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/March_of_the_Volunteers_instrumental.ogg/March_of_the_Volunteers_instrumental.ogg.mp3",
+     "duration": 44
+    }
    },
    "population": {
     "value": 7498900,
@@ -2672,7 +2774,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 3000,
@@ -2702,7 +2810,13 @@
    },
    "anthem": {
     "name": "Моя Родина",
-    "wikidata": "Q217987"
+    "wikidata": "Q217987",
+    "audio": {
+     "file": "United States Navy Band - Mawtini.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/United_States_Navy_Band_-_Mawtini.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/16/United_States_Navy_Band_-_Mawtini.ogg/United_States_Navy_Band_-_Mawtini.ogg.mp3",
+     "duration": 105
+    }
    },
    "population": {
     "value": 47020774,
@@ -3005,7 +3119,13 @@
    },
    "anthem": {
     "name": "Встань, Кирибати",
-    "wikidata": "Q1045701"
+    "wikidata": "Q1045701",
+    "audio": {
+     "file": "Kiribati Anthem Performed by US Navy Band.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Kiribati_Anthem_Performed_by_US_Navy_Band.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/20/Kiribati_Anthem_Performed_by_US_Navy_Band.oga/Kiribati_Anthem_Performed_by_US_Navy_Band.oga.mp3",
+     "duration": 45
+    }
    },
    "population": {
     "value": 136488,
@@ -3193,7 +3313,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 75844,
@@ -3332,7 +3458,13 @@
    },
    "anthem": {
     "name": "Над молодым Рейном",
-    "wikidata": "Q193873"
+    "wikidata": "Q193873",
+    "audio": {
+     "file": "Oben am jungen Rhein, by the U.S. Navy Band.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Oben_am_jungen_Rhein%2C_by_the_U.S._Navy_Band.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/61/Oben_am_jungen_Rhein%2C_by_the_U.S._Navy_Band.ogg/Oben_am_jungen_Rhein%2C_by_the_U.S._Navy_Band.ogg.mp3",
+     "duration": 84
+    }
    },
    "population": {
     "value": 41057,
@@ -3616,7 +3748,13 @@
    },
    "anthem": {
     "name": "Наш язык",
-    "wikidata": "Q242744"
+    "wikidata": "Q242744",
+    "audio": {
+     "file": "Imnul Republicii Moldova US NAVY.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Imnul_Republicii_Moldova_US_NAVY.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ad/Imnul_Republicii_Moldova_US_NAVY.ogg/Imnul_Republicii_Moldova_US_NAVY.ogg.mp3",
+     "duration": 71
+    }
    },
    "population": {
     "value": 2377108,
@@ -3756,7 +3894,13 @@
    },
    "anthem": {
     "name": "Сегодня над Македонией",
-    "wikidata": "Q185128"
+    "wikidata": "Q185128",
+    "audio": {
+     "file": "North Macedonia's National Anthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/North_Macedonia%27s_National_Anthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8f/North_Macedonia%27s_National_Anthem.ogg/North_Macedonia%27s_National_Anthem.ogg.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 1820509,
@@ -3860,7 +4004,13 @@
    },
    "anthem": {
     "name": "Марш добровольцев",
-    "wikidata": "Q156136"
+    "wikidata": "Q156136",
+    "audio": {
+     "file": "March of the Volunteers instrumental.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/March_of_the_Volunteers_instrumental.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/March_of_the_Volunteers_instrumental.ogg/March_of_the_Volunteers_instrumental.ogg.mp3",
+     "duration": 44
+    }
    },
    "population": {
     "value": 685900,
@@ -3943,7 +4093,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 5440,
@@ -4194,7 +4350,13 @@
    },
    "anthem": {
     "name": "Давайте объединимся, давайте станем братьями",
-    "wikidata": "Q869165"
+    "wikidata": "Q869165",
+    "audio": {
+     "file": "Soyons unis, devenons frères.opus",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Soyons_unis%2C_devenons_fr%C3%A8res.opus",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f8/Soyons_unis%2C_devenons_fr%C3%A8res.opus/Soyons_unis%2C_devenons_fr%C3%A8res.opus.mp3",
+     "duration": 152
+    }
    },
    "population": {
     "value": 295333,
@@ -4603,7 +4765,13 @@
    },
    "anthem": {
     "name": "Встаньте, о сыны!",
-    "wikidata": "Q628682"
+    "wikidata": "Q628682",
+    "audio": {
+     "file": "O Arise, All You Sons (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/O_Arise%2C_All_You_Sons_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/2/29/O_Arise%2C_All_You_Sons_%28instrumental%29.ogg/O_Arise%2C_All_You_Sons_%28instrumental%29.ogg.mp3",
+     "duration": 58
+    }
    },
    "population": {
     "value": 10762817,
@@ -4847,7 +5015,13 @@
    },
    "anthem": {
     "name": "Гимн Палау",
-    "wikidata": "Q602974"
+    "wikidata": "Q602974",
+    "audio": {
+     "file": "Belau rekid (instrumental).oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Belau_rekid_%28instrumental%29.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8b/Belau_rekid_%28instrumental%29.oga/Belau_rekid_%28instrumental%29.oga.mp3",
+     "duration": 52
+    }
    },
    "population": {
     "value": 17663,
@@ -5213,7 +5387,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 5633,
@@ -5348,7 +5528,13 @@
    },
    "anthem": {
     "name": "Сыграйте на своих кора, ударьте в балафоны",
-    "wikidata": "Q336299"
+    "wikidata": "Q336299",
+    "audio": {
+     "file": "National Anthem of Senegal.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/National_Anthem_of_Senegal.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/National_Anthem_of_Senegal.ogg/National_Anthem_of_Senegal.ogg.mp3",
+     "duration": 56
+    }
    },
    "population": {
     "value": 18931966,
@@ -5399,7 +5585,13 @@
    },
    "anthem": {
     "name": "Живи для мира",
-    "wikidata": "Q1133287"
+    "wikidata": "Q1133287",
+    "audio": {
+     "file": "Samo ku waar - Anthem of Somaliland (Instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Samo_ku_waar_-_Anthem_of_Somaliland_%28Instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/73/Samo_ku_waar_-_Anthem_of_Somaliland_%28Instrumental%29.ogg/Samo_ku_waar_-_Anthem_of_Somaliland_%28Instrumental%29.ogg.mp3",
+     "duration": 136
+    }
    },
    "population": {
     "value": 6500000,
@@ -5621,7 +5813,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 46855,
@@ -5915,7 +6113,13 @@
    },
    "anthem": {
     "name": "Двигаясь от любви к свободе",
-    "wikidata": "Q849863"
+    "wikidata": "Q849863",
+    "audio": {
+     "file": "Forged from the Love of Liberty (instrumental).ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Forged_from_the_Love_of_Liberty_%28instrumental%29.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/ae/Forged_from_the_Love_of_Liberty_%28instrumental%29.ogg/Forged_from_the_Love_of_Liberty_%28instrumental%29.ogg.mp3",
+     "duration": 75
+    }
    },
    "population": {
     "value": 1367764,
@@ -5938,7 +6142,13 @@
    },
    "anthem": {
     "name": "Тувалу для Всевышнего",
-    "wikidata": "Q756708"
+    "wikidata": "Q756708",
+    "audio": {
+     "file": "Tuvalu mo te Atua.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Tuvalu_mo_te_Atua.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/Tuvalu_mo_te_Atua.ogg/Tuvalu_mo_te_Atua.ogg.mp3",
+     "duration": 63
+    }
    },
    "population": {
     "value": 9492,
@@ -6015,7 +6225,13 @@
    },
    "anthem": {
     "name": "Ещё не умерла Украины и слава, и воля",
-    "wikidata": "Q161744"
+    "wikidata": "Q161744",
+    "audio": {
+     "file": "National anthem of Ukraine, instrumental.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/National_anthem_of_Ukraine%2C_instrumental.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6d/National_anthem_of_Ukraine%2C_instrumental.oga/National_anthem_of_Ukraine%2C_instrumental.oga.mp3",
+     "duration": 80
+    }
    },
    "population": {
     "value": 38980376,
@@ -6238,7 +6454,13 @@
    },
    "anthem": {
     "name": "Боже, храни короля",
-    "wikidata": "Q40807"
+    "wikidata": "Q40807",
+    "audio": {
+     "file": "U.S. Navy Band - God Save the King.oga",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/U.S._Navy_Band_-_God_Save_the_King.oga",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/71/U.S._Navy_Band_-_God_Save_the_King.oga/U.S._Navy_Band_-_God_Save_the_King.oga.mp3",
+     "duration": 50
+    }
    },
    "population": {
     "value": 39732,
@@ -6371,7 +6593,13 @@
    },
    "anthem": {
     "name": "Флаг свободы",
-    "wikidata": "Q1061851"
+    "wikidata": "Q1061851",
+    "audio": {
+     "file": "SamoaAnthem.ogg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SamoaAnthem.ogg",
+     "mp3": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/ba/SamoaAnthem.ogg/SamoaAnthem.ogg.mp3",
+     "duration": 63
+    }
    },
    "population": {
     "value": 219306,

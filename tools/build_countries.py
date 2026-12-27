@@ -180,8 +180,8 @@ def commons_audio(files: list[str]) -> dict[str, dict]:
     return result
 
 
-def anthem_recordings(qids: list[str]) -> dict[str, dict]:
-    """A recording by the anthem's Wikidata id, where there is a usable one."""
+def wikidata_recordings(qids: list[str]) -> dict[str, str]:
+    """Commons file name by the anthem's Wikidata id."""
     sparql = RECORDINGS_QUERY % " ".join(f"wd:{qid}" for qid in qids)
     answer = ask_recordings("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(sparql))
     rows: dict[str, list[dict]] = {}
@@ -196,17 +196,10 @@ def anthem_recordings(qids: list[str]) -> dict[str, dict]:
         chosen[qid] = names[0]
         if len(names) > 1:
             print(f"{qid}: recording {names[0]}, not {', '.join(names[1:])}")
-    audio = commons_audio(sorted(set(chosen.values())))
-    result = {}
-    for qid, name in sorted(chosen.items()):
-        if audio[name]["duration"] in RECORDING_SECONDS:
-            result[qid] = audio[name]
-        else:
-            print(f"{qid}: rejected recording {name}, {audio[name]['duration']} s")
-    return result
+    return chosen
 
 
-def add_recordings(countries: list[dict], anthem_rows: dict[str, list[dict]]) -> None:
+def add_recordings(countries: list[dict], anthem_rows: dict[str, list[dict]], overrides: dict[str, dict]) -> None:
     items = {}
     for country in countries:
         if anthem := country.get("anthem"):
@@ -214,16 +207,21 @@ def add_recordings(countries: list[dict], anthem_rows: dict[str, list[dict]]) ->
             options = {row["anthem"] for row in best_ranked(anthem_rows.get(country["wikidata"], []))}
             if qid := anthem.get("wikidata") or (options.pop() if len(options) == 1 else None):
                 items[country["id"]] = qid
-    recordings = anthem_recordings(sorted(set(items.values())))
+    recordings = wikidata_recordings(sorted(set(items.values())))
+    files = {id_: recordings[qid] for id_, qid in items.items() if qid in recordings}
+    files |= {id_: fields["anthemAudio"] for id_, fields in overrides.items() if "anthemAudio" in fields}
+    # A null override means that the recording in Wikidata is a wrong one.
+    audio = commons_audio(sorted({name for name in files.values() if name}))
     missing = []
     for country in countries:
         if anthem := country.get("anthem"):
-            # The override wins here too; null means that the recording in Wikidata is a wrong one.
-            audio = anthem.pop("audio") if "audio" in anthem else recordings.get(items.get(country["id"]))
-            if audio:
-                anthem["audio"] = audio
-            else:
-                missing.append(country["id"])
+            name = files.get(country["id"])
+            if name and audio[name]["duration"] in RECORDING_SECONDS:
+                anthem["audio"] = audio[name]
+                continue
+            if name:
+                print(f"{country['id']}: rejected recording {name}, {audio[name]['duration']} s")
+            missing.append(country["id"])
     print(f"anthems without a recording ({len(missing)}): {' '.join(missing)}")
 
 
@@ -305,10 +303,13 @@ def main() -> None:
         country["wikidata"] = qid
 
         # A null override removes a field the sources get wrong.
-        country |= {k: v for k, v in overrides.get(id_, {}).items() if not k.startswith("_")}
+        # anthemAudio is only a file name; add_recordings turns it into anthem.audio.
+        country |= {
+            k: v for k, v in overrides.get(id_, {}).items() if not k.startswith("_") and k != "anthemAudio"
+        }
         countries.append({k: v for k, v in country.items() if v is not None})
 
-    add_recordings(countries, wikidata["anthems"])
+    add_recordings(countries, wikidata["anthems"], overrides)
 
     # "updated" is the age of the downloads, so a re-run from cache gives the same file.
     updated = date.fromtimestamp((CACHE / "wikidata_population.json").stat().st_mtime).isoformat()
