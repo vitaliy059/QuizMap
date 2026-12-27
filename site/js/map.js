@@ -11,7 +11,13 @@ const MARKER_REACH = 14; // px: how far from a marker's centre a tap still count
 const MARKER_GAP = 14; // px: closer markers would merge into a blob
 const OUTLINE_WIDTH = [1.5, 3.5]; // px; a small country would drown in the full width
 const SEARCH_BAR = 64; // px at the top that a country should not be hidden under
-const CITY_SCALES = { 1: 0, 2: 2, 3: 6 }; // px per world unit from which a city of this rank is visible
+// Scales are px per world unit. They depend on the zoom and not on the width of the screen, because
+// clutter is a matter of how close things are to each other in px, and that is the same everywhere.
+const DETAIL_SCALE = 4; // a phone shows a few mid-sized countries: at 3 it is still all of Europe, with 55 labels at once
+const OVERVIEW_SCALE = 1.5; // just above the opening view of a phone (1.28): markers start growing here
+const CITY_SCALES = { 1: 0, 2: DETAIL_SCALE, 3: 6 }; // from which a city of this rank is visible
+const MARKER_SIZE = 8; // px
+const markerSize = d3.scaleLinear([OVERVIEW_SCALE, DETAIL_SCALE], [3.5, MARKER_SIZE]).clamp(true);
 const CITY_FLY_SCALE = 14; // close enough for every rank, with some surroundings left
 const CITY_REACH = [12, 22]; // px, see pick()
 const LABEL_OFFSET = 8; // px from the centre of the marker
@@ -67,7 +73,8 @@ export function createMap(element, world, places, onSelect) {
     .join('rect')
     .attr('class', 'marker')
     .attr('data-tint', (shape) => shape.tint)
-    .attr('x', -4).attr('y', -4).attr('width', 8).attr('height', 8).attr('rx', 2);
+    .attr('x', -MARKER_SIZE / 2).attr('y', -MARKER_SIZE / 2)
+    .attr('width', MARKER_SIZE).attr('height', MARKER_SIZE).attr('rx', 2);
   for (const selection of [paths, markers]) {
     selection.append('title').text((shape) => places.get(shape.id)?.country.name ?? '');
   }
@@ -115,6 +122,7 @@ export function createMap(element, world, places, onSelect) {
   }
 
   function updateMarkers(k) {
+    const shrink = markerSize(k) / MARKER_SIZE; // takes the stroke along, so a tiny square is not all outline
     visibleMarkers = [];
     markers.each(function (shape) {
       const [x, y] = shape.center;
@@ -122,7 +130,7 @@ export function createMap(element, world, places, onSelect) {
         || visibleMarkers.every((other) => Math.hypot(other.center[0] - x, other.center[1] - y) * k > MARKER_GAP));
       if (visible) {
         visibleMarkers.push(shape);
-        keepSize(this, shape, k);
+        keepSize(this, shape, shape.id === selected ? k : k / shrink);
       }
       this.style.display = visible ? '' : 'none';
     });
@@ -141,8 +149,10 @@ export function createMap(element, world, places, onSelect) {
       let labelled = false;
       if (shown) {
         const [x, y] = dot.center.map((value) => value * k);
+        // What is selected keeps its name at any scale, or zooming out would leave a nameless ring.
+        const wanted = k >= DETAIL_SCALE || dot.hash === selected;
         const label = [x + LABEL_OFFSET, y - LABEL_HEIGHT / 2, x + LABEL_OFFSET + dot.labelWidth, y + LABEL_HEIGHT / 2];
-        labelled = isFree(label);
+        labelled = wanted && isFree(label);
         if (labelled) taken.push(label);
         taken.push([x - 3, y - 3, x + 3, y + 3]);
       }
