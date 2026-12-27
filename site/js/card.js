@@ -39,8 +39,9 @@ const picture = (image) => el('button', { type: 'button', className: 'picture' }
  * @param {string} alt
  */
 function photo(file, alt) {
+  // Not lazy: the photo sits at the top of the card and is wanted as soon as the card opens,
+  // and a lazy image waits for the browser to notice it on screen, which a just-opened panel can delay.
   const button = picture({
-    loading: 'lazy', // goes before the address, otherwise the download starts at once
     onerror: () => button.remove(),
     alt,
     sizes: '(min-width: 800px) 360px, calc(100vw - 40px)',
