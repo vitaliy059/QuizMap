@@ -10,6 +10,9 @@
   --border: #0b1216;
   /* Blue is the one hue the land does not use, so the outline shows on every country. */
   --accent: #5fe0ff;
+  /* Answers of a quiz: lighter than the green of the land, darker than its orange and pink. */
+  --right: #5dff8f;
+  --wrong: #d8001a;
   --halo: #0a1116e0;
   --surface: #18262e;
   --ink: #edf2f4;
@@ -51,10 +54,13 @@ button, input { font: inherit; color: inherit; }
 [data-tint="4"] { --land: var(--land-4); }
 .country.inert { fill: var(--inert); cursor: default; }
 .country.selected { fill: color-mix(in oklab, var(--land), white 15%); }
-.outline { fill: none; stroke: var(--accent); stroke-linejoin: round; pointer-events: none; }
+.selected { --highlight: var(--accent); }
+.right { --highlight: var(--right); }
+.wrong { --highlight: var(--wrong); }
+.outline { fill: none; stroke: var(--highlight); stroke-linejoin: round; pointer-events: none; }
 /* A country too small to see is a square of land in its own colour; a city is a round dark dot. */
 .marker { stroke: var(--ink); stroke-width: 1px; cursor: pointer; }
-.marker.selected { stroke: var(--accent); stroke-width: 3px; }
+.marker:is(.selected, .right, .wrong) { stroke: var(--highlight); stroke-width: 3px; }
 .city { fill: var(--ink); stroke: var(--halo); stroke-width: 1px; cursor: pointer; }
 .city.capital circle { fill: var(--surface); stroke: var(--ink); stroke-width: 1.6px; }
 .city text { font-size: 11px; font-weight: 500; stroke-width: 2.5px; stroke-linejoin: round; paint-order: stroke; }
@@ -84,19 +90,24 @@ button, input { font: inherit; color: inherit; }
 }
 
 /* Search */
-#search { position: fixed; top: 12px; left: 12px; right: 12px; max-width: 400px; }
-#search-input {
-  width: 100%;
+#toolbar { position: fixed; top: 12px; left: 12px; right: 12px; display: flex; gap: 8px; max-width: 400px; }
+#search { flex: 1; }
+#quiz-open { padding: 0 16px; font-weight: 600; cursor: pointer; }
+#quiz-open:hover { background: var(--rule); }
+#search-input, #quiz-open {
   height: 48px;
-  padding: 0 16px;
   border: 0;
   border-radius: 12px;
   background: var(--surface);
   box-shadow: var(--shadow);
 }
+#search-input { width: 100%; padding: 0 16px; }
+/* As wide as the whole toolbar. */
 #search-results {
+  position: absolute;
+  inset: 56px 0 auto;
   max-height: 45dvh;
-  margin: 8px 0 0;
+  margin: 0;
   padding: 6px;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -311,7 +322,7 @@ button, input { font: inherit; color: inherit; }
   #sheet-header::before { display: none; }
   #sheet[data-state] #card-body { overflow-y: auto; touch-action: auto; }
   /* Results would otherwise be covered by the card. */
-  #search { z-index: 1; }
+  #toolbar { z-index: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {

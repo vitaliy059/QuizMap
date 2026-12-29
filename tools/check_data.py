@@ -12,6 +12,7 @@ from build_facts import PACKS, SOURCES, published, sight_images
 from common import DATA, slug
 
 KINDS = {"un", "observer", "partial", "dependency"}
+REGIONS = {"europe", "asia", "africa", "america", "islands"}
 # The 1:50m coastline cuts off harbours and small islands; a wrong Wikidata match is much farther away.
 COAST_TOLERANCE_KM = 10
 
@@ -24,6 +25,8 @@ MAX_FACT_LENGTH = 350
 MAX_DESCRIPTION_LENGTH = 600
 MAX_TERMS = 2
 MAX_NOTE_LENGTH = 100
+# These resemble the country but are the whole name of the currency: there is nothing to drop.
+OWN_NAME_CURRENCIES = {"афгани", "боливиано", "леоне"}
 
 
 def load(name: str):
@@ -84,6 +87,20 @@ def check_audio(audio) -> list[str]:
     ]
     if type(audio.get("duration")) is not int or audio["duration"] <= 0:
         problems.append(f"duration is not a positive whole number: {audio.get('duration')}")
+    return problems
+
+
+def check_quiz_currency(country: dict) -> list[str]:
+    currency = country.get("currency", {})
+    problems = []
+    if "short" in currency and (not currency["short"].strip() or currency["short"] == currency["name"]):
+        problems.append("short currency name is empty or the same as the full one")
+    shown = currency.get("short", currency.get("name", ""))
+    if country.get("kind") != "dependency" and shown not in OWN_NAME_CURRENCIES:
+        # Word beginnings instead of the whole name, to catch other cases and adjectives too: "доллар Намибии".
+        stems = [word[:4] for word in re.findall(r"\w{3,}", country["name"].lower())]
+        if any(stem in shown.lower() for stem in stems):
+            problems.append(f"the quiz currency name gives the country away: {shown}")
     return problems
 
 
@@ -316,6 +333,8 @@ def main() -> None:
             problems.append(f"{id_}: no name")
         if kind not in KINDS:
             problems.append(f"{id_}: unknown kind {kind}")
+        if country.get("region") not in REGIONS:
+            problems.append(f"{id_}: unknown region {country.get('region')}")
         if kind == "un" and not country.get("capital"):
             problems.append(f"{id_}: no capital")
         if (kind == "dependency") != ("sovereign" in country):
@@ -325,6 +344,7 @@ def main() -> None:
         for field in ("population", "gdpPerCapita"):
             if field in country and not (country[field]["value"] > 0 and country[field]["year"] > 1990):
                 problems.append(f"{id_}: implausible {field}")
+        problems += [f"{id_}: {problem}" for problem in check_quiz_currency(country)]
         if "anthem" in country and not str(country["anthem"].get("name") or "").strip():
             problems.append(f"{id_}: anthem without a name")
         if "audio" in country.get("anthem", {}):

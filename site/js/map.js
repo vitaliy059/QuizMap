@@ -6,11 +6,12 @@ const WORLD_WIDTH = 1000;
 const LAT_RANGE = [-72, 84]; // Mercator blows up towards the poles; cuts most of Antarctica
 const MAX_SCALE = 120; // px per world unit: Luxembourg gets ~200 px across
 const MAX_FLY_SCALE = 30; // closer than this a small country loses its surroundings
+const QUIZ_FLY_SCALE = 4; // the answer to a question is about where the country is, so its neighbours or the nearest coast have to be in view
 const TAP_TARGET = 24; // px: shapes smaller than this get a marker
 const MARKER_REACH = 14; // px: how far from a marker's centre a tap still counts
 const MARKER_GAP = 14; // px: closer markers would merge into a blob
 const OUTLINE_WIDTH = [1.5, 3.5]; // px; a small country would drown in the full width
-const SEARCH_BAR = 64; // px at the top that a country should not be hidden under
+const SEARCH_BAR = 64; // px at the top that a country should not be hidden under, unless setInsets() says otherwise
 // Scales are px per world unit. They depend on the zoom and not on the width of the screen, because
 // clutter is a matter of how close things are to each other in px, and that is the same everywhere.
 const DETAIL_SCALE = 4; // a phone shows a few mid-sized countries: at 3 it is still all of Europe, with 55 labels at once
@@ -24,6 +25,11 @@ const LABEL_OFFSET = 8; // px from the centre of the marker
 const LABEL_HEIGHT = 14;
 const RELAYOUT_STEP = 1.1; // zoom ratio after which labels are placed again in the middle of a gesture
 const TINTS = 5;
+// In world units, see silhouette().
+const ISLAND_REACH = 6; // about 240 km at the equator: enough for Bornholm and between the islands of Cabo Verde
+const ISLAND_REACH_RATIO = 2; // to the square root of the area: takes in both halves of Malaysia, but not Svalbard
+const MIN_OUTLINE_POINTS = 25; // with fewer the shape is a crude polygon that nobody could recognise
+const MIN_OUTLINE_FILL = 0.01; // share of the frame that is land: with less there are only specks to see (the Marshall Islands)
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 
@@ -65,8 +71,8 @@ export function createMap(element, world, places, onSelect) {
     .attr('class', (shape) => (places.has(shape.id) ? 'country' : 'country inert'))
     .attr('data-tint', (shape) => shape.tint)
     .attr('d', (shape) => shape.d);
-  // A path of its own above all countries, or the neighbours' borders would cut into it.
-  const outline = root.append('path').attr('class', 'outline');
+  // Outlines are paths of their own above all countries, or the neighbours' borders would cut into them.
+  const outlines = root.append('g');
   // Larger countries first: they win the place when markers collide.
   const markers = root.append('g').selectAll('rect')
     .data(shapes.filter((shape) => places.has(shape.id)).sort((a, b) => b.size - a.size))
@@ -75,9 +81,11 @@ export function createMap(element, world, places, onSelect) {
     .attr('data-tint', (shape) => shape.tint)
     .attr('x', -MARKER_SIZE / 2).attr('y', -MARKER_SIZE / 2)
     .attr('width', MARKER_SIZE).attr('height', MARKER_SIZE).attr('rx', 2);
-  for (const selection of [paths, markers]) {
-    selection.append('title').text((shape) => places.get(shape.id)?.country.name ?? '');
+  const titles = [paths, markers].map((selection) => selection.append('title'));
+  function showNames(shown) {
+    for (const title of titles) title.text((shape) => (shown && places.get(shape.id)?.country.name) || '');
   }
+  showNames(true);
 
   // Most important first: this is the order in which cities claim room for their labels.
   const dots = Array.from(places)
@@ -97,13 +105,19 @@ export function createMap(element, world, places, onSelect) {
 
   let width = 0;
   let height = 0;
-  let insets = { left: 0, bottom: 0 }; // screen area covered by the card
+  let insets = { left: 0, bottom: 0, top: SEARCH_BAR }; // screen area covered by the card and the bar at the top
   let selected = null;
+  let quiz = false;
+  let marks = {};
+  let highlights = {}; // id of a country → class of its outline: the selected one and the marked ones
   let visibleMarkers = [];
   let drawnScale = 0;
   let labelScale = 0; // the scale the labels were last placed for
 
-  /** Keeps the world inside the part of the screen the card leaves free. */
+  /**
+   * Keeps the world inside the part of the screen the card leaves free. The search field may lie over
+   * the top of the map, but the panel of a quiz takes the whole width and would hide northern countries.
+   */
   function constrain({ k, x, y }) {
     const axis = (offset, size, start, end) => (size <= end - start
       ? (start + end - size) / 2
@@ -111,7 +125,7 @@ export function createMap(element, world, places, onSelect) {
     return d3.zoomIdentity
       .translate(
         axis(x, WORLD_WIDTH * k, insets.left, width),
-        axis(y, WORLD_HEIGHT * k, 0, height - insets.bottom),
+        axis(y, WORLD_HEIGHT * k, quiz ? insets.top : 0, height - insets.bottom),
       )
       .scale(k);
   }
@@ -126,11 +140,11 @@ export function createMap(element, world, places, onSelect) {
     visibleMarkers = [];
     markers.each(function (shape) {
       const [x, y] = shape.center;
-      const visible = shape.size * k < TAP_TARGET && (shape.id === selected
+      const visible = shape.size * k < TAP_TARGET && (shape.id in highlights
         || visibleMarkers.every((other) => Math.hypot(other.center[0] - x, other.center[1] - y) * k > MARKER_GAP));
       if (visible) {
         visibleMarkers.push(shape);
-        keepSize(this, shape, shape.id === selected ? k : k / shrink);
+        keepSize(this, shape, shape.id in highlights ? k : k / shrink);
       }
       this.style.display = visible ? '' : 'none';
     });
@@ -148,7 +162,8 @@ export function createMap(element, world, places, onSelect) {
     // a scale where the general rule would leave nothing but its capital.
     const isSelected = ({ hash, city }) => hash === selected || city.country === selected;
     for (const dot of d3.sort(dots, (dot) => !isSelected(dot))) {
-      const shown = k >= CITY_SCALES[dot.city.rank] || isSelected(dot);
+      // In a quiz their names would give the answer away.
+      const shown = !quiz && (k >= CITY_SCALES[dot.city.rank] || isSelected(dot));
       let labelled = false;
       if (shown) {
         const [x, y] = dot.center.map((value) => value * k);
@@ -170,9 +185,24 @@ export function createMap(element, world, places, onSelect) {
     for (const dot of dots) if (dot.shown) keepSize(dot.node, dot, k);
   }
 
-  function scaleOutline(k) {
-    const size = shapeById.get(selected)?.size ?? 0;
-    outline.attr('stroke-width', clamp(size * k / 10, ...OUTLINE_WIDTH) / k);
+  function scaleOutlines(k) {
+    outlines.selectAll('path').attr('stroke-width', ({ size }) => clamp(size * k / 10, ...OUTLINE_WIDTH) / k);
+  }
+
+  /** Brings the map in line with what is selected and marked. */
+  function refresh() {
+    highlights = { ...(selected && { [selected]: 'selected' }), ...marks };
+    for (const selection of [paths, markers]) {
+      for (const name of ['selected', 'right', 'wrong']) selection.classed(name, ({ id }) => highlights[id] === name);
+    }
+    outlines.selectAll('path').data(shapes.filter(({ id }) => id in highlights)).join('path')
+      .attr('class', ({ id }) => `outline ${highlights[id]}`)
+      .attr('d', ({ d }) => d);
+    scaleOutlines(drawnScale);
+    ring.remove();
+    cities.filter((dot) => dot.hash === selected).raise().append(() => ring.node());
+    updateMarkers(drawnScale);
+    placeCities(drawnScale);
   }
 
   function draw({ transform }) {
@@ -181,7 +211,7 @@ export function createMap(element, world, places, onSelect) {
     drawnScale = transform.k;
     // Cheaper than vector-effect: non-scaling-stroke, which slows down every repaint.
     root.attr('stroke-width', 0.7 / transform.k);
-    scaleOutline(transform.k);
+    scaleOutlines(transform.k);
     updateMarkers(transform.k);
     if (Math.max(drawnScale / labelScale, labelScale / drawnScale) > RELAYOUT_STEP) placeCities(drawnScale);
     else scaleCities(drawnScale);
@@ -228,7 +258,7 @@ export function createMap(element, world, places, onSelect) {
   /** Puts a world point into the middle of the free part of the screen. */
   function centerOn([x, y], k) {
     moveTo(d3.zoomIdentity
-      .translate((insets.left + width) / 2 - x * k, (SEARCH_BAR + height - insets.bottom) / 2 - y * k)
+      .translate((insets.left + width) / 2 - x * k, (insets.top + height - insets.bottom) / 2 - y * k)
       .scale(k));
   }
 
@@ -241,8 +271,8 @@ export function createMap(element, world, places, onSelect) {
     const shape = shapeById.get(hash);
     if (!shape) return;
     const [[x0, y0], [x1, y1]] = shape.bounds;
-    const fit = 0.75 * Math.min((width - insets.left) / (x1 - x0), (height - insets.bottom - SEARCH_BAR) / (y1 - y0));
-    centerOn([(x0 + x1) / 2, (y0 + y1) / 2], clamp(fit, width / WORLD_WIDTH, MAX_FLY_SCALE));
+    const fit = 0.75 * Math.min((width - insets.left) / (x1 - x0), (height - insets.bottom - insets.top) / (y1 - y0));
+    centerOn([(x0 + x1) / 2, (y0 + y1) / 2], clamp(fit, width / WORLD_WIDTH, quiz ? QUIZ_FLY_SCALE : MAX_FLY_SCALE));
   }
 
   function resize() {
@@ -269,24 +299,56 @@ export function createMap(element, world, places, onSelect) {
     /** @param {string | null} hash */
     select(hash) {
       selected = hash;
-      for (const selection of [paths, markers]) selection.classed('selected', (shape) => shape.id === hash);
-      outline.attr('d', shapeById.get(hash)?.d ?? null);
-      scaleOutline(drawnScale);
-      ring.remove();
-      cities.filter((dot) => dot.hash === hash).raise().append(() => ring.node());
-      updateMarkers(drawnScale);
-      placeCities(drawnScale);
+      refresh();
     },
 
-    /** @param {{ left: number, bottom: number }} value */
-    setInsets(value) {
+    /** Hides everything that names a country or a place, so that the map can be asked about. */
+    setQuiz(/** @type {boolean} */ on) {
+      quiz = on;
+      marks = {};
+      if (on) selected = null;
+      showNames(!on);
+      refresh();
+    },
+
+    /** @param {Record<string, 'right' | 'wrong'>} value the countries to highlight, instead of the previous ones */
+    mark(value) {
+      marks = value;
+      refresh();
+    },
+
+    /** Whether a country can be recognised by its silhouette. */
+    hasOutline(/** @type {string} */ id) {
+      const geometry = silhouette(shapeById.get(id));
+      const points = d3.sum(geometry.coordinates.flat(), (ring) => ring.length - 1);
+      const [[x0, y0], [x1, y1]] = path.bounds(geometry);
+      return points >= MIN_OUTLINE_POINTS && path.area(geometry) >= MIN_OUTLINE_FILL * (x1 - x0) * (y1 - y0);
+    },
+
+    /**
+     * Silhouette of a country in world units, without its far-away parts.
+     * @param {string} id
+     * @returns {{ d: string, bounds: [[number, number], [number, number]] }}
+     */
+    shapeOf(id) {
+      const geometry = silhouette(shapeById.get(id));
+      return { d: path(geometry), bounds: path.bounds(geometry) };
+    },
+
+    /** @param {{ left: number, bottom: number, top?: number }} value */
+    setInsets({ left, bottom, top = SEARCH_BAR }) {
       // Moving anyway would cut off a flight that is under way.
-      if (value.left === insets.left && value.bottom === insets.bottom) return;
-      insets = value;
+      if (left === insets.left && bottom === insets.bottom && top === insets.top) return;
+      insets = { left, bottom, top };
       moveTo(d3.zoomTransform(element), 300);
     },
 
     flyTo,
+
+    /** What the map shows now, to come back to with moveTo(). */
+    view: () => d3.zoomTransform(element),
+
+    moveTo,
 
     /** Pans only when the tapped point ends up under the card. */
     reveal([x, y]) {
@@ -306,17 +368,40 @@ export function createMap(element, world, places, onSelect) {
 function measure(feature, path) {
   const { type, coordinates } = feature.geometry;
   const polygons = (type === 'Polygon' ? [coordinates] : coordinates)
-    .map((polygon) => ({ type: 'Polygon', coordinates: polygon }));
-  const main = d3.greatest(polygons, (polygon) => path.area(polygon));
-  const [[x0, y0], [x1, y1]] = path.bounds(main);
+    .map((polygon) => ({ type: 'Polygon', coordinates: polygon }))
+    .map((polygon) => ({ ...polygon, area: path.area(polygon), box: path.bounds(polygon) }))
+    .sort((a, b) => b.area - a.area);
+  const [main] = polygons;
+  const [[x0, y0], [x1, y1]] = main.box;
   const size = Math.max(x1 - x0, y1 - y0);
-  const nearby = polygons.map((polygon) => path.bounds(polygon)).filter(([[left, top], [right, bottom]]) => (
-    Math.hypot(Math.max(0, left - x1, x0 - right), Math.max(0, top - y1, y0 - bottom)) < size / 2));
+  const nearby = polygons.map(({ box }) => box).filter((box) => gap(box, main.box) < size / 2);
   const bounds = [
     [d3.min(nearby, (box) => box[0][0]), d3.min(nearby, (box) => box[0][1])],
     [d3.max(nearby, (box) => box[1][0]), d3.max(nearby, (box) => box[1][1])],
   ];
-  return { bounds, center: path.centroid(main), size };
+  return { polygons, bounds, center: path.centroid(main), size };
+}
+
+/** Distance between two boxes. */
+function gap([[ax0, ay0], [ax1, ay1]], [[bx0, by0], [bx1, by1]]) {
+  return Math.hypot(Math.max(0, ax0 - bx1, bx0 - ax1), Math.max(0, ay0 - by1, by0 - ay1));
+}
+
+/**
+ * The polygons that make up a country as people picture it: grows from the largest one from neighbour
+ * to neighbour, and the smaller an island is, the closer it has to be. Otherwise a few distant specks
+ * (the Canaries, Juan Fernández) would shrink the country itself. The bounds from measure() do not fit
+ * here: they leave out half of an archipelago, whose largest island is small.
+ */
+function silhouette({ polygons: [main, ...others] }) {
+  const parts = [main];
+  let rest = others;
+  for (const part of parts) { // goes on over the parts added on the way
+    const isNear = ({ area, box }) => gap(box, part.box) <= Math.max(ISLAND_REACH, ISLAND_REACH_RATIO * Math.sqrt(area));
+    parts.push(...rest.filter(isNear));
+    rest = rest.filter((polygon) => !isNear(polygon));
+  }
+  return { type: 'MultiPolygon', coordinates: parts.map(({ coordinates }) => coordinates) };
 }
 
 /** Greedy colouring: neighbours differ, and the choice is spread evenly over the palette. */

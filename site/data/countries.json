@@ -5,6 +5,7 @@
    "id": "ad",
    "name": "Андорра",
    "kind": "un",
+   "region": "europe",
    "capital": "Андорра-ла-Велья",
    "currency": {
     "name": "евро",
@@ -34,10 +35,12 @@
    "id": "ae",
    "name": "ОАЭ",
    "kind": "un",
+   "region": "asia",
    "capital": "Абу-Даби",
    "currency": {
     "name": "дирхам ОАЭ",
-    "code": "AED"
+    "code": "AED",
+    "short": "дирхам"
    },
    "anthem": {
     "name": "Процветай, моя страна",
@@ -63,6 +66,7 @@
    "id": "af",
    "name": "Афганистан",
    "kind": "un",
+   "region": "asia",
    "capital": "Кабул",
    "currency": {
     "name": "афгани",
@@ -86,6 +90,7 @@
    "id": "ag",
    "name": "Антигуа и Барбуда",
    "kind": "un",
+   "region": "islands",
    "capital": "Сент-Джонс",
    "currency": {
     "name": "восточно-карибский доллар",
@@ -116,6 +121,7 @@
    "name": "Ангилья",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Валли",
    "currency": {
     "name": "восточно-карибский доллар",
@@ -141,10 +147,12 @@
    "id": "al",
    "name": "Албания",
    "kind": "un",
+   "region": "europe",
    "capital": "Тирана",
    "currency": {
     "name": "албанский лек",
-    "code": "ALL"
+    "code": "ALL",
+    "short": "лек"
    },
    "anthem": {
     "name": "Гимн флагу",
@@ -170,10 +178,12 @@
    "id": "am",
    "name": "Армения",
    "kind": "un",
+   "region": "asia",
    "capital": "Ереван",
    "currency": {
     "name": "армянский драм",
-    "code": "AMD"
+    "code": "AMD",
+    "short": "драм"
    },
    "anthem": {
     "name": "Наша Родина",
@@ -199,10 +209,12 @@
    "id": "ao",
    "name": "Ангола",
    "kind": "un",
+   "region": "africa",
    "capital": "Луанда",
    "currency": {
     "name": "ангольская кванза",
-    "code": "AOA"
+    "code": "AOA",
+    "short": "кванза"
    },
    "anthem": {
     "name": "Вперёд, Ангола!",
@@ -228,10 +240,12 @@
    "id": "ar",
    "name": "Аргентина",
    "kind": "un",
+   "region": "america",
    "capital": "Буэнос-Айрес",
    "currency": {
     "name": "аргентинское песо",
-    "code": "ARS"
+    "code": "ARS",
+    "short": "песо"
    },
    "anthem": {
     "name": "Гимн Аргентины",
@@ -258,6 +272,7 @@
    "name": "Американское Самоа",
    "kind": "dependency",
    "sovereign": "us",
+   "region": "islands",
    "capital": "Паго-Паго",
    "currency": {
     "name": "доллар США",
@@ -287,6 +302,7 @@
    "id": "at",
    "name": "Австрия",
    "kind": "un",
+   "region": "europe",
    "capital": "Вена",
    "currency": {
     "name": "евро",
@@ -317,16 +333,19 @@
    "name": "Острова Ашмор и Картье",
    "kind": "dependency",
    "sovereign": "au",
+   "region": "islands",
    "wikidata": "Q133888"
   },
   {
    "id": "au",
    "name": "Австралия",
    "kind": "un",
+   "region": "asia",
    "capital": "Канберра",
    "currency": {
     "name": "австралийский доллар",
-    "code": "AUD"
+    "code": "AUD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Развивайся, прекрасная Австралия",
@@ -353,10 +372,12 @@
    "name": "Аруба",
    "kind": "dependency",
    "sovereign": "nl",
+   "region": "islands",
    "capital": "Ораньестад",
    "currency": {
     "name": "арубанский флорин",
-    "code": "AWG"
+    "code": "AWG",
+    "short": "флорин"
    },
    "anthem": {
     "name": "Аруба, прекрасная страна",
@@ -383,6 +404,7 @@
    "name": "Аландские острова",
    "kind": "dependency",
    "sovereign": "fi",
+   "region": "europe",
    "capital": "Мариехамн",
    "currency": {
     "name": "евро",
@@ -402,10 +424,12 @@
    "id": "az",
    "name": "Азербайджан",
    "kind": "un",
+   "region": "asia",
    "capital": "Баку",
    "currency": {
     "name": "азербайджанский манат",
-    "code": "AZN"
+    "code": "AZN",
+    "short": "манат"
    },
    "anthem": {
     "name": "Марш Азербайджана",
@@ -431,6 +455,7 @@
    "id": "ba",
    "name": "Босния и Герцеговина",
    "kind": "un",
+   "region": "europe",
    "capital": "Сараево",
    "currency": {
     "name": "конвертируемая марка",
@@ -454,10 +479,12 @@
    "id": "bb",
    "name": "Барбадос",
    "kind": "un",
+   "region": "islands",
    "capital": "Бриджтаун",
    "currency": {
     "name": "барбадосский доллар",
-    "code": "BBD"
+    "code": "BBD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "В достатке и во время нужды",
@@ -483,10 +510,12 @@
    "id": "bd",
    "name": "Бангладеш",
    "kind": "un",
+   "region": "asia",
    "capital": "Дакка",
    "currency": {
     "name": "бангладешская така",
-    "code": "BDT"
+    "code": "BDT",
+    "short": "така"
    },
    "anthem": {
     "name": "Моя золотая Бенгалия",
@@ -512,6 +541,7 @@
    "id": "be",
    "name": "Бельгия",
    "kind": "un",
+   "region": "europe",
    "capital": "Брюссель",
    "currency": {
     "name": "евро",
@@ -541,10 +571,12 @@
    "id": "bf",
    "name": "Буркина-Фасо",
    "kind": "un",
+   "region": "africa",
    "capital": "Уагадугу",
    "currency": {
     "name": "франк КФА BCEAO",
-    "code": "XOF"
+    "code": "XOF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Одна ночь",
@@ -570,6 +602,7 @@
    "id": "bg",
    "name": "Болгария",
    "kind": "un",
+   "region": "europe",
    "capital": "София",
    "currency": {
     "name": "евро",
@@ -599,10 +632,12 @@
    "id": "bh",
    "name": "Бахрейн",
    "kind": "un",
+   "region": "asia",
    "capital": "Манама",
    "currency": {
     "name": "бахрейнский динар",
-    "code": "BHD"
+    "code": "BHD",
+    "short": "динар"
    },
    "anthem": {
     "name": "Наш Бахрейн",
@@ -628,10 +663,12 @@
    "id": "bi",
    "name": "Бурунди",
    "kind": "un",
+   "region": "africa",
    "capital": "Гитега",
    "currency": {
     "name": "бурундийский франк",
-    "code": "BIF"
+    "code": "BIF",
+    "short": "франк"
    },
    "anthem": {
     "name": "Любимое Бурунди",
@@ -657,10 +694,12 @@
    "id": "bj",
    "name": "Бенин",
    "kind": "un",
+   "region": "africa",
    "capital": "Порто-Ново",
    "currency": {
     "name": "франк КФА BCEAO",
-    "code": "XOF"
+    "code": "XOF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Восход нового дня",
@@ -687,6 +726,7 @@
    "name": "Сен-Бартелеми",
    "kind": "dependency",
    "sovereign": "fr",
+   "region": "islands",
    "capital": "Густавия",
    "currency": {
     "name": "евро",
@@ -710,13 +750,15 @@
   },
   {
    "id": "bm",
-   "name": "Бермудские Острова",
+   "name": "Бермуды",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Гамильтон",
    "currency": {
     "name": "бермудский доллар",
-    "code": "BMD"
+    "code": "BMD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Боже, храни короля",
@@ -742,10 +784,12 @@
    "id": "bn",
    "name": "Бруней",
    "kind": "un",
+   "region": "asia",
    "capital": "Бандар-Сери-Бегаван",
    "currency": {
     "name": "брунейский доллар",
-    "code": "BND"
+    "code": "BND",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Аллах, храни султана",
@@ -771,6 +815,7 @@
    "id": "bo",
    "name": "Боливия",
    "kind": "un",
+   "region": "america",
    "capital": "Сукре",
    "currency": {
     "name": "боливиано",
@@ -800,10 +845,12 @@
    "id": "br",
    "name": "Бразилия",
    "kind": "un",
+   "region": "america",
    "capital": "Бразилиа",
    "currency": {
     "name": "бразильский реал",
-    "code": "BRL"
+    "code": "BRL",
+    "short": "реал"
    },
    "anthem": {
     "name": "Гимн Бразилии",
@@ -827,12 +874,14 @@
   },
   {
    "id": "bs",
-   "name": "Багамские Острова",
+   "name": "Багамы",
    "kind": "un",
+   "region": "america",
    "capital": "Нассау",
    "currency": {
     "name": "багамский доллар",
-    "code": "BSD"
+    "code": "BSD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Вперёд, Багамы!",
@@ -858,6 +907,7 @@
    "id": "bt",
    "name": "Бутан",
    "kind": "un",
+   "region": "asia",
    "capital": "Тхимпху",
    "currency": {
     "name": "нгултрум",
@@ -887,10 +937,12 @@
    "id": "bw",
    "name": "Ботсвана",
    "kind": "un",
+   "region": "africa",
    "capital": "Габороне",
    "currency": {
     "name": "ботсванская пула",
-    "code": "BWP"
+    "code": "BWP",
+    "short": "пула"
    },
    "anthem": {
     "name": "Счастлива будь, славная земля",
@@ -916,10 +968,12 @@
    "id": "by",
    "name": "Беларусь",
    "kind": "un",
+   "region": "europe",
    "capital": "Минск",
    "currency": {
     "name": "белорусский рубль",
-    "code": "BYN"
+    "code": "BYN",
+    "short": "рубль"
    },
    "anthem": {
     "name": "Мы, белорусы",
@@ -945,10 +999,12 @@
    "id": "bz",
    "name": "Белиз",
    "kind": "un",
+   "region": "america",
    "capital": "Бельмопан",
    "currency": {
     "name": "белизский доллар",
-    "code": "BZD"
+    "code": "BZD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Земля свободных",
@@ -974,10 +1030,12 @@
    "id": "ca",
    "name": "Канада",
    "kind": "un",
+   "region": "america",
    "capital": "Оттава",
    "currency": {
     "name": "канадский доллар",
-    "code": "CAD"
+    "code": "CAD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "О, Канада",
@@ -1003,10 +1061,12 @@
    "id": "cd",
    "name": "ДР Конго",
    "kind": "un",
+   "region": "africa",
    "capital": "Киншаса",
    "currency": {
     "name": "конголезский франк",
-    "code": "CDF"
+    "code": "CDF",
+    "short": "франк"
    },
    "anthem": {
     "name": "Восстаньте, конголезцы",
@@ -1032,10 +1092,12 @@
    "id": "cf",
    "name": "ЦАР",
    "kind": "un",
+   "region": "africa",
    "capital": "Банги",
    "currency": {
     "name": "франк КФА BEAC",
-    "code": "XAF"
+    "code": "XAF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Возрождение",
@@ -1061,10 +1123,12 @@
    "id": "cg",
    "name": "Республика Конго",
    "kind": "un",
+   "region": "africa",
    "capital": "Браззавиль",
    "currency": {
     "name": "франк КФА BEAC",
-    "code": "XAF"
+    "code": "XAF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Конголезка",
@@ -1089,10 +1153,12 @@
    "id": "ch",
    "name": "Швейцария",
    "kind": "un",
+   "region": "europe",
    "capital": "Берн",
    "currency": {
     "name": "швейцарский франк",
-    "code": "CHF"
+    "code": "CHF",
+    "short": "франк"
    },
    "anthem": {
     "name": "Швейцарский псалом",
@@ -1118,10 +1184,12 @@
    "id": "ci",
    "name": "Кот-д’Ивуар",
    "kind": "un",
+   "region": "africa",
    "capital": "Ямусукро",
    "currency": {
     "name": "франк КФА BCEAO",
-    "code": "XOF"
+    "code": "XOF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Песнь Абиджана",
@@ -1147,6 +1215,7 @@
    "name": "Острова Кука",
    "kind": "dependency",
    "sovereign": "nz",
+   "region": "islands",
    "capital": "Аваруа",
    "currency": {
     "name": "новозеландский доллар",
@@ -1172,10 +1241,12 @@
    "id": "cl",
    "name": "Чили",
    "kind": "un",
+   "region": "america",
    "capital": "Сантьяго",
    "currency": {
     "name": "чилийское песо",
-    "code": "CLP"
+    "code": "CLP",
+    "short": "песо"
    },
    "anthem": {
     "name": "Гимн Чили",
@@ -1201,10 +1272,12 @@
    "id": "cm",
    "name": "Камерун",
    "kind": "un",
+   "region": "africa",
    "capital": "Яунде",
    "currency": {
     "name": "франк КФА BEAC",
-    "code": "XAF"
+    "code": "XAF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Песнь единения",
@@ -1224,10 +1297,12 @@
    "id": "cn",
    "name": "Китай",
    "kind": "un",
+   "region": "asia",
    "capital": "Пекин",
    "currency": {
     "name": "китайский юань",
-    "code": "CNY"
+    "code": "CNY",
+    "short": "юань"
    },
    "anthem": {
     "name": "Марш добровольцев",
@@ -1253,10 +1328,12 @@
    "id": "co",
    "name": "Колумбия",
    "kind": "un",
+   "region": "america",
    "capital": "Богота",
    "currency": {
     "name": "колумбийское песо",
-    "code": "COP"
+    "code": "COP",
+    "short": "песо"
    },
    "anthem": {
     "name": "Гимн Колумбии",
@@ -1282,10 +1359,12 @@
    "id": "cr",
    "name": "Коста-Рика",
    "kind": "un",
+   "region": "america",
    "capital": "Сан-Хосе",
    "currency": {
     "name": "костариканский колон",
-    "code": "CRC"
+    "code": "CRC",
+    "short": "колон"
    },
    "anthem": {
     "name": "Гимн Коста-Рики",
@@ -1311,10 +1390,12 @@
    "id": "cu",
    "name": "Куба",
    "kind": "un",
+   "region": "america",
    "capital": "Гавана",
    "currency": {
     "name": "кубинское песо",
-    "code": "CUP"
+    "code": "CUP",
+    "short": "песо"
    },
    "anthem": {
     "name": "Гимн Баямо",
@@ -1340,10 +1421,12 @@
    "id": "cv",
    "name": "Кабо-Верде",
    "kind": "un",
+   "region": "africa",
    "capital": "Прая",
    "currency": {
     "name": "эскудо Кабо-Верде",
-    "code": "CVE"
+    "code": "CVE",
+    "short": "эскудо"
    },
    "anthem": {
     "name": "Песнь свободы",
@@ -1370,6 +1453,7 @@
    "name": "Кюрасао",
    "kind": "dependency",
    "sovereign": "nl",
+   "region": "islands",
    "capital": "Виллемстад",
    "currency": {
     "name": "карибский гульден",
@@ -1398,6 +1482,7 @@
    "id": "cy",
    "name": "Кипр",
    "kind": "un",
+   "region": "asia",
    "capital": "Никосия",
    "currency": {
     "name": "евро",
@@ -1427,6 +1512,7 @@
    "id": "cyn",
    "name": "Северный Кипр",
    "kind": "partial",
+   "region": "asia",
    "capital": "Северная Никосия",
    "currency": {
     "name": "турецкая лира",
@@ -1452,10 +1538,12 @@
    "id": "cz",
    "name": "Чехия",
    "kind": "un",
+   "region": "europe",
    "capital": "Прага",
    "currency": {
     "name": "чешская крона",
-    "code": "CZK"
+    "code": "CZK",
+    "short": "крона"
    },
    "anthem": {
     "name": "Где дом мой?",
@@ -1481,6 +1569,7 @@
    "id": "de",
    "name": "Германия",
    "kind": "un",
+   "region": "europe",
    "capital": "Берлин",
    "currency": {
     "name": "евро",
@@ -1510,10 +1599,12 @@
    "id": "dj",
    "name": "Джибути",
    "kind": "un",
+   "region": "africa",
    "capital": "Джибути",
    "currency": {
     "name": "франк Джибути",
-    "code": "DJF"
+    "code": "DJF",
+    "short": "франк"
    },
    "anthem": {
     "name": "Гимн Джибути",
@@ -1539,10 +1630,12 @@
    "id": "dk",
    "name": "Дания",
    "kind": "un",
+   "region": "europe",
    "capital": "Копенгаген",
    "currency": {
     "name": "датская крона",
-    "code": "DKK"
+    "code": "DKK",
+    "short": "крона"
    },
    "anthem": {
     "name": "Эта прекрасная земля",
@@ -1568,6 +1661,7 @@
    "id": "dm",
    "name": "Доминика",
    "kind": "un",
+   "region": "islands",
    "capital": "Розо",
    "currency": {
     "name": "восточно-карибский доллар",
@@ -1595,12 +1689,14 @@
   },
   {
    "id": "do",
-   "name": "Доминиканская Республика",
+   "name": "Доминикана",
    "kind": "un",
+   "region": "america",
    "capital": "Санто-Доминго",
    "currency": {
     "name": "доминиканское песо",
-    "code": "DOP"
+    "code": "DOP",
+    "short": "песо"
    },
    "anthem": {
     "name": "Отважные сыны Кискеи",
@@ -1626,10 +1722,12 @@
    "id": "dz",
    "name": "Алжир",
    "kind": "un",
+   "region": "africa",
    "capital": "Алжир",
    "currency": {
     "name": "алжирский динар",
-    "code": "DZD"
+    "code": "DZD",
+    "short": "динар"
    },
    "anthem": {
     "name": "Касаман",
@@ -1655,6 +1753,7 @@
    "id": "ec",
    "name": "Эквадор",
    "kind": "un",
+   "region": "america",
    "capital": "Кито",
    "currency": {
     "name": "доллар США",
@@ -1684,6 +1783,7 @@
    "id": "ee",
    "name": "Эстония",
    "kind": "un",
+   "region": "europe",
    "capital": "Таллин",
    "currency": {
     "name": "евро",
@@ -1713,10 +1813,12 @@
    "id": "eg",
    "name": "Египет",
    "kind": "un",
+   "region": "africa",
    "capital": "Каир",
    "currency": {
     "name": "египетский фунт",
-    "code": "EGP"
+    "code": "EGP",
+    "short": "фунт"
    },
    "anthem": {
     "name": "Родина, Родина, Родина",
@@ -1742,6 +1844,7 @@
    "id": "eh",
    "name": "Западная Сахара",
    "kind": "partial",
+   "region": "africa",
    "currency": {
     "name": "марокканский дирхам",
     "code": "MAD"
@@ -1756,10 +1859,12 @@
    "id": "er",
    "name": "Эритрея",
    "kind": "un",
+   "region": "africa",
    "capital": "Асмэра",
    "currency": {
     "name": "эритрейская накфа",
-    "code": "ERN"
+    "code": "ERN",
+    "short": "накфа"
    },
    "anthem": {
     "name": "Эритрея, Эритрея, Эритрея",
@@ -1785,6 +1890,7 @@
    "id": "es",
    "name": "Испания",
    "kind": "un",
+   "region": "europe",
    "capital": "Мадрид",
    "currency": {
     "name": "евро",
@@ -1814,10 +1920,12 @@
    "id": "et",
    "name": "Эфиопия",
    "kind": "un",
+   "region": "africa",
    "capital": "Аддис-Абеба",
    "currency": {
     "name": "эфиопский быр",
-    "code": "ETB"
+    "code": "ETB",
+    "short": "быр"
    },
    "anthem": {
     "name": "Вперёд, дорогая мать Эфиопия",
@@ -1843,6 +1951,7 @@
    "id": "fi",
    "name": "Финляндия",
    "kind": "un",
+   "region": "europe",
    "capital": "Хельсинки",
    "currency": {
     "name": "евро",
@@ -1872,10 +1981,12 @@
    "id": "fj",
    "name": "Фиджи",
    "kind": "un",
+   "region": "asia",
    "capital": "Сува",
    "currency": {
     "name": "доллар Фиджи",
-    "code": "FJD"
+    "code": "FJD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Боже, благослови Фиджи",
@@ -1902,10 +2013,12 @@
    "name": "Фолклендские острова",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "america",
    "capital": "Порт-Стэнли",
    "currency": {
     "name": "фунт Фолклендских островов",
-    "code": "FKP"
+    "code": "FKP",
+    "short": "фунт"
    },
    "anthem": {
     "name": "Боже, храни короля",
@@ -1927,6 +2040,7 @@
    "id": "fm",
    "name": "Микронезия",
    "kind": "un",
+   "region": "islands",
    "capital": "Паликир",
    "currency": {
     "name": "доллар США",
@@ -1957,6 +2071,7 @@
    "name": "Фарерские острова",
    "kind": "dependency",
    "sovereign": "dk",
+   "region": "europe",
    "capital": "Торсхавн",
    "currency": {
     "name": "датская крона",
@@ -1986,6 +2101,7 @@
    "id": "fr",
    "name": "Франция",
    "kind": "un",
+   "region": "europe",
    "capital": "Париж",
    "currency": {
     "name": "евро",
@@ -2015,10 +2131,12 @@
    "id": "ga",
    "name": "Габон",
    "kind": "un",
+   "region": "africa",
    "capital": "Либревиль",
    "currency": {
     "name": "франк КФА BEAC",
-    "code": "XAF"
+    "code": "XAF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Согласие",
@@ -2044,6 +2162,7 @@
    "id": "gb",
    "name": "Великобритания",
    "kind": "un",
+   "region": "europe",
    "capital": "Лондон",
    "currency": {
     "name": "фунт стерлингов",
@@ -2073,6 +2192,7 @@
    "id": "gd",
    "name": "Гренада",
    "kind": "un",
+   "region": "islands",
    "capital": "Сент-Джорджес",
    "currency": {
     "name": "восточно-карибский доллар",
@@ -2102,10 +2222,12 @@
    "id": "ge",
    "name": "Грузия",
    "kind": "un",
+   "region": "asia",
    "capital": "Тбилиси",
    "currency": {
     "name": "грузинский лари",
-    "code": "GEL"
+    "code": "GEL",
+    "short": "лари"
    },
    "anthem": {
     "name": "Тависуплеба",
@@ -2132,6 +2254,7 @@
    "name": "Гернси",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "europe",
    "capital": "Сент-Питер-Порт",
    "currency": {
     "name": "фунт стерлингов",
@@ -2157,10 +2280,12 @@
    "id": "gh",
    "name": "Гана",
    "kind": "un",
+   "region": "africa",
    "capital": "Аккра",
    "currency": {
     "name": "ганский седи",
-    "code": "GHS"
+    "code": "GHS",
+    "short": "седи"
    },
    "anthem": {
     "name": "Боже, сохрани нашу Родину Гану",
@@ -2187,6 +2312,7 @@
    "name": "Гренландия",
    "kind": "dependency",
    "sovereign": "dk",
+   "region": "america",
    "capital": "Нуук",
    "currency": {
     "name": "датская крона",
@@ -2216,10 +2342,12 @@
    "id": "gm",
    "name": "Гамбия",
    "kind": "un",
+   "region": "africa",
    "capital": "Банжул",
    "currency": {
     "name": "гамбийский даласи",
-    "code": "GMD"
+    "code": "GMD",
+    "short": "даласи"
    },
    "anthem": {
     "name": "За Гамбию, нашу Родину",
@@ -2245,10 +2373,12 @@
    "id": "gn",
    "name": "Гвинея",
    "kind": "un",
+   "region": "africa",
    "capital": "Конакри",
    "currency": {
     "name": "гвинейский франк",
-    "code": "GNF"
+    "code": "GNF",
+    "short": "франк"
    },
    "anthem": {
     "name": "Свобода",
@@ -2274,10 +2404,12 @@
    "id": "gq",
    "name": "Экваториальная Гвинея",
    "kind": "un",
+   "region": "africa",
    "capital": "Сьюдад-де-ла-Пас",
    "currency": {
     "name": "франк КФА BEAC",
-    "code": "XAF"
+    "code": "XAF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Идёмте по пути нашего великого счастья",
@@ -2303,6 +2435,7 @@
    "id": "gr",
    "name": "Греция",
    "kind": "un",
+   "region": "europe",
    "capital": "Афины",
    "currency": {
     "name": "евро",
@@ -2333,6 +2466,7 @@
    "name": "Южная Георгия и Южные Сандвичевы острова",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Кинг-Эдуард-Пойнт",
    "currency": {
     "name": "фунт стерлингов",
@@ -2358,10 +2492,12 @@
    "id": "gt",
    "name": "Гватемала",
    "kind": "un",
+   "region": "america",
    "capital": "Гватемала",
    "currency": {
     "name": "гватемальский кетсаль",
-    "code": "GTQ"
+    "code": "GTQ",
+    "short": "кетсаль"
    },
    "anthem": {
     "name": "Гимн Гватемалы",
@@ -2388,6 +2524,7 @@
    "name": "Гуам",
    "kind": "dependency",
    "sovereign": "us",
+   "region": "islands",
    "capital": "Хагатна",
    "currency": {
     "name": "доллар США",
@@ -2417,10 +2554,12 @@
    "id": "gw",
    "name": "Гвинея-Бисау",
    "kind": "un",
+   "region": "africa",
    "capital": "Бисау",
    "currency": {
     "name": "франк КФА BCEAO",
-    "code": "XOF"
+    "code": "XOF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Это наша возлюбленная Родина",
@@ -2440,10 +2579,12 @@
    "id": "gy",
    "name": "Гайана",
    "kind": "un",
+   "region": "america",
    "capital": "Джорджтаун",
    "currency": {
     "name": "гайанский доллар",
-    "code": "GYD"
+    "code": "GYD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Милая земля Гайаны, её рек и равнин",
@@ -2470,9 +2611,11 @@
    "name": "Гонконг",
    "kind": "dependency",
    "sovereign": "cn",
+   "region": "asia",
    "currency": {
     "name": "гонконгский доллар",
-    "code": "HKD"
+    "code": "HKD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Марш добровольцев",
@@ -2499,16 +2642,19 @@
    "name": "Остров Херд и острова Макдональд",
    "kind": "dependency",
    "sovereign": "au",
+   "region": "islands",
    "wikidata": "Q131198"
   },
   {
    "id": "hn",
    "name": "Гондурас",
    "kind": "un",
+   "region": "america",
    "capital": "Тегусигальпа",
    "currency": {
     "name": "гондурасская лемпира",
-    "code": "HNL"
+    "code": "HNL",
+    "short": "лемпира"
    },
    "anthem": {
     "name": "Гимн Гондураса",
@@ -2534,6 +2680,7 @@
    "id": "hr",
    "name": "Хорватия",
    "kind": "un",
+   "region": "europe",
    "capital": "Загреб",
    "currency": {
     "name": "евро",
@@ -2563,10 +2710,12 @@
    "id": "ht",
    "name": "Гаити",
    "kind": "un",
+   "region": "america",
    "capital": "Порт-о-Пренс",
    "currency": {
     "name": "гаитянский гурд",
-    "code": "HTG"
+    "code": "HTG",
+    "short": "гурд"
    },
    "anthem": {
     "name": "Дессалиния",
@@ -2592,10 +2741,12 @@
    "id": "hu",
    "name": "Венгрия",
    "kind": "un",
+   "region": "europe",
    "capital": "Будапешт",
    "currency": {
     "name": "венгерский форинт",
-    "code": "HUF"
+    "code": "HUF",
+    "short": "форинт"
    },
    "anthem": {
     "name": "Гимн Венгрии",
@@ -2621,10 +2772,12 @@
    "id": "id",
    "name": "Индонезия",
    "kind": "un",
+   "region": "asia",
    "capital": "Джакарта",
    "currency": {
     "name": "индонезийская рупия",
-    "code": "IDR"
+    "code": "IDR",
+    "short": "рупия"
    },
    "anthem": {
     "name": "Великая Индонезия",
@@ -2650,6 +2803,7 @@
    "id": "ie",
    "name": "Ирландия",
    "kind": "un",
+   "region": "europe",
    "capital": "Дублин",
    "currency": {
     "name": "евро",
@@ -2679,10 +2833,12 @@
    "id": "il",
    "name": "Израиль",
    "kind": "un",
+   "region": "asia",
    "capital": "Иерусалим",
    "currency": {
     "name": "новый израильский шекель",
-    "code": "ILS"
+    "code": "ILS",
+    "short": "шекель"
    },
    "anthem": {
     "name": "Атиква",
@@ -2709,6 +2865,7 @@
    "name": "Остров Мэн",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "europe",
    "capital": "Дуглас",
    "currency": {
     "name": "фунт стерлингов",
@@ -2738,10 +2895,12 @@
    "id": "in",
    "name": "Индия",
    "kind": "un",
+   "region": "asia",
    "capital": "Нью-Дели",
    "currency": {
     "name": "индийская рупия",
-    "code": "INR"
+    "code": "INR",
+    "short": "рупия"
    },
    "anthem": {
     "name": "Джанаганамана",
@@ -2768,6 +2927,7 @@
    "name": "Британская территория в Индийском океане",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "currency": {
     "name": "доллар США",
     "code": "USD"
@@ -2793,6 +2953,7 @@
    "name": "Австралийские территории в Индийском океане",
    "kind": "dependency",
    "sovereign": "au",
+   "region": "islands",
    "wikidata": "Q4824275",
    "currency": {
     "name": "австралийский доллар",
@@ -2803,10 +2964,12 @@
    "id": "iq",
    "name": "Ирак",
    "kind": "un",
+   "region": "asia",
    "capital": "Багдад",
    "currency": {
     "name": "иракский динар",
-    "code": "IQD"
+    "code": "IQD",
+    "short": "динар"
    },
    "anthem": {
     "name": "Моя Родина",
@@ -2832,10 +2995,12 @@
    "id": "ir",
    "name": "Иран",
    "kind": "un",
+   "region": "asia",
    "capital": "Тегеран",
    "currency": {
     "name": "иранский риал",
-    "code": "IRR"
+    "code": "IRR",
+    "short": "риал"
    },
    "anthem": {
     "name": "Гимн Ирана",
@@ -2861,10 +3026,12 @@
    "id": "is",
    "name": "Исландия",
    "kind": "un",
+   "region": "europe",
    "capital": "Рейкьявик",
    "currency": {
     "name": "исландская крона",
-    "code": "ISK"
+    "code": "ISK",
+    "short": "крона"
    },
    "anthem": {
     "name": "Бог нашей страны",
@@ -2890,6 +3057,7 @@
    "id": "it",
    "name": "Италия",
    "kind": "un",
+   "region": "europe",
    "capital": "Рим",
    "currency": {
     "name": "евро",
@@ -2920,6 +3088,7 @@
    "name": "Джерси",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "europe",
    "capital": "Сент-Хелиер",
    "currency": {
     "name": "фунт стерлингов",
@@ -2938,10 +3107,12 @@
    "id": "jm",
    "name": "Ямайка",
    "kind": "un",
+   "region": "america",
    "capital": "Кингстон",
    "currency": {
     "name": "ямайский доллар",
-    "code": "JMD"
+    "code": "JMD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Ямайка, любимая нами земля",
@@ -2967,10 +3138,12 @@
    "id": "jo",
    "name": "Иордания",
    "kind": "un",
+   "region": "asia",
    "capital": "Амман",
    "currency": {
     "name": "иорданский динар",
-    "code": "JOD"
+    "code": "JOD",
+    "short": "динар"
    },
    "anthem": {
     "name": "Слава королю Иордании",
@@ -2996,10 +3169,12 @@
    "id": "jp",
    "name": "Япония",
    "kind": "un",
+   "region": "asia",
    "capital": "Токио",
    "currency": {
     "name": "японская иена",
-    "code": "JPY"
+    "code": "JPY",
+    "short": "иена"
    },
    "anthem": {
     "name": "Кими га ё",
@@ -3025,10 +3200,12 @@
    "id": "ke",
    "name": "Кения",
    "kind": "un",
+   "region": "africa",
    "capital": "Найроби",
    "currency": {
     "name": "кенийский шиллинг",
-    "code": "KES"
+    "code": "KES",
+    "short": "шиллинг"
    },
    "anthem": {
     "name": "О, бог всетворящий",
@@ -3054,10 +3231,12 @@
    "id": "kg",
    "name": "Кыргызстан",
    "kind": "un",
+   "region": "asia",
    "capital": "Бишкек",
    "currency": {
     "name": "киргизский сом",
-    "code": "KGS"
+    "code": "KGS",
+    "short": "сом"
    },
    "anthem": {
     "name": "Гимн Кыргызстана",
@@ -3083,10 +3262,12 @@
    "id": "kh",
    "name": "Камбоджа",
    "kind": "un",
+   "region": "asia",
    "capital": "Пномпень",
    "currency": {
     "name": "камбоджийский риель",
-    "code": "KHR"
+    "code": "KHR",
+    "short": "риель"
    },
    "anthem": {
     "name": "Величественное Королевство",
@@ -3112,6 +3293,7 @@
    "id": "ki",
    "name": "Кирибати",
    "kind": "un",
+   "region": "islands",
    "capital": "Южная Тарава",
    "currency": {
     "name": "австралийский доллар",
@@ -3141,10 +3323,12 @@
    "id": "km",
    "name": "Коморы",
    "kind": "un",
+   "region": "islands",
    "capital": "Морони",
    "currency": {
     "name": "франк Комор",
-    "code": "KMF"
+    "code": "KMF",
+    "short": "франк"
    },
    "anthem": {
     "name": "Союз великих островов",
@@ -3170,6 +3354,7 @@
    "id": "kn",
    "name": "Сент-Китс и Невис",
    "kind": "un",
+   "region": "islands",
    "capital": "Бастер",
    "currency": {
     "name": "восточно-карибский доллар",
@@ -3199,6 +3384,7 @@
    "id": "kos",
    "name": "Косово",
    "kind": "partial",
+   "region": "europe",
    "capital": "Приштина",
    "currency": {
     "name": "евро",
@@ -3228,10 +3414,12 @@
    "id": "kp",
    "name": "Северная Корея",
    "kind": "un",
+   "region": "asia",
    "capital": "Пхеньян",
    "currency": {
     "name": "вона КНДР",
-    "code": "KPW"
+    "code": "KPW",
+    "short": "вона"
    },
    "anthem": {
     "name": "Гимн КНДР",
@@ -3247,10 +3435,12 @@
    "id": "kr",
    "name": "Южная Корея",
    "kind": "un",
+   "region": "asia",
    "capital": "Сеул",
    "currency": {
     "name": "южнокорейская вона",
-    "code": "KRW"
+    "code": "KRW",
+    "short": "вона"
    },
    "anthem": {
     "name": "Эгукка",
@@ -3276,10 +3466,12 @@
    "id": "kw",
    "name": "Кувейт",
    "kind": "un",
+   "region": "asia",
    "capital": "Эль-Кувейт",
    "currency": {
     "name": "кувейтский динар",
-    "code": "KWD"
+    "code": "KWD",
+    "short": "динар"
    },
    "anthem": {
     "name": "Гимн Кувейта",
@@ -3306,10 +3498,12 @@
    "name": "Каймановы Острова",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Джорджтаун",
    "currency": {
     "name": "доллар Каймановых островов",
-    "code": "KYD"
+    "code": "KYD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Боже, храни короля",
@@ -3335,10 +3529,12 @@
    "id": "kz",
    "name": "Казахстан",
    "kind": "un",
+   "region": "asia",
    "capital": "Астана",
    "currency": {
     "name": "казахстанский тенге",
-    "code": "KZT"
+    "code": "KZT",
+    "short": "тенге"
    },
    "anthem": {
     "name": "Менің Қазақстаным («Мой Казахстан»)",
@@ -3364,10 +3560,12 @@
    "id": "la",
    "name": "Лаос",
    "kind": "un",
+   "region": "asia",
    "capital": "Вьентьян",
    "currency": {
     "name": "лаосский кип",
-    "code": "LAK"
+    "code": "LAK",
+    "short": "кип"
    },
    "anthem": {
     "name": "Гимн Лаоса",
@@ -3393,10 +3591,12 @@
    "id": "lb",
    "name": "Ливан",
    "kind": "un",
+   "region": "asia",
    "capital": "Бейрут",
    "currency": {
     "name": "ливанский фунт",
-    "code": "LBP"
+    "code": "LBP",
+    "short": "фунт"
    },
    "anthem": {
     "name": "Гимн Ливана",
@@ -3422,6 +3622,7 @@
    "id": "lc",
    "name": "Сент-Люсия",
    "kind": "un",
+   "region": "islands",
    "capital": "Кастри",
    "currency": {
     "name": "восточно-карибский доллар",
@@ -3451,6 +3652,7 @@
    "id": "li",
    "name": "Лихтенштейн",
    "kind": "un",
+   "region": "europe",
    "capital": "Вадуц",
    "currency": {
     "name": "швейцарский франк",
@@ -3480,10 +3682,12 @@
    "id": "lk",
    "name": "Шри-Ланка",
    "kind": "un",
+   "region": "asia",
    "capital": "Шри-Джаяварденепура-Котте",
    "currency": {
     "name": "ланкийская рупия",
-    "code": "LKR"
+    "code": "LKR",
+    "short": "рупия"
    },
    "anthem": {
     "name": "Мать Шри-Ланка",
@@ -3509,10 +3713,12 @@
    "id": "lr",
    "name": "Либерия",
    "kind": "un",
+   "region": "africa",
    "capital": "Монровия",
    "currency": {
     "name": "либерийский доллар",
-    "code": "LRD"
+    "code": "LRD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Вся слава Либерии, слава!",
@@ -3538,6 +3744,7 @@
    "id": "ls",
    "name": "Лесото",
    "kind": "un",
+   "region": "africa",
    "capital": "Масеру",
    "currency": {
     "name": "лоти",
@@ -3567,6 +3774,7 @@
    "id": "lt",
    "name": "Литва",
    "kind": "un",
+   "region": "europe",
    "capital": "Вильнюс",
    "currency": {
     "name": "евро",
@@ -3596,6 +3804,7 @@
    "id": "lu",
    "name": "Люксембург",
    "kind": "un",
+   "region": "europe",
    "capital": "Люксембург",
    "currency": {
     "name": "евро",
@@ -3625,6 +3834,7 @@
    "id": "lv",
    "name": "Латвия",
    "kind": "un",
+   "region": "europe",
    "capital": "Рига",
    "currency": {
     "name": "евро",
@@ -3654,10 +3864,12 @@
    "id": "ly",
    "name": "Ливия",
    "kind": "un",
+   "region": "africa",
    "capital": "Триполи",
    "currency": {
     "name": "ливийский динар",
-    "code": "LYD"
+    "code": "LYD",
+    "short": "динар"
    },
    "anthem": {
     "name": "Ливия, Ливия, Ливия",
@@ -3683,10 +3895,12 @@
    "id": "ma",
    "name": "Марокко",
    "kind": "un",
+   "region": "africa",
    "capital": "Рабат",
    "currency": {
     "name": "марокканский дирхам",
-    "code": "MAD"
+    "code": "MAD",
+    "short": "дирхам"
    },
    "anthem": {
     "name": "Гимн шерифов",
@@ -3712,6 +3926,7 @@
    "id": "mc",
    "name": "Монако",
    "kind": "un",
+   "region": "europe",
    "capital": "Монако",
    "currency": {
     "name": "евро",
@@ -3741,10 +3956,12 @@
    "id": "md",
    "name": "Молдова",
    "kind": "un",
+   "region": "europe",
    "capital": "Кишинёв",
    "currency": {
     "name": "молдавский лей",
-    "code": "MDL"
+    "code": "MDL",
+    "short": "лей"
    },
    "anthem": {
     "name": "Наш язык",
@@ -3770,6 +3987,7 @@
    "id": "me",
    "name": "Черногория",
    "kind": "un",
+   "region": "europe",
    "capital": "Подгорица",
    "currency": {
     "name": "евро",
@@ -3800,6 +4018,7 @@
    "name": "Сен-Мартен",
    "kind": "dependency",
    "sovereign": "fr",
+   "region": "islands",
    "capital": "Мариго",
    "currency": {
     "name": "евро",
@@ -3829,10 +4048,12 @@
    "id": "mg",
    "name": "Мадагаскар",
    "kind": "un",
+   "region": "africa",
    "capital": "Антананариву",
    "currency": {
     "name": "малагасийский ариари",
-    "code": "MGA"
+    "code": "MGA",
+    "short": "ариари"
    },
    "anthem": {
     "name": "Гимн Мадагаскара",
@@ -3858,6 +4079,7 @@
    "id": "mh",
    "name": "Маршалловы Острова",
    "kind": "un",
+   "region": "islands",
    "capital": "Маджуро",
    "currency": {
     "name": "доллар США",
@@ -3887,10 +4109,12 @@
    "id": "mk",
    "name": "Северная Македония",
    "kind": "un",
+   "region": "europe",
    "capital": "Скопье",
    "currency": {
     "name": "македонский денар",
-    "code": "MKD"
+    "code": "MKD",
+    "short": "денар"
    },
    "anthem": {
     "name": "Сегодня над Македонией",
@@ -3916,10 +4140,12 @@
    "id": "ml",
    "name": "Мали",
    "kind": "un",
+   "region": "africa",
    "capital": "Бамако",
    "currency": {
     "name": "франк КФА BCEAO",
-    "code": "XOF"
+    "code": "XOF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "За Африку и за тебя, Мали",
@@ -3945,6 +4171,7 @@
    "id": "mm",
    "name": "Мьянма",
    "kind": "un",
+   "region": "asia",
    "capital": "Нейпьидо",
    "currency": {
     "name": "кьят",
@@ -3974,10 +4201,12 @@
    "id": "mn",
    "name": "Монголия",
    "kind": "un",
+   "region": "asia",
    "capital": "Улан-Батор",
    "currency": {
     "name": "монгольский тугрик",
-    "code": "MNT"
+    "code": "MNT",
+    "short": "тугрик"
    },
    "anthem": {
     "name": "Гимн Монголии",
@@ -3998,6 +4227,7 @@
    "name": "Макао",
    "kind": "dependency",
    "sovereign": "cn",
+   "region": "asia",
    "currency": {
     "name": "патака",
     "code": "MOP"
@@ -4027,6 +4257,7 @@
    "name": "Северные Марианские Острова",
    "kind": "dependency",
    "sovereign": "us",
+   "region": "islands",
    "currency": {
     "name": "доллар США",
     "code": "USD"
@@ -4056,10 +4287,12 @@
    "id": "mr",
    "name": "Мавритания",
    "kind": "un",
+   "region": "africa",
    "capital": "Нуакшот",
    "currency": {
     "name": "мавританская угия",
-    "code": "MRU"
+    "code": "MRU",
+    "short": "угия"
    },
    "anthem": {
     "name": "Гимн Мавритании",
@@ -4086,6 +4319,7 @@
    "name": "Монтсеррат",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Брейдс",
    "currency": {
     "name": "восточно-карибский доллар",
@@ -4111,6 +4345,7 @@
    "id": "mt",
    "name": "Мальта",
    "kind": "un",
+   "region": "europe",
    "capital": "Валлетта",
    "currency": {
     "name": "евро",
@@ -4140,10 +4375,12 @@
    "id": "mu",
    "name": "Маврикий",
    "kind": "un",
+   "region": "islands",
    "capital": "Порт-Луи",
    "currency": {
     "name": "маврикийская рупия",
-    "code": "MUR"
+    "code": "MUR",
+    "short": "рупия"
    },
    "anthem": {
     "name": "Родина",
@@ -4168,10 +4405,12 @@
    "id": "mv",
    "name": "Мальдивы",
    "kind": "un",
+   "region": "asia",
    "capital": "Мале",
    "currency": {
     "name": "мальдивская руфия",
-    "code": "MVR"
+    "code": "MVR",
+    "short": "руфия"
    },
    "anthem": {
     "name": "Приветствуем нашу страну",
@@ -4197,10 +4436,12 @@
    "id": "mw",
    "name": "Малави",
    "kind": "un",
+   "region": "africa",
    "capital": "Лилонгве",
    "currency": {
     "name": "малавийская квача",
-    "code": "MWK"
+    "code": "MWK",
+    "short": "квача"
    },
    "anthem": {
     "name": "Боже, благослови Малави",
@@ -4226,10 +4467,12 @@
    "id": "mx",
    "name": "Мексика",
    "kind": "un",
+   "region": "america",
    "capital": "Мехико",
    "currency": {
     "name": "мексиканское песо",
-    "code": "MXN"
+    "code": "MXN",
+    "short": "песо"
    },
    "anthem": {
     "name": "Гимн Мексики",
@@ -4255,10 +4498,12 @@
    "id": "my",
    "name": "Малайзия",
    "kind": "un",
+   "region": "asia",
    "capital": "Куала-Лумпур",
    "currency": {
     "name": "малайзийский ринггит",
-    "code": "MYR"
+    "code": "MYR",
+    "short": "ринггит"
    },
    "anthem": {
     "name": "Моя страна",
@@ -4284,10 +4529,12 @@
    "id": "mz",
    "name": "Мозамбик",
    "kind": "un",
+   "region": "africa",
    "capital": "Мапуту",
    "currency": {
     "name": "мозамбикский метикал",
-    "code": "MZN"
+    "code": "MZN",
+    "short": "метикал"
    },
    "anthem": {
     "name": "Любимая Родина",
@@ -4313,10 +4560,12 @@
    "id": "na",
    "name": "Намибия",
    "kind": "un",
+   "region": "africa",
    "capital": "Виндхук",
    "currency": {
     "name": "доллар Намибии",
-    "code": "NAD"
+    "code": "NAD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Намибия, земля храбрых",
@@ -4343,6 +4592,7 @@
    "name": "Новая Каледония",
    "kind": "dependency",
    "sovereign": "fr",
+   "region": "asia",
    "capital": "Нумеа",
    "currency": {
     "name": "французский тихоокеанский франк",
@@ -4372,10 +4622,12 @@
    "id": "ne",
    "name": "Нигер",
    "kind": "un",
+   "region": "africa",
    "capital": "Ниамей",
    "currency": {
     "name": "франк КФА BCEAO",
-    "code": "XOF"
+    "code": "XOF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Честь Отечества",
@@ -4401,6 +4653,7 @@
    "name": "Остров Норфолк",
    "kind": "dependency",
    "sovereign": "au",
+   "region": "islands",
    "capital": "Кингстон",
    "currency": {
     "name": "австралийский доллар",
@@ -4420,10 +4673,12 @@
    "id": "ng",
    "name": "Нигерия",
    "kind": "un",
+   "region": "africa",
    "capital": "Абуджа",
    "currency": {
     "name": "нигерийская найра",
-    "code": "NGN"
+    "code": "NGN",
+    "short": "найра"
    },
    "anthem": {
     "name": "Нигерия, мы приветствуем тебя",
@@ -4448,10 +4703,12 @@
    "id": "ni",
    "name": "Никарагуа",
    "kind": "un",
+   "region": "america",
    "capital": "Манагуа",
    "currency": {
     "name": "никарагуанская кордоба",
-    "code": "NIO"
+    "code": "NIO",
+    "short": "кордоба"
    },
    "anthem": {
     "name": "Приветствуем тебя, Никарагуа",
@@ -4477,6 +4734,7 @@
    "id": "nl",
    "name": "Нидерланды",
    "kind": "un",
+   "region": "europe",
    "capital": "Амстердам",
    "currency": {
     "name": "евро",
@@ -4506,10 +4764,12 @@
    "id": "no",
    "name": "Норвегия",
    "kind": "un",
+   "region": "europe",
    "capital": "Осло",
    "currency": {
     "name": "норвежская крона",
-    "code": "NOK"
+    "code": "NOK",
+    "short": "крона"
    },
    "anthem": {
     "name": "Да, мы любим этот край",
@@ -4535,10 +4795,12 @@
    "id": "np",
    "name": "Непал",
    "kind": "un",
+   "region": "asia",
    "capital": "Катманду",
    "currency": {
     "name": "непальская рупия",
-    "code": "NPR"
+    "code": "NPR",
+    "short": "рупия"
    },
    "anthem": {
     "name": "Мы — тысячи цветов",
@@ -4564,6 +4826,7 @@
    "id": "nr",
    "name": "Науру",
    "kind": "un",
+   "region": "islands",
    "capital": "Ярен",
    "currency": {
     "name": "австралийский доллар",
@@ -4594,6 +4857,7 @@
    "name": "Ниуэ",
    "kind": "dependency",
    "sovereign": "nz",
+   "region": "islands",
    "capital": "Алофи",
    "currency": {
     "name": "новозеландский доллар",
@@ -4619,10 +4883,12 @@
    "id": "nz",
    "name": "Новая Зеландия",
    "kind": "un",
+   "region": "asia",
    "capital": "Веллингтон",
    "currency": {
     "name": "новозеландский доллар",
-    "code": "NZD"
+    "code": "NZD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Боже, защити Новую Зеландию",
@@ -4648,10 +4914,12 @@
    "id": "om",
    "name": "Оман",
    "kind": "un",
+   "region": "asia",
    "capital": "Маскат",
    "currency": {
     "name": "оманский риал",
-    "code": "OMR"
+    "code": "OMR",
+    "short": "риал"
    },
    "anthem": {
     "name": "Гимн Омана",
@@ -4677,6 +4945,7 @@
    "id": "pa",
    "name": "Панама",
    "kind": "un",
+   "region": "america",
    "capital": "Панама",
    "currency": {
     "name": "бальбоа",
@@ -4706,10 +4975,12 @@
    "id": "pe",
    "name": "Перу",
    "kind": "un",
+   "region": "america",
    "capital": "Лима",
    "currency": {
     "name": "перуанский соль",
-    "code": "PEN"
+    "code": "PEN",
+    "short": "соль"
    },
    "anthem": {
     "name": "Гимн Перу",
@@ -4736,6 +5007,7 @@
    "name": "Французская Полинезия",
    "kind": "dependency",
    "sovereign": "fr",
+   "region": "islands",
    "capital": "Папеэте",
    "currency": {
     "name": "французский тихоокеанский франк",
@@ -4758,6 +5030,7 @@
    "id": "pg",
    "name": "Папуа — Новая Гвинея",
    "kind": "un",
+   "region": "asia",
    "capital": "Порт-Морсби",
    "currency": {
     "name": "кина",
@@ -4787,10 +5060,12 @@
    "id": "ph",
    "name": "Филиппины",
    "kind": "un",
+   "region": "asia",
    "capital": "Манила",
    "currency": {
     "name": "филиппинское песо",
-    "code": "PHP"
+    "code": "PHP",
+    "short": "песо"
    },
    "anthem": {
     "name": "Избранная земля",
@@ -4816,10 +5091,12 @@
    "id": "pk",
    "name": "Пакистан",
    "kind": "un",
+   "region": "asia",
    "capital": "Исламабад",
    "currency": {
     "name": "пакистанская рупия",
-    "code": "PKR"
+    "code": "PKR",
+    "short": "рупия"
    },
    "anthem": {
     "name": "Кауми Тарана",
@@ -4845,10 +5122,12 @@
    "id": "pl",
    "name": "Польша",
    "kind": "un",
+   "region": "europe",
    "capital": "Варшава",
    "currency": {
     "name": "польский злотый",
-    "code": "PLN"
+    "code": "PLN",
+    "short": "злотый"
    },
    "anthem": {
     "name": "Марш Домбровского",
@@ -4875,6 +5154,7 @@
    "name": "Сен-Пьер и Микелон",
    "kind": "dependency",
    "sovereign": "fr",
+   "region": "islands",
    "capital": "Сен-Пьер",
    "currency": {
     "name": "евро",
@@ -4901,6 +5181,7 @@
    "name": "Острова Питкэрн",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Адамстаун",
    "currency": {
     "name": "новозеландский доллар",
@@ -4921,6 +5202,7 @@
    "name": "Пуэрто-Рико",
    "kind": "dependency",
    "sovereign": "us",
+   "region": "america",
    "capital": "Сан-Хуан",
    "currency": {
     "name": "доллар США",
@@ -4950,6 +5232,7 @@
    "id": "ps",
    "name": "Палестина",
    "kind": "observer",
+   "region": "asia",
    "capital": "Рамалла",
    "currency": {
     "name": "новый израильский шекель",
@@ -4979,6 +5262,7 @@
    "id": "pt",
    "name": "Португалия",
    "kind": "un",
+   "region": "europe",
    "capital": "Лиссабон",
    "currency": {
     "name": "евро",
@@ -5008,6 +5292,7 @@
    "id": "pw",
    "name": "Палау",
    "kind": "un",
+   "region": "islands",
    "capital": "Нгерулмуд",
    "currency": {
     "name": "доллар США",
@@ -5037,10 +5322,12 @@
    "id": "py",
    "name": "Парагвай",
    "kind": "un",
+   "region": "america",
    "capital": "Асунсьон",
    "currency": {
     "name": "парагвайский гуарани",
-    "code": "PYG"
+    "code": "PYG",
+    "short": "гуарани"
    },
    "anthem": {
     "name": "Парагвайцы, Республика или смерть!",
@@ -5066,10 +5353,12 @@
    "id": "qa",
    "name": "Катар",
    "kind": "un",
+   "region": "asia",
    "capital": "Доха",
    "currency": {
     "name": "катарский риал",
-    "code": "QAR"
+    "code": "QAR",
+    "short": "риал"
    },
    "anthem": {
     "name": "Мир эмиру",
@@ -5095,10 +5384,12 @@
    "id": "ro",
    "name": "Румыния",
    "kind": "un",
+   "region": "europe",
    "capital": "Бухарест",
    "currency": {
     "name": "румынский лей",
-    "code": "RON"
+    "code": "RON",
+    "short": "лей"
    },
    "anthem": {
     "name": "Пробудись, румын!",
@@ -5124,10 +5415,12 @@
    "id": "rs",
    "name": "Сербия",
    "kind": "un",
+   "region": "europe",
    "capital": "Белград",
    "currency": {
     "name": "сербский динар",
-    "code": "RSD"
+    "code": "RSD",
+    "short": "динар"
    },
    "anthem": {
     "name": "Боже праведный",
@@ -5153,10 +5446,12 @@
    "id": "ru",
    "name": "Россия",
    "kind": "un",
+   "region": "europe",
    "capital": "Москва",
    "currency": {
     "name": "российский рубль",
-    "code": "RUB"
+    "code": "RUB",
+    "short": "рубль"
    },
    "anthem": {
     "name": "Гимн России",
@@ -5182,10 +5477,12 @@
    "id": "rw",
    "name": "Руанда",
    "kind": "un",
+   "region": "africa",
    "capital": "Кигали",
    "currency": {
     "name": "руандийский франк",
-    "code": "RWF"
+    "code": "RWF",
+    "short": "франк"
    },
    "anthem": {
     "name": "Прекрасная Руанда",
@@ -5211,10 +5508,12 @@
    "id": "sa",
    "name": "Саудовская Аравия",
    "kind": "un",
+   "region": "asia",
    "capital": "Эр-Рияд",
    "currency": {
     "name": "саудовский риял",
-    "code": "SAR"
+    "code": "SAR",
+    "short": "риял"
    },
    "anthem": {
     "name": "Да здравствует король",
@@ -5240,10 +5539,12 @@
    "id": "sb",
    "name": "Соломоновы Острова",
    "kind": "un",
+   "region": "asia",
    "capital": "Хониара",
    "currency": {
     "name": "доллар Соломоновых Островов",
-    "code": "SBD"
+    "code": "SBD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Боже, храни наши Соломоновы Острова",
@@ -5261,12 +5562,14 @@
   },
   {
    "id": "sc",
-   "name": "Сейшельские Острова",
+   "name": "Сейшелы",
    "kind": "un",
+   "region": "islands",
    "capital": "Виктория",
    "currency": {
     "name": "сейшельская рупия",
-    "code": "SCR"
+    "code": "SCR",
+    "short": "рупия"
    },
    "anthem": {
     "name": "Встанем вместе, все сейшельцы",
@@ -5292,10 +5595,12 @@
    "id": "sd",
    "name": "Судан",
    "kind": "un",
+   "region": "africa",
    "capital": "Хартум",
    "currency": {
     "name": "суданский фунт",
-    "code": "SDG"
+    "code": "SDG",
+    "short": "фунт"
    },
    "anthem": {
     "name": "Мы — армия Аллаха, армия Отчизны",
@@ -5321,10 +5626,12 @@
    "id": "se",
    "name": "Швеция",
    "kind": "un",
+   "region": "europe",
    "capital": "Стокгольм",
    "currency": {
     "name": "шведская крона",
-    "code": "SEK"
+    "code": "SEK",
+    "short": "крона"
    },
    "anthem": {
     "name": "Ты древняя, Ты свободная",
@@ -5350,10 +5657,12 @@
    "id": "sg",
    "name": "Сингапур",
    "kind": "un",
+   "region": "asia",
    "capital": "Сингапур",
    "currency": {
     "name": "сингапурский доллар",
-    "code": "SGD"
+    "code": "SGD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Вперёд, Сингапур",
@@ -5380,10 +5689,12 @@
    "name": "Острова Святой Елены, Вознесения и Тристан-да-Кунья",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Джеймстаун",
    "currency": {
     "name": "фунт Святой Елены",
-    "code": "SHP"
+    "code": "SHP",
+    "short": "фунт"
    },
    "anthem": {
     "name": "Боже, храни короля",
@@ -5405,6 +5716,7 @@
    "id": "si",
    "name": "Словения",
    "kind": "un",
+   "region": "europe",
    "capital": "Любляна",
    "currency": {
     "name": "евро",
@@ -5434,6 +5746,7 @@
    "id": "sk",
    "name": "Словакия",
    "kind": "un",
+   "region": "europe",
    "capital": "Братислава",
    "currency": {
     "name": "евро",
@@ -5463,6 +5776,7 @@
    "id": "sl",
    "name": "Сьерра-Леоне",
    "kind": "un",
+   "region": "africa",
    "capital": "Фритаун",
    "currency": {
     "name": "леоне",
@@ -5492,6 +5806,7 @@
    "id": "sm",
    "name": "Сан-Марино",
    "kind": "un",
+   "region": "europe",
    "capital": "Сан-Марино",
    "currency": {
     "name": "евро",
@@ -5521,10 +5836,12 @@
    "id": "sn",
    "name": "Сенегал",
    "kind": "un",
+   "region": "africa",
    "capital": "Дакар",
    "currency": {
     "name": "франк КФА BCEAO",
-    "code": "XOF"
+    "code": "XOF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Сыграйте на своих кора, ударьте в балафоны",
@@ -5550,10 +5867,12 @@
    "id": "so",
    "name": "Сомали",
    "kind": "un",
+   "region": "africa",
    "capital": "Могадишо",
    "currency": {
     "name": "сомалийский шиллинг",
-    "code": "SOS"
+    "code": "SOS",
+    "short": "шиллинг"
    },
    "anthem": {
     "name": "Хвалите родину",
@@ -5579,9 +5898,11 @@
    "id": "sol",
    "name": "Сомалиленд",
    "kind": "partial",
+   "region": "africa",
    "capital": "Харгейса",
    "currency": {
-    "name": "сомалилендский шиллинг"
+    "name": "сомалилендский шиллинг",
+    "short": "шиллинг"
    },
    "anthem": {
     "name": "Живи для мира",
@@ -5603,10 +5924,12 @@
    "id": "sr",
    "name": "Суринам",
    "kind": "un",
+   "region": "america",
    "capital": "Парамарибо",
    "currency": {
     "name": "суринамский доллар",
-    "code": "SRD"
+    "code": "SRD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Гимн Суринама",
@@ -5632,10 +5955,12 @@
    "id": "ss",
    "name": "Южный Судан",
    "kind": "un",
+   "region": "africa",
    "capital": "Джуба",
    "currency": {
     "name": "южносуданский фунт",
-    "code": "SSP"
+    "code": "SSP",
+    "short": "фунт"
    },
    "anthem": {
     "name": "Гимн Южного Судана",
@@ -5661,10 +5986,12 @@
    "id": "st",
    "name": "Сан-Томе и Принсипи",
    "kind": "un",
+   "region": "islands",
    "capital": "Сан-Томе",
    "currency": {
     "name": "добра Сан-Томе и Принсипи",
-    "code": "STN"
+    "code": "STN",
+    "short": "добра"
    },
    "anthem": {
     "name": "Полная независимость",
@@ -5689,6 +6016,7 @@
    "id": "sv",
    "name": "Сальвадор",
    "kind": "un",
+   "region": "america",
    "capital": "Сан-Сальвадор",
    "currency": {
     "name": "доллар США",
@@ -5719,6 +6047,7 @@
    "name": "Синт-Мартен",
    "kind": "dependency",
    "sovereign": "nl",
+   "region": "islands",
    "capital": "Филипсбург",
    "currency": {
     "name": "карибский гульден",
@@ -5747,10 +6076,12 @@
    "id": "sy",
    "name": "Сирия",
    "kind": "un",
+   "region": "asia",
    "capital": "Дамаск",
    "currency": {
     "name": "сирийский фунт",
-    "code": "SYP"
+    "code": "SYP",
+    "short": "фунт"
    },
    "anthem": {
     "name": "Во имя славы и Родины",
@@ -5776,6 +6107,7 @@
    "id": "sz",
    "name": "Эсватини",
    "kind": "un",
+   "region": "africa",
    "capital": "Мбабане",
    "currency": {
     "name": "лилангени",
@@ -5806,6 +6138,7 @@
    "name": "Тёркс и Кайкос",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Коберн-Таун",
    "currency": {
     "name": "доллар США",
@@ -5835,10 +6168,12 @@
    "id": "td",
    "name": "Чад",
    "kind": "un",
+   "region": "africa",
    "capital": "Нджамена",
    "currency": {
     "name": "франк КФА BEAC",
-    "code": "XAF"
+    "code": "XAF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Гимн Чада",
@@ -5865,6 +6200,7 @@
    "name": "Французские Южные и Антарктические территории",
    "kind": "dependency",
    "sovereign": "fr",
+   "region": "islands",
    "capital": "Порт-о-Франсе",
    "currency": {
     "name": "евро",
@@ -5880,10 +6216,12 @@
    "id": "tg",
    "name": "Того",
    "kind": "un",
+   "region": "africa",
    "capital": "Ломе",
    "currency": {
     "name": "франк КФА BCEAO",
-    "code": "XOF"
+    "code": "XOF",
+    "short": "франк КФА"
    },
    "anthem": {
     "name": "Привет тебе, земля наших предков",
@@ -5903,10 +6241,12 @@
    "id": "th",
    "name": "Таиланд",
    "kind": "un",
+   "region": "asia",
    "capital": "Бангкок",
    "currency": {
     "name": "тайский бат",
-    "code": "THB"
+    "code": "THB",
+    "short": "бат"
    },
    "anthem": {
     "name": "Гимн Таиланда",
@@ -5932,10 +6272,12 @@
    "id": "tj",
    "name": "Таджикистан",
    "kind": "un",
+   "region": "asia",
    "capital": "Душанбе",
    "currency": {
     "name": "таджикский сомони",
-    "code": "TJS"
+    "code": "TJS",
+    "short": "сомони"
    },
    "anthem": {
     "name": "Гимн Таджикистана",
@@ -5961,6 +6303,7 @@
    "id": "tl",
    "name": "Восточный Тимор",
    "kind": "un",
+   "region": "asia",
    "capital": "Дили",
    "currency": {
     "name": "доллар США",
@@ -5990,10 +6333,12 @@
    "id": "tm",
    "name": "Туркменистан",
    "kind": "un",
+   "region": "asia",
    "capital": "Ашхабад",
    "currency": {
     "name": "туркменский манат",
-    "code": "TMT"
+    "code": "TMT",
+    "short": "манат"
    },
    "anthem": {
     "name": "Гимн Туркменистана",
@@ -6019,10 +6364,12 @@
    "id": "tn",
    "name": "Тунис",
    "kind": "un",
+   "region": "africa",
    "capital": "Тунис",
    "currency": {
     "name": "тунисский динар",
-    "code": "TND"
+    "code": "TND",
+    "short": "динар"
    },
    "anthem": {
     "name": "Защитники Отечества",
@@ -6048,10 +6395,12 @@
    "id": "to",
    "name": "Тонга",
    "kind": "un",
+   "region": "islands",
    "capital": "Нукуалофа",
    "currency": {
     "name": "тонганская паанга",
-    "code": "TOP"
+    "code": "TOP",
+    "short": "паанга"
    },
    "anthem": {
     "name": "Песня короля островов Тонга",
@@ -6077,10 +6426,12 @@
    "id": "tr",
    "name": "Турция",
    "kind": "un",
+   "region": "asia",
    "capital": "Анкара",
    "currency": {
     "name": "турецкая лира",
-    "code": "TRY"
+    "code": "TRY",
+    "short": "лира"
    },
    "anthem": {
     "name": "Марш независимости",
@@ -6106,10 +6457,12 @@
    "id": "tt",
    "name": "Тринидад и Тобаго",
    "kind": "un",
+   "region": "america",
    "capital": "Порт-оф-Спейн",
    "currency": {
     "name": "доллар Тринидада и Тобаго",
-    "code": "TTD"
+    "code": "TTD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Двигаясь от любви к свободе",
@@ -6135,6 +6488,7 @@
    "id": "tv",
    "name": "Тувалу",
    "kind": "un",
+   "region": "islands",
    "capital": "Фунафути",
    "currency": {
     "name": "австралийский доллар",
@@ -6164,10 +6518,12 @@
    "id": "tw",
    "name": "Тайвань",
    "kind": "partial",
+   "region": "asia",
    "capital": "Тайбэй",
    "currency": {
     "name": "новый тайваньский доллар",
-    "code": "TWD"
+    "code": "TWD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Гимн Китайской Республики",
@@ -6189,10 +6545,12 @@
    "id": "tz",
    "name": "Танзания",
    "kind": "un",
+   "region": "africa",
    "capital": "Додома",
    "currency": {
     "name": "танзанийский шиллинг",
-    "code": "TZS"
+    "code": "TZS",
+    "short": "шиллинг"
    },
    "anthem": {
     "name": "Боже, благослови Африку",
@@ -6218,10 +6576,12 @@
    "id": "ua",
    "name": "Украина",
    "kind": "un",
+   "region": "europe",
    "capital": "Киев",
    "currency": {
     "name": "украинская гривна",
-    "code": "UAH"
+    "code": "UAH",
+    "short": "гривна"
    },
    "anthem": {
     "name": "Ещё не умерла Украины и слава, и воля",
@@ -6247,10 +6607,12 @@
    "id": "ug",
    "name": "Уганда",
    "kind": "un",
+   "region": "africa",
    "capital": "Кампала",
    "currency": {
     "name": "угандийский шиллинг",
-    "code": "UGX"
+    "code": "UGX",
+    "short": "шиллинг"
    },
    "anthem": {
     "name": "О, Уганда, прекрасная страна",
@@ -6276,10 +6638,12 @@
    "id": "us",
    "name": "США",
    "kind": "un",
+   "region": "america",
    "capital": "Вашингтон",
    "currency": {
     "name": "доллар США",
-    "code": "USD"
+    "code": "USD",
+    "short": "доллар"
    },
    "anthem": {
     "name": "Знамя, усыпанное звёздами",
@@ -6305,10 +6669,12 @@
    "id": "uy",
    "name": "Уругвай",
    "kind": "un",
+   "region": "america",
    "capital": "Монтевидео",
    "currency": {
     "name": "уругвайское песо",
-    "code": "UYU"
+    "code": "UYU",
+    "short": "песо"
    },
    "anthem": {
     "name": "Уругвайцы, отчизна либо могила!",
@@ -6334,10 +6700,12 @@
    "id": "uz",
    "name": "Узбекистан",
    "kind": "un",
+   "region": "asia",
    "capital": "Ташкент",
    "currency": {
     "name": "узбекский сум",
-    "code": "UZS"
+    "code": "UZS",
+    "short": "сум"
    },
    "anthem": {
     "name": "Гимн Узбекистана",
@@ -6363,6 +6731,7 @@
    "id": "va",
    "name": "Ватикан",
    "kind": "observer",
+   "region": "europe",
    "capital": "Ватикан",
    "currency": {
     "name": "евро",
@@ -6388,6 +6757,7 @@
    "id": "vc",
    "name": "Сент-Винсент и Гренадины",
    "kind": "un",
+   "region": "islands",
    "capital": "Кингстаун",
    "currency": {
     "name": "восточно-карибский доллар",
@@ -6417,6 +6787,7 @@
    "id": "ve",
    "name": "Венесуэла",
    "kind": "un",
+   "region": "america",
    "capital": "Каракас",
    "currency": {
     "name": "суверенный боливар",
@@ -6447,6 +6818,7 @@
    "name": "Британские Виргинские Острова",
    "kind": "dependency",
    "sovereign": "gb",
+   "region": "islands",
    "capital": "Род-Таун",
    "currency": {
     "name": "доллар США",
@@ -6473,6 +6845,7 @@
    "name": "Американские Виргинские Острова",
    "kind": "dependency",
    "sovereign": "us",
+   "region": "islands",
    "capital": "Шарлотта-Амалия",
    "currency": {
     "name": "доллар США",
@@ -6502,10 +6875,12 @@
    "id": "vn",
    "name": "Вьетнам",
    "kind": "un",
+   "region": "asia",
    "capital": "Ханой",
    "currency": {
     "name": "вьетнамский донг",
-    "code": "VND"
+    "code": "VND",
+    "short": "донг"
    },
    "anthem": {
     "name": "Марш наступающей армии",
@@ -6531,6 +6906,7 @@
    "id": "vu",
    "name": "Вануату",
    "kind": "un",
+   "region": "asia",
    "capital": "Порт-Вила",
    "currency": {
     "name": "вату",
@@ -6561,6 +6937,7 @@
    "name": "Уоллис и Футуна",
    "kind": "dependency",
    "sovereign": "fr",
+   "region": "islands",
    "capital": "Мата-Уту",
    "currency": {
     "name": "французский тихоокеанский франк",
@@ -6586,10 +6963,12 @@
    "id": "ws",
    "name": "Самоа",
    "kind": "un",
+   "region": "islands",
    "capital": "Апиа",
    "currency": {
     "name": "самоанская тала",
-    "code": "WST"
+    "code": "WST",
+    "short": "тала"
    },
    "anthem": {
     "name": "Флаг свободы",
@@ -6615,10 +6994,12 @@
    "id": "ye",
    "name": "Йемен",
    "kind": "un",
+   "region": "asia",
    "capital": "Сана",
    "currency": {
     "name": "йеменский риал",
-    "code": "YER"
+    "code": "YER",
+    "short": "риал"
    },
    "anthem": {
     "name": "О мир, повторяй мой гимн!",
@@ -6644,10 +7025,12 @@
    "id": "za",
    "name": "ЮАР",
    "kind": "un",
+   "region": "africa",
    "capital": "Претория",
    "currency": {
     "name": "южноафриканский рэнд",
-    "code": "ZAR"
+    "code": "ZAR",
+    "short": "рэнд"
    },
    "anthem": {
     "name": "Боже, благослови Африку / Голос Южной Африки",
@@ -6673,10 +7056,12 @@
    "id": "zm",
    "name": "Замбия",
    "kind": "un",
+   "region": "africa",
    "capital": "Лусака",
    "currency": {
     "name": "замбийская квача",
-    "code": "ZMW"
+    "code": "ZMW",
+    "short": "квача"
    },
    "anthem": {
     "name": "Стой и пой о Замбии, гордой и свободной",
@@ -6702,10 +7087,12 @@
    "id": "zw",
    "name": "Зимбабве",
    "kind": "un",
+   "region": "africa",
    "capital": "Хараре",
    "currency": {
     "name": "зимбабвийский золотой",
-    "code": "ZWG"
+    "code": "ZWG",
+    "short": "золотой"
    },
    "anthem": {
     "name": "Гимн Зимбабве",

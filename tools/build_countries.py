@@ -19,6 +19,26 @@ SOVEREIGNS = {
     "GB1": "gb", "FR1": "fr", "US1": "us", "NL1": "nl", "DN1": "dk",
     "AU1": "au", "NZ1": "nz", "CH1": "cn", "FI1": "fi",
 }  # fmt: skip
+# Quiz regions; "asia" includes Oceania.
+REGION_BY_CONTINENT = {
+    "Europe": "europe",
+    "Asia": "asia",
+    "Oceania": "asia",
+    "Africa": "africa",
+    "North America": "america",
+    "South America": "america",
+}
+# Large islands and archipelagos that are noticeable on the map stay with their continent; the rest are listed here.
+SMALL_ISLANDS = {
+    # sovereign states
+    "ag", "bb", "dm", "gd", "kn", "lc", "vc",
+    "fm", "ki", "mh", "nr", "pw", "to", "tv", "ws",
+    "km", "mu", "sc", "st",
+    # territories
+    "ai", "aw", "bl", "bm", "cw", "ky", "mf", "ms", "pm", "sx", "tc", "vg", "vi",
+    "as", "atc", "ck", "gu", "mp", "nf", "nu", "pf", "pn", "wf",
+    "gs", "hm", "io", "ioa", "sh", "tf",
+}  # fmt: skip
 WORLD_BANK_URL = (
     "https://api.worldbank.org/v2/country/all/indicator/%s?format=json&per_page=20000&mrnev=1"
 )
@@ -247,6 +267,31 @@ def query_world_bank(indicator: str) -> dict[str, dict]:
     }
 
 
+def quiz_region(id_: str, props: dict) -> str:
+    if id_ in SMALL_ISLANDS:
+        return "islands"
+    # Natural Earth files the Maldives under "Seven seas" instead of a continent.
+    return "asia" if id_ == "mv" else REGION_BY_CONTINENT[props["CONTINENT"]]
+
+
+def add_quiz_currency_names(countries: list[dict]) -> None:
+    """Add currency.short: the full name often contains the country's own adjective, which gives the quiz answer away."""
+    table = json.loads((ROOT / "tools" / "currency_quiz_names.json").read_text(encoding="utf-8"))
+    short, issuers = table["short"], table["issuers"]
+    users: dict[str, set[str]] = {}
+    for country in countries:
+        if currency := country.get("currency"):
+            name = currency["name"]
+            users.setdefault(name, set()).add(country["id"])
+            # In a country that borrows the currency the full name gives nothing away and says more.
+            if name in short and issuers.get(name, country["id"]) == country["id"]:
+                currency["short"] = short[name]
+    unknown = sorted(short.keys() - users.keys())
+    unknown += [f"{name}: {id_}" for name, id_ in issuers.items() if name not in short or id_ not in users.get(name, ())]
+    if unknown:
+        raise SystemExit("currency_quiz_names.json: no such currency or issuer: " + ", ".join(unknown))
+
+
 def main() -> None:
     overrides = json.loads((ROOT / "tools" / "overrides.json").read_text(encoding="utf-8"))
     features = {f["id"]: f["properties"] for f in natural_earth_features() if f["id"] not in NO_CARD}
@@ -274,6 +319,7 @@ def main() -> None:
             country |= {"kind": "dependency", "sovereign": sovereign}
         else:
             country["kind"] = "un"
+        country["region"] = quiz_region(id_, props)
 
         for query, field in (("capitals", "capital"), ("currencies", "currency"), ("anthems", "anthem")):
             options = {row["name"]: row for row in best_ranked(wikidata[query].get(qid, []))}
@@ -310,6 +356,7 @@ def main() -> None:
         countries.append({k: v for k, v in country.items() if v is not None})
 
     add_recordings(countries, wikidata["anthems"], overrides)
+    add_quiz_currency_names(countries)
 
     # "updated" is the age of the downloads, so a re-run from cache gives the same file.
     updated = date.fromtimestamp((CACHE / "wikidata_population.json").stat().st_mtime).isoformat()

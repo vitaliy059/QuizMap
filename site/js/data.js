@@ -7,7 +7,7 @@
  * @property {'un' | 'observer' | 'partial' | 'dependency'} kind
  * @property {string} [sovereign] id of the parent state, only for dependencies
  * @property {string} [capital]
- * @property {{ name: string, code?: string }} [currency]
+ * @property {{ name: string, code?: string, short?: string }} [currency] short is the name for a quiz question, when the full one gives the country away
  * @property {Stat} [population]
  * @property {Stat} [gdpPerCapita]
  * @property {string} [wikidata]

@@ -1,0 +1,118 @@
+/* What belongs to the plain map gives way to the quiz; a stray tap on the credits would lose the game. */
+body:has(> #quiz:not([hidden])) > :is(#toolbar, #credits-link) { display: none; }
+
+#quiz {
+  --side: max(12px, 50% - 240px); /* on a wide screen the content is a column in the middle */
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--side) 12px;
+  overflow-y: auto;
+  background: var(--surface);
+}
+#quiz[hidden] { display: none; }
+#quiz :is(h2, p) { margin: 0; white-space: pre-line; }
+#quiz small { color: var(--muted); font-size: 13px; }
+
+.quiz-header { display: flex; align-items: center; min-height: 52px; padding-left: 4px; }
+#quiz .quiz-leave { margin-right: -8px; } /* lines up the cross itself, not its tap area */
+.quiz-title { flex: 1; display: flex; align-items: baseline; gap: 6px; margin: 0; font-size: 16px; font-weight: 400; font-variant-numeric: tabular-nums; }
+.quiz-title small { margin-left: auto; padding-right: 8px; }
+[data-view=setup] .quiz-title { font-size: 22px; font-weight: 700; }
+
+.quiz-primary {
+  min-height: 48px;
+  padding: 8px 20px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--accent);
+  color: var(--border);
+  font-weight: 600;
+  cursor: pointer;
+}
+.quiz-primary:disabled { background: var(--rule); color: var(--muted); cursor: default; }
+
+/* Setup */
+#quiz form { display: grid; gap: 20px; }
+#quiz fieldset { margin: 0; padding: 0; border: 0; }
+#quiz fieldset:disabled { opacity: .4; }
+#quiz legend { padding: 0 4px 6px; color: var(--muted); font-size: 14px; }
+.quiz-modes div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+/* The last group has two modes, and one of the names is long. */
+.quiz-modes label:nth-child(2):last-child { grid-column: span 2; }
+.quiz-chips div { display: flex; flex-wrap: wrap; gap: 8px; }
+#quiz label {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 4px 8px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  background: var(--rule);
+  line-height: 1.2;
+}
+#quiz .quiz-chips label { min-height: 44px; padding: 4px 16px; border-radius: 99px; }
+#quiz label:has(:checked) { border-color: var(--accent); background: color-mix(in oklab, var(--rule), var(--accent) 18%); }
+#quiz label:has(:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+#quiz .quiz-modes label:has(:disabled) { opacity: .4; }
+#quiz input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+#quiz input:disabled { cursor: default; }
+
+/* Question */
+.quiz-prompt { display: flex; align-items: center; gap: 14px; }
+.quiz-prompt p { color: var(--muted); font-size: 14px; line-height: 1.3; }
+.quiz-prompt strong { font-size: 22px; line-height: 1.2; text-align: center; text-wrap: balance; overflow-wrap: break-word; }
+.quiz-prompt strong::first-letter { text-transform: uppercase; }
+
+/* On the map: only the two bars take taps. */
+#quiz[data-view=map] { overflow: hidden; background: none; pointer-events: none; }
+[data-view=map] :is(.quiz-panel, .quiz-feedback) { background: var(--surface); box-shadow: var(--shadow); pointer-events: auto; }
+[data-view=map] .quiz-panel { margin: 0 -12px; padding: 0 12px 10px; border-radius: 0 0 16px 16px; }
+/* The same height for every kind, or the map would shift from question to question. */
+[data-view=map] .quiz-prompt { height: 60px; padding-left: 4px; }
+[data-view=map] .quiz-prompt:has(strong) { flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; }
+.quiz-prompt .picture { flex: none; }
+.quiz-prompt .picture img { height: 56px; max-width: 150px; }
+
+[data-view=choice] .quiz-prompt { flex-direction: column; justify-content: center; }
+[data-view=choice] .quiz-panel { flex: 1 0 auto; display: flex; flex-direction: column; }
+[data-view=choice] .quiz-prompt { flex: 1; padding: 8px 0 16px; }
+[data-view=choice] .quiz-prompt strong { font-size: 28px; }
+/* As wide as the panel, unless that makes it too tall: an svg with a viewBox keeps its proportions. */
+.quiz-outline { align-self: stretch; }
+.quiz-outline svg { display: block; max-width: 100%; max-height: 28dvh; margin: auto; }
+.quiz-outline path { fill: var(--ink); fill-rule: evenodd; stroke: var(--ink); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+
+/* Room for a name of two lines and a detail under it, so that nothing moves after the answer. */
+.quiz-options { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(68px, 1fr); gap: 8px; }
+.quiz-options button {
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--rule);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.2;
+  overflow-wrap: break-word;
+  cursor: pointer;
+}
+.quiz-options button:disabled { cursor: default; }
+.quiz-options .right { background: var(--right); color: var(--border); }
+.quiz-options .wrong { background: var(--wrong); }
+.quiz-options small { display: block; margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#quiz .quiz-options :is(.right, .wrong) small { color: inherit; }
+
+.quiz-feedback { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 8px 4px; line-height: 1.3; }
+.quiz-feedback p { flex: 1; }
+[data-view=map] .quiz-feedback { margin-top: auto; padding: 8px 8px 8px 16px; border-radius: 16px; }
+.quiz-feedback:empty { visibility: hidden; }
+:is([data-view=setup], [data-view=result]) .quiz-feedback { display: none; }
+
+/* Result */
+[data-view=result] .quiz-body { display: grid; gap: 12px; margin: auto 0; text-align: center; }
+[data-view=result] h2 { font-size: 28px; line-height: 1.2; }
+[data-view=result] .quiz-body p { margin-bottom: 12px; color: var(--muted); }

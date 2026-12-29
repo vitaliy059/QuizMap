@@ -12,7 +12,7 @@ const KINDS = {
 const UNITS = [[1e9, '\u00a0млрд'], [1e6, 'М'], [1e3, 'К'], [1, '']];
 
 /** 85М, 5,4М, 612К: a digit after the comma only below ten. */
-function compact(value) {
+export function compact(value) {
   // Slightly below the unit already rounds up to it: 999 700 is 1М, not 1000К.
   const [unit, suffix] = UNITS.find(([size]) => value >= size * 0.9995);
   const scaled = value / unit;
@@ -31,7 +31,7 @@ const wikiLink = (href, word) => el(
  * A picture that opens large on a tap, with its alt as the caption.
  * Not draggable: the browser's own image drag would swallow the click of a slightly moving mouse.
  */
-const picture = (image) => el('button', { type: 'button', className: 'picture' }, el('img', { draggable: false, ...image }));
+export const picture = (image) => el('button', { type: 'button', className: 'picture' }, el('img', { draggable: false, ...image }));
 
 /**
  * The same for a file on Wikimedia Commons, across the whole card; one that fails to load disappears.
