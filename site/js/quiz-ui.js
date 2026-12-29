@@ -114,8 +114,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
 
   function showScore() {
     const { right, total } = quiz.score;
-    const left = settings.mode === 'mistakes' ? mistakeCount() : quiz.size - total;
-    title.replaceChildren('Верно ', el('b', {}, `${right} / ${total}`), el('small', {}, `Осталось ${left}`));
+    title.replaceChildren('Верно ', el('b', {}, `${right} / ${total}`), el('small', {}, `Осталось ${quiz.size - total}`));
   }
 
   /** @param {import('./quiz.js').Question} question */
@@ -187,14 +186,15 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
   }
 
   function showResult() {
-    const onMistakes = settings.mode === 'mistakes';
     const { right, total } = quiz.score;
+    const onMistakes = settings.mode === 'mistakes';
+    const mistakes = mistakeCount(); // one right answer does not take a question off the list
     const button = (text, onclick) => el('button', { type: 'button', className: 'quiz-primary', onclick }, text);
     show('result', [], [
       el('h2', {}, `Верно ${right} из ${total}`),
-      el('p', {}, onMistakes ? 'Список ошибок пуст' : 'Вопросы закончились'),
+      el('p', {}, onMistakes ? (mistakes ? `В списке ошибок осталось: ${mistakes}` : 'Список ошибок пуст') : 'Вопросы закончились'),
       // With no mistakes left there is nothing to repeat.
-      ...(onMistakes ? [] : [button('Ещё раз', startGame)]),
+      ...(onMistakes && !mistakes ? [] : [button('Ещё раз', startGame)]),
       button('К настройкам', showSetup),
     ]);
   }

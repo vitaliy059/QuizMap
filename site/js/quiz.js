@@ -155,7 +155,7 @@ export function createQuiz(countries, media, { mode, regions }, hasOutline) {
     return shuffle([right, ...wrong]);
   }
 
-  let deck = shuffle(onMistakes ? Object.keys(loadMistakes()) : questions.keys());
+  const deck = shuffle(onMistakes ? Object.keys(loadMistakes()) : questions.keys());
   let currentKey;
   /** @type {boolean | undefined} */
   let result;
@@ -166,11 +166,6 @@ export function createQuiz(countries, media, { mode, regions }, hasOutline) {
     score,
 
     next() {
-      if (onMistakes && !deck.length) {
-        deck = shuffle(Object.keys(loadMistakes()));
-        // Questions are taken from the end; the last one asked goes to the back of the queue.
-        if (deck.length && deck.at(-1) === currentKey) deck.unshift(deck.pop());
-      }
       if (!deck.length) return null;
       currentKey = deck.pop();
       result = undefined;
