@@ -99,7 +99,9 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
     group('Ответ на карте', 'quiz-modes', KINDS.filter(({ answer }) => answer === 'map').map(mode)),
     group('Ответ из восьми вариантов', 'quiz-modes', KINDS.filter(({ answer }) => answer === 'choice').map(mode)),
     group('Все виды вопросов', 'quiz-modes', MODES.filter(({ id }) => KINDS.every((kind) => kind.id !== id)).map(mode)),
+    el('hr'),
     regions,
+    el('hr'),
     start);
     update();
     show('setup', [], [form]);

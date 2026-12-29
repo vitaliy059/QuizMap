@@ -36,6 +36,7 @@ body:has(> #quiz:not([hidden])) > :is(#toolbar, #credits-link) { display: none; 
 /* Setup */
 #quiz form { display: grid; gap: 20px; }
 #quiz fieldset { margin: 0; padding: 0; border: 0; }
+#quiz hr { width: 100%; margin: 0; border: 0; border-top: 1px solid var(--rule); }
 #quiz fieldset:disabled { opacity: .4; }
 #quiz legend { padding: 0 4px 6px; color: var(--muted); font-size: 14px; }
 .quiz-modes div { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
