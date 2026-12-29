@@ -1,0 +1,2408 @@
+{
+  "head" : {
+    "vars" : [ "item", "name" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Канада"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Япония"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Норвегия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Испания"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бельгия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ирландия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "США"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Финляндия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q32"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Люксембург"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Венгрия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Швеция"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Дания"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q77"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Уругвай"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Польша"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Литва"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Италия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Греция"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q79"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Египет"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Португалия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Турция"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Швейцария"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q96"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мексика"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кения"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Австрия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Нидерланды"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q115"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эфиопия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Франция"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q145"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Великобритания"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Китай"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q117"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гана"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q155"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бразилия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q191"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эстония"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q183"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Германия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Беларусь"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Чехия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q215"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Словения"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q159"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Россия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q217"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Молдова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q218"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Румыния"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Латвия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Исландия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Украина"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q223"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гренландия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Словакия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q222"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Албания"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Болгария"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Андорра"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q221"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Северная Македония"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Хорватия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q227"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Азербайджан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q229"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кипр"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q232"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Казахстан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q230"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Грузия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q238"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сан-Марино"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q244"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Барбадос"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q242"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Белиз"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q235"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Монако"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q252"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Индонезия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q236"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Черногория"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Куба"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q237"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ватикан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q225"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Босния и Герцеговина"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q233"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мальта"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q403"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сербия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q419"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Перу"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q399"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Армения"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q408"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Австралия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q298"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Чили"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q414"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Аргентина"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q258"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "ЮАР"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q262"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Алжир"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q423"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "КНДР"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q334"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сингапур"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q424"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Камбоджа"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q657"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Чад"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q398"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бахрейн"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q347"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Лихтенштейн"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q265"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Узбекистан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q574"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Восточный Тимор"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q668"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Индия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q702"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Федеративные Штаты Микронезии"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q697"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Науру"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q710"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кирибати"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q664"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Новая Зеландия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q695"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Палау"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q712"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Фиджи"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q683"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Самоа"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q672"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Тувалу"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q711"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Монголия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q685"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Соломоновы Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q717"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Венесуэла"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q678"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Тонга"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q734"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гайана"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q736"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эквадор"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q686"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Вануату"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q730"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Суринам"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q733"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Парагвай"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q778"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Багамские Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q739"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Колумбия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q709"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Маршалловы Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q760"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сент-Люсия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q757"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сент-Винсент и Гренадины"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q763"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сент-Китс и Невис"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q754"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Тринидад и Тобаго"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q691"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Папуа — Новая Гвинея"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q783"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гондурас"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q769"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гренада"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q750"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Боливия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q781"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Антигуа и Барбуда"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q786"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Доминиканская Республика"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q766"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ямайка"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гаити"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q813"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кыргызстан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q810"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Иордания"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q794"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Иран"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q800"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Коста-Рика"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Израиль"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q774"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гватемала"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q811"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Никарагуа"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q784"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Доминика"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q805"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Йемен"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q817"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кувейт"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q804"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Панама"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q792"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сальвадор"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Лаос"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q833"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Малайзия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q836"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мьянма"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Оман"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q846"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Катар"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q785"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джерси"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q851"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Саудовская Аравия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q822"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ливан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q837"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Непал"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q796"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ирак"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q826"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мальдивы"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q874"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Туркменистан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q912"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мали"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q878"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Объединённые Арабские Эмираты"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q854"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Шри-Ланка"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q858"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сирия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q843"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Пакистан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q865"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Китайская Республика"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ангола"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q884"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Республика Корея"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q889"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Афганистан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q863"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Таджикистан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q958"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Южный Судан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q924"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Танзания"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бутан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q928"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Филиппины"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q962"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бенин"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q929"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Центральноафриканская Республика"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q948"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Тунис"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q902"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бангладеш"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q945"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Того"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q953"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Замбия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q921"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бруней"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q986"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эритрея"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Зимбабве"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q869"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Таиланд"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q970"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Коморы"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q881"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Вьетнам"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q974"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Демократическая Республика Конго"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q971"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Республика Конго"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q963"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ботсвана"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q977"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Джибути"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1007"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гвинея-Бисау"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q965"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Буркина-Фасо"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1000"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Габон"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1014"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Либерия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q967"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бурунди"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1016"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ливия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1009"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Камерун"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1006"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гвинея"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1019"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мадагаскар"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1008"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кот-д’Ивуар"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1011"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кабо-Верде"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1020"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Малави"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1005"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гамбия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1027"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Маврикий"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1013"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Лесото"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q983"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Экваториальная Гвинея"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1025"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мавритания"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1033"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Нигерия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1036"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Уганда"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1030"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Намибия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1029"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мозамбик"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1037"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Руанда"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1041"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сенегал"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1028"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Марокко"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1039"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сан-Томе и Принсипи"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1044"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сьерра-Леоне"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1045"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сомали"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1042"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сейшельские Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1183"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Пуэрто-Рико"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1049"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Судан"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1032"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Нигер"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8646"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гонконг"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1050"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эсватини"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1246"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Республика Косово"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4628"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Фарерские острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6250"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Западная Сахара"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9676"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Остров Мэн"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25305"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Британские Виргинские Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21203"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Аруба"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11703"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Американские Виргинские Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9648"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Фолклендские острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23635"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Бермудские Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16635"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гуам"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16644"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Северные Марианские Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23681"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Турецкая Республика Северного Кипра"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25228"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ангилья"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16641"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Американское Самоа"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25279"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кюрасао"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26273"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Синт-Мартен"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25230"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гернси"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13353"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Монтсеррат"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18221"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Тёркс и Кайкос"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26988"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Острова Кука"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5689"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Аландские острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5785"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Каймановы Острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25362"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сен-Бартелеми"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30971"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Французская Полинезия"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34020"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ниуэ"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14773"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Макао"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31057"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Остров Норфолк"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33788"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Новая Каледония"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43448"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Британская территория в Индийском океане"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q129003"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Французские Южные и Антарктические территории"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126125"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сен-Мартен"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34617"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сен-Пьер и Микелон"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34754"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сомалиленд"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131198"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Остров Херд и острова Макдональд"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35086"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Южная Георгия и Южные Сандвичевы острова"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35555"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Уоллис и Футуна"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133888"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Острова Ашмор и Картье"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35672"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Острова Питкэрн"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192184"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Острова Святой Елены, Вознесения и Тристан-да-Кунья"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219060"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Государство Палестина"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4824275"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Австралийские территории в Индийском океане"
+      }
+    } ]
+  }
+}

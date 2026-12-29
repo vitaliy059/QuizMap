@@ -1,0 +1,6126 @@
+{
+  "head" : {
+    "vars" : [ "item", "name", "rank", "code", "currency" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q974"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4734"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "конголезский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CDF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q977"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4594"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Франк Джибути"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "DJF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q712"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4592"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Фиджи"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "FJD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q854"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4596"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "ланкийская рупия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "LKR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q96"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4730"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "мексиканское песо"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MXN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q672"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4406"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Тувалу"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q683"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4588"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "самоанская тала"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "WST"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q709"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q736"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q792"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q804"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1019"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4584"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "малагасийский ариари"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MGA"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1042"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4595"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "сейшельская рупия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SCR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q924"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4589"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "танзанийский шиллинг"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TZS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1044"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4587"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "леоне"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SLE"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1011"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4591"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Эскудо Кабо-Верде"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CVE"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q685"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4597"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Соломоновых Островов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SBD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q783"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4719"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "гондурасская лемпира"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "HNL"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q970"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q267264"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Франк Комор"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KMF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1036"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4598"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "угандийский шиллинг"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "UGX"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q948"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4602"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "тунисский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TND"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9676"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27614"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт Острова Мэн"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q785"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт стерлингов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт стерлингов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9676"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт стерлингов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q678"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4613"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "тонганская паанга"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TOP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q228"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q229"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q233"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q235"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q236"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q237"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q238"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25362"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q29"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q32"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34617"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q38"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q40"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q45"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5689"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8146"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "японская иена"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "JPY"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q230"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4608"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "грузинский лари"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GEL"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1014"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11703"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1183"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16635"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16641"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16644"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18221"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8146"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "японская иена"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "JPY"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131198"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q259502"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "австралийский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AUD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q813"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35881"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "киргизский сом"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KGS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1050"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4823"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Свазилендский лилангени"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SZL"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1246"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126125"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q129003"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q183"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q191"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q215"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q224"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4916"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "евро"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q8646"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31015"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "гонконгский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "HKD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q971"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q847739"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BEAC"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XAF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q983"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q847739"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BEAC"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XAF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q223"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25417"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "датская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "DKK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4628"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25417"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "датская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "DKK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q986"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q171503"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "эритрейская накфа"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ERN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q145"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт стерлингов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192184"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт стерлингов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14773"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31015"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "гонконгский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "HKD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q757"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26365"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "восточно-карибский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q760"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26365"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "восточно-карибский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q763"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26365"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "восточно-карибский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q769"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26365"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "восточно-карибский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q781"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26365"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "восточно-карибский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q784"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26365"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "восточно-карибский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q13353"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26365"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "восточно-карибский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25305"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43448"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q574"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q695"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q702"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4917"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар США"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "USD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q833"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q163712"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "малайзийский ринггит"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MYR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q792"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131723"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Биткоин"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q225"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q179620"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "конвертируемая марка"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BAM"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1045"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4603"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "сомалийский шиллинг"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SOS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1037"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4741"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "руандийский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "RWF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q953"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q73408"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "замбийская квача"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZMW"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80524"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "индийская рупия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "INR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25230"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт стерлингов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35086"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт стерлингов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43448"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25224"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт стерлингов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q843"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188289"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "пакистанская рупия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "PKR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39099"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "китайский юань"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CNY"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q928"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17193"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "филиппинское песо"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "PHP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39099"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "китайский юань"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CNY"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q711"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q183435"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "монгольский тугрик"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MNT"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q801"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131309"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "новый израильский шекель"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ILS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q778"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q194339"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "багамский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BSD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q963"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q186794"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ботсванская пула"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BWP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181907"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "южноафриканский рэнд"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZAR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182803"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Зимбабве"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZWD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182803"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Зимбабве"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZWN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182803"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Зимбабве"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZWR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q182803"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Зимбабве"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZWL"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219060"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131309"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "новый израильский шекель"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ILS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q159"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41044"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "российский рубль"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "RUB"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q81893"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "украинская гривна"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "UAH"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q79"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q199462"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "египетский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EGP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q889"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q199471"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "афгани"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AFN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25228"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26365"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "восточно-карибский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q869"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q177882"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "тайский бат"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "THB"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q221"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q177875"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "македонский денар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MKD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200055"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "лаосский кип"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "LAK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q881"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192090"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "вьетнамский донг"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "VND"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132643"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "норвежская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NOK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q155"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q173117"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "бразильский реал"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BRL"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q902"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q194453"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "бангладешская така"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BDT"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q252"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41588"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "индонезийская рупия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "IDR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25417"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "датская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "DKK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q217"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181129"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "молдавский лей"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MDL"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q222"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125999"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "албанский лек"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ALL"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q796"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q193094"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "иракский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "IQD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q817"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q193098"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "кувейтский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KWD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219060"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q199462"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "египетский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "EGP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q851"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q199857"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "саудовский риял"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SAR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q863"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q199886"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "таджикский сомони"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TJS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q347"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25344"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "швейцарский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CHF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q39"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25344"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "швейцарский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CHF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q811"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207312"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "никарагуанская кордоба"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NIO"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q917"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q201799"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "нгултрум"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BTN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1039"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q193712"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Добра Сан-Томе и Принсипи"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "STN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q884"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202040"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "южнокорейская вона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KRW"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q189"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131473"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "исландская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ISK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q399"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130498"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "армянский драм"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AMD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1033"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q203567"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "нигерийская найра"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NGN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47190"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "венгерский форинт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "HUF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q837"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202895"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "непальская рупия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NPR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q810"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q203722"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "иорданский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "JOD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q804"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q210472"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "панамский бальбоа"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "PAB"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q790"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q203955"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "гаитянский гурд"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "HTG"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q794"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q188608"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "иранский риал"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "IRR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1025"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207024"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Мавританская угия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MRU"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q668"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q80524"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "индийская рупия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "INR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q921"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q206319"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "брунейский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BND"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131016"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "чешская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "203"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131016"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "чешская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CZK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202882"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "кенийский шиллинг"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KES"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q878"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200294"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "дирхам ОАЭ"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AED"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1005"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202885"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "гамбийский даласи"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GMD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q836"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q201875"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "кьят"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MMK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q218"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q131645"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "румынский лей"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "RON"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q122922"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "шведская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SEK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q423"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106720"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "вона КНДР"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KPW"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q822"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q201880"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "ливанский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "LBP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q865"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q208526"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "новый тайваньский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TWD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q77"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q209272"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "уругвайское песо"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "UYU"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q786"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q242922"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доминиканское песо"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "DOP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q846"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q206386"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "катарский риал"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "QAR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q826"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q206600"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "мальдивская руфия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MVR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1049"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q271206"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "суданский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SDG"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q192184"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q374453"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт Святой Елены"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SHP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q117"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q183530"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Ганский седи"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GHS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1016"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q190699"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "ливийский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "LYD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q858"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q240468"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "сирийский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SYP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q403"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q172524"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "сербский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "RSD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q730"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202036"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "суринамский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SRD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1013"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181907"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "южноафриканский рэнд"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZAR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1030"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181907"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "южноафриканский рэнд"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZAR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1006"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213311"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гвинейский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GNF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q774"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207396"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "гватемальский кетсаль"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GTQ"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4628"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q191068"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фарерская крона"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1028"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200192"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "марокканский дирхам"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MAD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1029"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200753"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "мозамбикский метикал"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MZN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123213"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "польский злотый"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "PLZ"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123213"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "польский злотый"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "PLN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q258"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q181907"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "южноафриканский рэнд"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZAR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q244"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q194351"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "барбадосский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BBD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q414"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q199578"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "аргентинское песо"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ARS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6250"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200192"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "марокканский дирхам"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MAD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q691"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200759"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Кина"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "PGK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q733"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207514"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "парагвайский гуарани"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "PYG"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q334"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q190951"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "сингапурский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SGD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q958"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q244366"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "южносуданский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "SSP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23681"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q172872"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "турецкая лира"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TRY"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q43"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q172872"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "турецкая лира"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TRY"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1030"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q202462"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Намибии"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NAD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q419"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q204656"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "перуанский новый соль"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "PEN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q424"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q204737"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "камбоджийский риель"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KHR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q754"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q242890"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Тринидада и Тобаго"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TTD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q800"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q242915"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "костариканский колон"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CRC"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q916"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200337"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "ангольская кванза"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AOA"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q750"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200737"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "боливиано"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BOB"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q219060"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q203722"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "иорданский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "JOD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q115"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q206243"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "эфиопский быр"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ETB"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1020"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q211694"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "малавийская квача"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MWK"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1027"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q212967"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Маврикийская рупия"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MUR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q242"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q275112"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "белизский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BZD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q734"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q213005"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "гайанский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "GYD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q967"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q238007"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "бурундийский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BIF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214393"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "французский тихоокеанский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XPF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21203"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q232270"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "арубанский флорин"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AWG"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q274474"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Монеты евро Ирландии"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q201505"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "кубинское песо"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CUP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q14773"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q241214"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "патака Макао"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "MOP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5785"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q319885"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Каймановых островов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KYD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q232"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q173751"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "казахстанский тенге"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "KZT"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q227"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q483725"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "азербайджанский манат"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AZN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q686"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207523"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "вату"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "VUV"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q717"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q56349362"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Суверенный боливар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "VES"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q125352135"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "зимбабвийский золотой"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "ZWG"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q262"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q199674"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "алжирский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "DZD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q710"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q259502"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "австралийский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AUD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q954"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q259502"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "австралийский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AUD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q30971"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214393"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "французский тихоокеанский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XPF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33788"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214393"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "французский тихоокеанский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XPF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35555"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q214393"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "французский тихоокеанский франк"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XPF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q298"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q200050"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "чилийское песо"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CLP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1007"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q861690"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BCEAO"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XOF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1008"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q861690"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BCEAO"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XOF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q398"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q201871"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "бахрейнский динар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BHD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1013"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q208039"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Лоти Лесото"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "LSL"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q23635"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q210478"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "бермудский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BMD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1000"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q847739"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BEAC"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XAF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1009"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q847739"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BEAC"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XAF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q929"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q847739"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BEAC"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XAF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q298"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1573250"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Условная расчётная единица Чили"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CLF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25230"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q255792"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Гернсийский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34754"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q737384"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "сомалилендский шиллинг"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1032"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q861690"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BCEAO"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XOF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1041"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q861690"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BCEAO"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XOF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q805"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q240512"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "йеменский риал"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "YER"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1014"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q242988"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Либерийский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "LRD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26988"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1887019"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Новозеландский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6250"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2094914"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Сахарская песета"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34020"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4165057"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Ниуэ"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35672"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4165058"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Островов Питкэрн"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31057"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q259502"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "австралийский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AUD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q408"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q259502"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "австралийский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AUD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q672"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q259502"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "австралийский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AUD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q697"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q259502"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "австралийский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "AUD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q785"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q270744"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "джерсийский фунт"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q842"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q272290"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "оманский риал"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "OMR"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q265"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q487888"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "узбекский сум"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "UZS"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26988"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q507737"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Островов Кука"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q574"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q572213"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "тиморское сентаво"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q739"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q244819"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "колумбийское песо"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "COP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q184"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q21531507"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Белорусский рубль"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "BYN"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26988"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1472704"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "новозеландский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NZD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q34020"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1472704"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "новозеландский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NZD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q35672"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1472704"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "новозеландский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NZD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q664"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1472704"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "новозеландский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "NZD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q229"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6442872"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Общероссийский классификатор валют"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q766"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q209792"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "ямайский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#PreferredRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "JMD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q9648"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q330044"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "фунт Фолклендских островов"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "FKP"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q874"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q486637"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "туркменский манат"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "TMT"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q912"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q861690"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BCEAO"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XOF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q945"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q861690"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BCEAO"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XOF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q962"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q861690"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BCEAO"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XOF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q965"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q861690"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BCEAO"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XOF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1104069"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "канадский доллар"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "CAD"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q657"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q847739"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "франк КФА BEAC"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XAF"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q37"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1130620"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Литовский талон"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "LTT"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q25279"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q737779"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Карибский гульден"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCG"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26273"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q737779"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "Карибский гульден"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      },
+      "code" : {
+        "type" : "literal",
+        "value" : "XCG"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q710"
+      },
+      "currency" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1049963"
+      },
+      "name" : {
+        "xml:lang" : "ru",
+        "type" : "literal",
+        "value" : "доллар Кирибати"
+      },
+      "rank" : {
+        "type" : "uri",
+        "value" : "http://wikiba.se/ontology#NormalRank"
+      }
+    } ]
+  }
+}

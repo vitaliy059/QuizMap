@@ -1,4 +1,4 @@
-tools/_cache/
+tools/_cache/*/
 __pycache__/
 .venv/
 .claude/
