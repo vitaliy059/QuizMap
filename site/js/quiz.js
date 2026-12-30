@@ -57,10 +57,10 @@ const save = (key, value) => localStorage.setItem(key, JSON.stringify(value));
 /** @returns {Settings} */
 export function loadSettings() {
   const { mode, regions } = load(SETTINGS_KEY);
-  const all = REGIONS.map(({ id }) => id);
   return {
     mode: MODES.some(({ id }) => id === mode) ? mode : 'mix',
-    regions: Array.isArray(regions) ? all.filter((id) => regions.includes(id)) : all,
+    // A newcomer starts with one region: the whole world at once is too much.
+    regions: Array.isArray(regions) ? REGIONS.map(({ id }) => id).filter((id) => regions.includes(id)) : ['europe'],
   };
 }
 
