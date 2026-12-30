@@ -98,16 +98,34 @@ async function start() {
     location.hash = '';
   }
 
-  /** Shows a picture large: quizzes ask about the details of flags and arms, photos are cropped in the card. */
-  function openViewer(event) {
-    const button = event.target.closest('.picture');
-    if (!button) return;
+  /** @type {HTMLElement[]} the pictures the viewer flips through */
+  let viewed = [];
+  let viewedIndex = 0;
+
+  /** Goes round, like the arrows of the strip in the card. */
+  function showInViewer(index) {
+    viewedIndex = (index + viewed.length) % viewed.length;
+    const button = viewed[viewedIndex];
     const { className, src, alt } = button.firstChild;
     const { file } = button.dataset; // only photos from Wikimedia Commons have it
     $('viewer-image').replaceChildren(el('img', { className, src: file ? photoUrl(file, 1280) : src, alt: '' }));
     $('viewer-caption').textContent = alt;
     $('viewer-source').hidden = !file;
     if (file) $('viewer-source').href = commonsPageUrl(file);
+    // The card follows, so that closing the viewer leaves the photo that was looked at last.
+    // Not scrollIntoView(): that would also scroll the card up and down.
+    const strip = button.closest('.photos');
+    strip?.scrollTo({ left: button.offsetLeft - strip.offsetLeft });
+  }
+
+  /** Shows a picture large: quizzes ask about the details of flags and arms, photos are cropped in the card. */
+  function openViewer(event) {
+    const button = event.target.closest('.picture');
+    if (!button) return;
+    // The other photos of the same strip: the viewer flips through them as well.
+    viewed = [...(button.closest('.photos')?.children ?? [button])];
+    for (const arrow of $('viewer').querySelectorAll('.flip')) arrow.hidden = viewed.length < 2;
+    showInViewer(viewed.indexOf(button));
     // An entry of its own with the same anchor, so that "back" closes the picture and keeps what is under it.
     history.pushState({ viewer: true }, '');
     $('viewer').showModal();
@@ -132,7 +150,15 @@ async function start() {
   $('sheet-close').addEventListener('click', close);
   $('quiz-open').addEventListener('click', openQuiz);
   for (const id of ['card-body', 'quiz']) $(id).addEventListener('click', openViewer);
-  $('viewer').addEventListener('click', (event) => event.target !== $('viewer-source') && $('viewer').close());
+  $('viewer').addEventListener('click', (event) => {
+    const arrow = event.target.closest('.flip');
+    if (arrow) showInViewer(viewedIndex + Number(arrow.value));
+    else if (event.target !== $('viewer-source')) $('viewer').close();
+  });
+  $('viewer').addEventListener('keydown', (event) => {
+    const shift = { ArrowLeft: -1, ArrowRight: 1 }[event.key];
+    if (shift && viewed.length > 1) showInViewer(viewedIndex + shift);
+  });
   addEventListener('popstate', () => $('viewer').close());
   // Closed by a tap or Escape rather than by "back": its history entry has to go as well.
   $('viewer').addEventListener('close', () => history.state?.viewer && history.back());

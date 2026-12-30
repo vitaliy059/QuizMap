@@ -332,6 +332,9 @@ button, input { font: inherit; color: inherit; }
 }
 #viewer[open] { display: grid; place-content: center; grid-template-columns: min(100%, 960px); gap: 12px; }
 #viewer .close { position: absolute; top: 12px; right: 12px; }
+/* Here a finger has nothing to swipe, so the arrows are for everyone, and finger-sized. */
+#viewer .flip { display: block; top: calc(50% - 22px); width: 44px; height: 44px; padding: 10px; }
+#viewer .flip[hidden] { display: none; }
 #viewer-image img { display: block; width: 100%; max-height: 70dvh; object-fit: contain; }
 #viewer-image .arms { width: min(100%, 70dvh); aspect-ratio: 1; margin: auto; padding: 20px; border-radius: 16px; }
 #viewer-caption { margin: 0; text-align: center; }
