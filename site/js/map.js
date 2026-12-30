@@ -19,6 +19,8 @@ const OVERVIEW_SCALE = 1.5; // just above the opening view of a phone (1.28): ma
 const CITY_SCALES = { 1: 0, 2: DETAIL_SCALE, 3: 6 }; // from which a city of this rank is visible
 const MARKER_SIZE = 8; // px
 const markerSize = d3.scaleLinear([OVERVIEW_SCALE, DETAIL_SCALE], [3.5, MARKER_SIZE]).clamp(true);
+// Share of its full size: on the view of the whole world a city is a speck, or the capitals outshine the countries.
+const citySize = d3.scaleLinear([OVERVIEW_SCALE, DETAIL_SCALE], [0.4, 1]).clamp(true);
 const CITY_FLY_SCALE = 14; // close enough for every rank, with some surroundings left
 const CITY_REACH = [12, 22]; // px, see pick()
 const LABEL_OFFSET = 8; // px from the centre of the marker
@@ -177,7 +179,9 @@ export function createMap(element, world, places, onSelect) {
   }
 
   function scaleCities(k) {
-    for (const dot of dots) if (dot.shown) keepSize(dot.node, dot, k);
+    const shrink = citySize(k);
+    // A city with a name keeps its full size, or the name would shrink with it.
+    for (const dot of dots) if (dot.shown) keepSize(dot.node, dot, dot.labelled ? k : k / shrink);
   }
 
   function scaleOutlines(k) {
