@@ -6,11 +6,13 @@ An artifact version holds at most 512 files, so a file per country does not fit.
 import json
 import sys
 from collections import defaultdict
+from pathlib import Path
 
 from common import DATA, ROOT, natural_earth_features, slug, write_json
 
 SOURCES = ROOT / "content" / "facts"
-SIGHT_IMAGES = ROOT / "content" / "sight_images.json"
+SIGHT_IMAGES = ROOT / "content" / "sight_images.json"  # generated: article title -> one file
+SIGHT_PHOTOS = ROOT / "content" / "sight_photos.json"  # reviewed: article title -> up to three files, the main one first
 PACKS = DATA / "facts"
 MAX_PACK_KB = 600
 
@@ -49,9 +51,14 @@ PACK_BY_ID = {
 }
 
 
-def sight_images() -> dict[str, str]:
-    """Commons file by article title. The file is optional: facts can be packed before images are collected."""
-    return json.loads(SIGHT_IMAGES.read_text(encoding="utf-8")) if SIGHT_IMAGES.is_file() else {}
+def read_optional(path: Path) -> dict:
+    """Facts can be packed before images are collected or reviewed."""
+    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+
+
+def sight_photos() -> dict[str, list[str]]:
+    """Commons files by article title. The reviewed list replaces the generated photo: that one may be a bad choice."""
+    return {title: [name] for title, name in read_optional(SIGHT_IMAGES).items()} | read_optional(SIGHT_PHOTOS)
 
 
 def sight_ids(country: str, content: dict) -> dict[tuple[str | None, str], str]:
@@ -78,7 +85,7 @@ def sight_ids(country: str, content: dict) -> dict[tuple[str | None, str], str]:
     }
 
 
-def published(country: str, content: dict, images: dict[str, str]) -> dict:
+def published(country: str, content: dict, photos: dict[str, list[str]]) -> dict:
     """The entries without their sources, which the page does not show; the sights also get ids and photos."""
     ids = sight_ids(country, content)
 
@@ -87,7 +94,7 @@ def published(country: str, content: dict, images: dict[str, str]) -> dict:
 
     def complete(sights: list[dict], city: str | None = None) -> list[dict]:
         return [
-            {"id": ids[city, s["name"]]} | s | ({"image": images[s["wiki"]]} if s.get("wiki") in images else {})
+            {"id": ids[city, s["name"]]} | s | ({"images": photos[s["wiki"]]} if s.get("wiki") in photos else {})
             for s in strip(sights)
         ]
 
@@ -105,12 +112,12 @@ def published(country: str, content: dict, images: dict[str, str]) -> dict:
 
 def main() -> None:
     subregions = {feature["id"]: feature["properties"]["SUBREGION"] for feature in natural_earth_features()}
-    images = sight_images()
+    photos = sight_photos()
     index, packs = {}, {}
     for path in sorted(SOURCES.glob("*.json")):
         id_ = path.stem
         index[id_] = PACK_BY_ID.get(id_) or PACK_BY_SUBREGION[subregions[id_]]
-        packs.setdefault(index[id_], {})[id_] = published(id_, json.loads(path.read_text(encoding="utf-8")), images)
+        packs.setdefault(index[id_], {})[id_] = published(id_, json.loads(path.read_text(encoding="utf-8")), photos)
 
     # Packs of an earlier grouping would stay published otherwise.
     for path in PACKS.glob("*.json"):

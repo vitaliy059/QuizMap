@@ -83,7 +83,7 @@ def quiz_entry(city: dict, sight: dict) -> dict:
 
 def main() -> None:
     cities = {city["id"]: city for city in json.loads((DATA / "cities.json").read_text(encoding="utf-8"))["cities"]}
-    sights = [(cities[city], sight) for city, sight in city_sights() if "image" in sight and "wiki" in sight]
+    sights = [(cities[city], sight) for city, sight in city_sights() if "images" in sight and "wiki" in sight]
     items = ask(sorted(sight["wiki"] for _, sight in sights), WIKIDATA_ITEM, wikidata_item, "sight_items")
     if unresolved := [sight["wiki"] for _, sight in sights if not items[sight["wiki"]]]:
         print(f"no Wikidata item: {', '.join(unresolved)}")

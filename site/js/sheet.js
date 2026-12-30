@@ -24,12 +24,21 @@ export function createSheet(sheet, { header, body, onClose }) {
     || sheet.dataset.state === 'half'
     || (body.scrollTop <= 0 && dy > 0);
 
+  /**
+   * A strip of photos flips sideways in any state of the sheet, everything else about it is as with other content.
+   * Its touch-action lets the browser scroll the strip natively, but the browser gets to it only if we neither
+   * take the gesture nor prevent its touchmove. The larger axis decides, from the first move on.
+   * @param {{ clientX: number, clientY: number }} point
+   */
+  const flipsPhotos = ({ target, startX, startY }, { clientX, clientY }) => (
+    Math.abs(clientX - startX) > Math.abs(clientY - startY) && target.closest('.photos'));
+
   sheet.addEventListener('pointerdown', (event) => {
     dragged = false;
     if (header.contains(event.target) && event.target.closest('button')) return;
     // A mouse drag over the text should select it, so the mouse only grabs the header.
     if (isWide.matches || !event.isPrimary || (event.pointerType === 'mouse' && !header.contains(event.target))) return;
-    gesture = { startY: event.clientY, target: event.target, dragging: false, speed: 0, lastY: event.clientY, lastTime: event.timeStamp };
+    gesture = { startX: event.clientX, startY: event.clientY, target: event.target, dragging: false, speed: 0, lastY: event.clientY, lastTime: event.timeStamp };
   });
 
   // On the window: a fast mouse leaves the sheet before the drag is recognised.
@@ -37,6 +46,11 @@ export function createSheet(sheet, { header, body, onClose }) {
     if (!gesture) return;
     const dy = event.clientY - gesture.startY;
     if (!gesture.dragging) {
+      if (flipsPhotos(gesture, event)) {
+        // Below the threshold it may still turn out to be a vertical drag.
+        if (Math.abs(event.clientX - gesture.startX) >= DRAG_THRESHOLD) gesture = null;
+        return;
+      }
       if (Math.abs(dy) < DRAG_THRESHOLD) return;
       if (!movesSheet(gesture.target, dy)) {
         gesture = null;
@@ -92,6 +106,7 @@ export function createSheet(sheet, { header, body, onClose }) {
   // touchmove is prevented; touch-action cannot express "only when pulled down from the top".
   body.addEventListener('touchmove', (event) => {
     if (!gesture || !event.cancelable) return;
+    if (!gesture.dragging && flipsPhotos(gesture, event.touches[0])) return;
     if (gesture.dragging || movesSheet(event.target, event.touches[0].clientY - gesture.startY)) event.preventDefault();
   }, { passive: false });
 

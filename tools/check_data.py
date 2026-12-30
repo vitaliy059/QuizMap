@@ -9,7 +9,7 @@ from itertools import pairwise
 from math import cos, hypot, inf, radians
 
 from build_countries import NO_CARD
-from build_facts import PACKS, SOURCES, published, sight_images
+from build_facts import PACKS, SIGHT_PHOTOS, SOURCES, published, read_optional, sight_photos
 from common import DATA, slug
 
 KINDS = {"un", "observer", "partial", "dependency"}
@@ -26,12 +26,13 @@ MAX_FACT_LENGTH = 350
 MAX_DESCRIPTION_LENGTH = 600
 MAX_TERMS = 2
 MAX_NOTE_LENGTH = 100
+MAX_PHOTOS = 3
 # These resemble the country but are the whole name of the currency: there is nothing to drop.
 OWN_NAME_CURRENCIES = {"афгани", "боливиано", "леоне"}
 
 # Shared with build_quiz_sights.py, which cannot be imported here: it already depends on this file.
 QUIZ_SIZE = 500
-QUIZ_FIELDS = ("name", "wiki", "note", "description", "image")
+QUIZ_FIELDS = ("name", "wiki", "note", "description", "images")
 MASK = "•••"
 
 
@@ -78,6 +79,15 @@ def distance_km(lon: float, lat: float, rings: list[list[tuple[float, float]]]) 
 def bad_file_name(name) -> bool:
     """The page builds the address itself, so only a bare Commons file name works."""
     return not isinstance(name, str) or not name.strip() or name.startswith("File:") or "http" in name
+
+
+def bad_photos(names) -> bool:
+    return (
+        not isinstance(names, list)
+        or not 1 <= len(names) <= MAX_PHOTOS
+        or any(map(bad_file_name, names))
+        or len(set(names)) < len(names)
+    )
 
 
 def check_audio(audio) -> list[str]:
@@ -214,10 +224,15 @@ def check_sight(sight) -> tuple[list[str], list[str]]:
 def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], list[str], str]:
     known = {country["id"] for country in countries}
     city_country = {city["id"]: city["country"] for city in cities}
-    images = sight_images()
-    problems = [f"sight_images.json: {title}: bad file name {name}" for title, name in images.items() if bad_file_name(name)]
+    photos = sight_photos()
+    problems = [
+        f"sight photos: {title}: must be 1-{MAX_PHOTOS} different Commons file names: {names}"
+        for title, names in photos.items()
+        if bad_photos(names)
+    ]
     warnings = []
-    with_article = with_image = with_description = 0
+    with_article = with_photo = with_several = with_description = 0
+    sight_wikis = set()
     totals = dict.fromkeys(("country", "cities", "sights", "citySights"), 0)
     # Which countries or cities have at least one entry under each key.
     covered = {key: set() for key in totals}
@@ -266,7 +281,10 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
                 warnings += [f"{name}: {place}: {warning}" for warning in entry_warnings]
                 if not is_fact and isinstance(entry, dict):
                     with_article += "wiki" in entry
-                    with_image += entry.get("wiki") in images
+                    sight_wikis.add(entry.get("wiki"))
+                    names = photos.get(entry.get("wiki"), [])
+                    with_photo += bool(names)
+                    with_several += len(names) > 1
                     with_description += "description" in entry
                 field = "text" if is_fact else "name"
                 value = entry.get(field) if isinstance(entry, dict) else None
@@ -277,6 +295,7 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
         if bare:
             warnings.append(f"{name}: cities without facts: {' '.join(bare)}")
 
+    problems += [f"sight_photos.json: {t}: no sight with this article" for t in read_optional(SIGHT_PHOTOS) if t not in sight_wikis]
     with_facts = len(covered["country"] & known)
     summary = (
         f"facts: {with_facts} countries have them, {len(known) - with_facts} do not; "
@@ -284,7 +303,7 @@ def check_facts(countries: list[dict], cities: list[dict]) -> tuple[list[str], l
         f"{len(city_country.keys() - covered['cities'])} cities without facts\n"
         f"sights: {totals['sights']} in countries, {totals['citySights']} in cities; "
         f"{len(city_country.keys() - covered['citySights'])} cities without sights\n"
-        f"sight photos: {with_image} of {with_article} sights with an article\n"
+        f"sight photos: {with_photo} of {with_article} sights with an article, {with_several} have several\n"
         f"sight descriptions: {with_description} of {totals['sights'] + totals['citySights']} sights"
     )
     return problems, warnings, summary
@@ -295,7 +314,7 @@ def check_packs() -> list[str]:
     if not (PACKS / "index.json").is_file():
         return ["data/facts/index.json: missing, run build_facts.py"]
     index = load("facts/index.json")
-    images = sight_images()
+    photos = sight_photos()
     packs = {path.stem: load(f"facts/{path.name}") for path in PACKS.glob("*.json") if path.stem != "index"}
     sources = {path.stem: path for path in sorted(SOURCES.glob("*.json"))}
     problems = []
@@ -307,7 +326,7 @@ def check_packs() -> list[str]:
             problems.append(f"facts/{id_}.json: pack data/facts/{pack}.json does not exist")
         elif id_ not in packs[pack]:
             problems.append(f"facts/{id_}.json: not in its pack data/facts/{pack}.json")
-        elif packs[pack][id_] != published(id_, json.loads(path.read_text(encoding="utf-8")), images):
+        elif packs[pack][id_] != published(id_, json.loads(path.read_text(encoding="utf-8")), photos):
             problems.append(f"facts/{id_}.json: data/facts/{pack}.json is out of date")
     problems += [f"data/facts/index.json: {id_} has no source file" for id_ in sorted(index.keys() - sources.keys())]
     problems += [
@@ -347,7 +366,7 @@ def check_quiz_sights(entries: list[dict]) -> list[str]:
     problems = [f"{len(entries)} sights instead of {QUIZ_SIZE}"] if len(entries) != QUIZ_SIZE else []
     problems += [f"duplicate id {id_}" for id_, count in Counter(ids).items() if count > 1]
     for id_, entry in zip(ids, entries):
-        problems += [f"{id_}: no {field}" for field in ("image", "wiki") if not entry.get(field)]
+        problems += [f"{id_}: no {field}" for field in ("images", "wiki") if not entry.get(field)]
         if "masked" in entry and (entry["masked"] == entry.get("name") or MASK not in entry["masked"]):
             problems.append(f"{id_}: masked name hides nothing: {entry['masked']}")
         if id_ not in packed:

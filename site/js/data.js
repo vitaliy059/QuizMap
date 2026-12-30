@@ -30,9 +30,9 @@
  *   url and mp3 are direct addresses of the original and of its MP3 copy, duration is in seconds
  * @typedef {{ country: Country, city?: City, sight?: Sight }} Place something with a card of its own
  * @typedef {{ text: string, topic?: string }} Fact
- * @typedef {{ id: string, name: string, wiki?: string, note?: string, description?: string, image?: string }} Sight
- *   id begins with the id of the country, wiki is the title of the Russian article, image is a file name on Wikimedia Commons
- * @typedef {Sight & { wiki: string, image: string, city: string, masked?: string }} QuizSight
+ * @typedef {{ id: string, name: string, wiki?: string, note?: string, description?: string, images?: string[] }} Sight
+ *   id begins with the id of the country, wiki is the title of the Russian article, images are one to three file names on Wikimedia Commons, the main one first
+ * @typedef {Sight & { wiki: string, images: string[], city: string, masked?: string }} QuizSight
  *   city is an id, masked is the name for the question when the full one gives the city away
  * @typedef {{ country?: Fact[], cities?: Record<string, Fact[]>, sights?: Sight[], citySights?: Record<string, Sight[]> }} Facts
  * @typedef {{ flag?: string, arms?: string }} Media

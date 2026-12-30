@@ -206,6 +206,8 @@ button, input { font: inherit; color: inherit; }
 }
 /* The half-open sheet continues below the screen edge, so it is dragged open rather than scrolled. */
 #sheet[data-state=half] #card-body { overflow: hidden; touch-action: none; }
+/* A scroller answers for its own touch-action, so the photos still flip while everything vertical goes to the script. */
+#sheet[data-state=half] .photos { touch-action: pan-x; }
 
 .media { display: flex; gap: 12px; margin-bottom: 12px; }
 .picture { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; }
@@ -216,6 +218,33 @@ button, input { font: inherit; color: inherit; }
 .photo img { width: 100%; height: 100%; }
 .photo img, .thumb { object-fit: cover; }
 .photo { width: 100%; height: 160px; margin-bottom: 12px; border-radius: 12px; }
+/* Several photos: one per screen, flipped sideways. */
+.gallery { position: relative; margin-bottom: 12px; }
+.photos {
+  display: flex;
+  overflow: auto hidden;
+  overscroll-behavior-x: contain; /* a swipe past the last photo is not "back" of the browser */
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  border-radius: 12px;
+}
+.photos::-webkit-scrollbar { display: none; } /* Safari before 18.2 */
+.photos .photo { flex: none; margin: 0; border-radius: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+.photos .photo:focus-visible { outline-offset: -2px; } /* the strip would cut off an outer ring */
+/* On a plate, or they would be lost on a light photo. Over the photo, so that the card is not taller. */
+.dots { position: absolute; bottom: 8px; left: 50%; translate: -50%; display: flex; gap: 6px; padding: 5px 7px; border-radius: 99px; background: var(--halo); pointer-events: none; }
+.dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--ink); opacity: .4; }
+.dots .current { opacity: 1; }
+/* A finger flips the photos by itself; the buttons are for a mouse. */
+.flip { position: absolute; top: calc(50% - 18px); display: none; width: 36px; height: 36px; padding: 8px; border: 0; border-radius: 50%; background: var(--halo); cursor: pointer; }
+.flip:hover { background: var(--rule); }
+.flip svg { display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.back { left: 8px; }
+.forward { right: 8px; }
+@media (hover: hover) and (pointer: fine) {
+  .flip { display: block; }
+}
 .thumb { display: block; width: 56px; height: 56px; border-radius: 8px; }
 /* A shadow rather than a border: it follows the shape of the flag, and Nepal's is not a rectangle. */
 .flag { filter: drop-shadow(0 0 .7px #fff) drop-shadow(0 0 .7px #ffffff90); }
@@ -321,10 +350,12 @@ button, input { font: inherit; color: inherit; }
   #sheet-header { padding-top: 16px; cursor: default; touch-action: auto; }
   #sheet-header::before { display: none; }
   #sheet[data-state] #card-body { overflow-y: auto; touch-action: auto; }
+  #sheet[data-state] .photos { touch-action: auto; }
   /* Results would otherwise be covered by the card. */
   #toolbar { z-index: 1; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   #sheet { transition: none; }
+  .photos { scroll-behavior: auto; }
 }

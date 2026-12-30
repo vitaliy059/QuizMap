@@ -146,7 +146,7 @@ export function createQuizUi(root, { countries, cities, media, map, onClose }) {
       case 'capital': return large(country.capital);
       case 'outline': return renderOutline(data.outlines[country.id]);
       case 'population': return large(`Население: ${compact(country.population.value)}`);
-      case 'sight': return [renderPhoto(sight.image), large(sight.masked ?? sight.name)];
+      case 'sight': return [renderPhoto(sight.images[0]), large(sight.masked ?? sight.name)];
       default: return large(currencyName(country.currency));
     }
   }

@@ -46,18 +46,60 @@ export const photoSources = (file) => ({
  * The same for a file on Wikimedia Commons, across the whole card; one that fails to load disappears.
  * @param {string} file
  * @param {string} alt
+ * @param {{ lazy?: boolean, onFail?: () => void }} [options] onFail is called after the photo has disappeared
  */
-function photo(file, alt) {
-  // Not lazy: the photo sits at the top of the card and is wanted as soon as the card opens,
-  // and a lazy image waits for the browser to notice it on screen, which a just-opened panel can delay.
+function photo(file, alt, { lazy = false, onFail } = {}) {
   const button = picture({
-    onerror: () => button.remove(),
+    onerror() {
+      button.remove();
+      onFail?.();
+    },
     alt,
+    // Not by default: the photo sits at the top of the card and is wanted as soon as the card opens,
+    // and a lazy image waits for the browser to notice it on screen, which a just-opened panel can delay.
+    loading: lazy ? 'lazy' : 'eager',
     ...photoSources(file),
   });
   button.classList.add('photo');
   button.dataset.file = file; // the viewer builds its own addresses from it
   return button;
+}
+
+/**
+ * One photo is just a photo; several make a strip that is flipped sideways.
+ * @param {string[]} files
+ * @param {string} alt
+ * @returns {Node}
+ */
+function photos(files, alt) {
+  if (files.length === 1) return photo(files[0], alt);
+
+  // By its scroll position, not a counter: a finger, the buttons and the keyboard focus all move it.
+  const position = () => Math.round(strip.scrollLeft / strip.clientWidth) || 0; // no width until the card is on the page
+  function update() {
+    const count = strip.childElementCount;
+    if (count < 2) controls.forEach((node) => node.remove());
+    if (!count) gallery.remove();
+    dots.replaceChildren(...Array.from({ length: count }, (_, index) => el('i', { className: index === position() ? 'current' : '' })));
+  }
+  /** Goes round: a button that vanished at the last photo would leave the next click to the photo under it. */
+  const step = (shift) => {
+    const count = strip.childElementCount;
+    strip.scrollTo({ left: ((position() + shift + count) % count) * strip.clientWidth });
+  };
+  // Out of the Tab order: the photos themselves take the focus and scroll into view with it.
+  const arrow = (label, shift, path) => el('button', {
+    type: 'button', className: `flip ${shift < 0 ? 'back' : 'forward'}`, ariaLabel: label, tabIndex: -1, onclick: () => step(shift),
+    innerHTML: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`,
+  });
+
+  const strip = el('div', { className: 'photos', onscroll: update },
+    ...files.map((file, index) => photo(file, alt, { lazy: index > 0, onFail: update })));
+  const dots = el('div', { className: 'dots', ariaHidden: 'true' });
+  const controls = [arrow('Предыдущее фото', -1, 'M15 5l-7 7 7 7'), arrow('Следующее фото', 1, 'M9 5l7 7-7 7'), dots];
+  const gallery = el('div', { className: 'gallery' }, strip, ...controls);
+  update();
+  return gallery;
 }
 
 // Not draggable: the browser's own link drag would fight with moving the card by its header.
@@ -110,9 +152,9 @@ export function cityCard({ name, capital, population, wikidata, image }, country
  * @param {import('./data.js').City} [city]
  * @returns {Card}
  */
-export function sightCard({ name, wiki, note, description = note, image }, country, city) {
+export function sightCard({ name, wiki, note, description = note, images }, country, city) {
   const body = [];
-  if (image) body.push(photo(image, name));
+  if (images) body.push(photos(images, name));
   if (description) body.push(el('p', { className: 'description' }, ...renderText(description)));
   return {
     title: name,
@@ -183,15 +225,15 @@ function renderText(text) {
 
 /** The whole row opens the card of the sight. */
 function renderSight(sight) {
-  const { id, name, note, image } = sight;
+  const { id, name, note, images } = sight;
   const content = [el('div', {}, name, ...(note ? [el('small', {}, note)] : []))];
-  if (image) {
+  if (images) {
     content.unshift(el('img', {
       className: 'thumb',
       loading: 'lazy',
       alt: '',
       onerror() { this.remove(); },
-      srcset: `${photoUrl(image, 120)}, ${photoUrl(image, 250)} 2x`,
+      srcset: `${photoUrl(images[0], 120)}, ${photoUrl(images[0], 250)} 2x`,
     }));
   }
   return el('li', {}, id ? el('a', { href: `#${sightHash(sight)}`, draggable: false }, ...content) : el('div', {}, ...content));

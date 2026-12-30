@@ -29,8 +29,8 @@ LATIN = str.maketrans({
 })
 
 
-def fetch(url: str, cache_name: str) -> str:
-    """Download once; later runs read the cached copy, so results are reproducible."""
+def download(url: str, cache_name: str) -> Path:
+    """Download once; later runs get the cached copy, so results are reproducible."""
     path = CACHE / cache_name
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -45,7 +45,11 @@ def fetch(url: str, cache_name: str) -> str:
                 if error.code not in (429, 502, 503, 504) or attempt == 7:
                     raise
                 time.sleep(max(int(error.headers.get("Retry-After") or 0), 5 * (attempt + 1)))
-    return path.read_text(encoding="utf-8")
+    return path
+
+
+def fetch(url: str, cache_name: str) -> str:
+    return download(url, cache_name).read_text(encoding="utf-8")
 
 
 def natural_earth_features(cache_name: str = NATURAL_EARTH) -> list[dict]:
