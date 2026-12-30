@@ -167,13 +167,14 @@ button, input { font: inherit; color: inherit; }
   background: var(--muted);
   opacity: .5;
 }
-#sheet-title { flex: 1; }
-#sheet-title h1 { margin: 0; font-size: 26px; line-height: 1.15; text-wrap: balance; overflow-wrap: break-word; }
+.card-heading { flex: 1; display: flex; align-items: flex-start; gap: 12px; }
+.card-title { flex: 1; }
+.card-title h1 { margin: 0; font-size: 26px; line-height: 1.15; text-wrap: balance; overflow-wrap: break-word; }
 /* Four lines of a large name would push the facts out of the half-open card. */
-#sheet-title .long { font-size: 20px; }
-#sheet-title p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+.card-title .long { font-size: 20px; }
+.card-title p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
 /* Inline padding widens the tap area without moving the lines apart. */
-#sheet-title a { padding: 10px 0; color: inherit; }
+.card-title a { padding: 10px 0; color: inherit; }
 .close {
   flex: none;
   width: 44px;
@@ -186,11 +187,10 @@ button, input { font: inherit; color: inherit; }
 }
 .close:hover { background: var(--rule); }
 /* The visible circle is smaller than the area that takes the tap. */
-#card-wiki { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin-right: -8px; color: inherit; text-decoration: none; }
-#card-wiki[hidden] { display: none; }
+.card-wiki { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin-right: -8px; color: inherit; text-decoration: none; }
 .wiki-icon { border: 1px solid var(--muted); border-radius: 99px; font-family: Georgia, "Times New Roman", serif; }
-#card-wiki .wiki-icon { width: 28px; font-size: 15px; line-height: 26px; text-align: center; }
-#card-wiki:hover span { background: var(--rule); }
+.card-wiki .wiki-icon { width: 28px; font-size: 15px; line-height: 26px; text-align: center; }
+.card-wiki:hover span { background: var(--rule); }
 .close svg { display: block; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 
 #card-body {

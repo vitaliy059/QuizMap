@@ -2,7 +2,7 @@ import { cityHash, findSight, loadAtlas, loadFacts } from './data.js';
 import { el } from './dom.js';
 import { createMap } from './map.js';
 import { createSheet } from './sheet.js';
-import { cityCard, countryCard, renderFacts, renderSights, sightCard } from './card.js';
+import { cityCard, countryCard, renderFacts, renderHeading, renderSights, sightCard } from './card.js';
 import { createSearch } from './search.js';
 import { createQuizUi } from './quiz-ui.js';
 import { commonsPageUrl, photoUrl } from './links.js';
@@ -23,8 +23,9 @@ async function start() {
     open(hash);
     map.reveal(point);
   });
+  const cities = [...places.values()].flatMap(({ city }) => city ?? []);
   const countries = [...places.values()].filter(({ city }) => !city).map(({ country }) => country);
-  const quiz = createQuizUi($('quiz'), { countries, media, map, onClose: close });
+  const quiz = createQuizUi($('quiz'), { countries, cities, media, map, onClose: close });
   createSearch({ root: $('search'), input: $('search-input'), list: $('search-results') }, places, openAndFly);
 
   /** @param {import('./data.js').Place} place */
@@ -50,15 +51,11 @@ async function start() {
     if (current === QUIZ) quiz.close();
     current = hash;
     stopSound();
-    const { title, subtitle, wiki, body } = renderCard(place);
-    $('card-name').textContent = title;
-    $('card-name').classList.toggle('long', title.length > 24);
-    $('card-subtitle').replaceChildren(...subtitle);
+    const card = renderCard(place);
+    $('card-heading').replaceChildren(...renderHeading(card));
     // Each card has its own slot, so facts that arrive late for a replaced card go nowhere.
     const details = document.createElement('div');
-    $('card-body').replaceChildren(...body, details);
-    $('card-wiki').hidden = !wiki;
-    $('card-wiki').href = wiki ?? '';
+    $('card-body').replaceChildren(...card.body, details);
     sheet.open();
     map.select(mapHash(place));
     map.setInsets(sheet.insets());

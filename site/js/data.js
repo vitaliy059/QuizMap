@@ -5,6 +5,7 @@
  * @property {string} id
  * @property {string} name
  * @property {'un' | 'observer' | 'partial' | 'dependency'} kind
+ * @property {string} region id from REGIONS of quiz.js
  * @property {string} [sovereign] id of the parent state, only for dependencies
  * @property {string} [capital]
  * @property {{ name: string, code?: string, short?: string }} [currency] short is the name for a quiz question, when the full one gives the country away
@@ -31,6 +32,8 @@
  * @typedef {{ text: string, topic?: string }} Fact
  * @typedef {{ id: string, name: string, wiki?: string, note?: string, description?: string, image?: string }} Sight
  *   id begins with the id of the country, wiki is the title of the Russian article, image is a file name on Wikimedia Commons
+ * @typedef {Sight & { wiki: string, image: string, city: string, masked?: string }} QuizSight
+ *   city is an id, masked is the name for the question when the full one gives the city away
  * @typedef {{ country?: Fact[], cities?: Record<string, Fact[]>, sights?: Sight[], citySights?: Record<string, Sight[]> }} Facts
  * @typedef {{ flag?: string, arms?: string }} Media
  * @typedef {{ width: number, height: number, d: string }} Outline silhouette of a country as one path that fills the box
@@ -82,8 +85,14 @@ function loadOnce(name) {
   return requests.get(name);
 }
 
-/** @returns {Promise<Record<string, Outline>>} by country id; states without a recognisable silhouette are absent */
-export const loadOutlines = () => loadOnce('outlines');
+/**
+ * What only the quiz needs. Outlines go by country id; states without a recognisable silhouette are absent.
+ * @returns {Promise<{ outlines: Record<string, Outline>, sights: QuizSight[] }>}
+ */
+export async function loadQuizData() {
+  const [outlines, sights] = await Promise.all([loadOnce('outlines'), loadOnce('quiz_sights')]);
+  return { outlines, sights };
+}
 
 /** @returns {Promise<Facts | null>} */
 export async function loadFacts(id) {

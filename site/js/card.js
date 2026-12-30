@@ -34,6 +34,15 @@ const wikiLink = (href, word) => el(
 export const picture = (image) => el('button', { type: 'button', className: 'picture' }, el('img', { draggable: false, ...image }));
 
 /**
+ * The question of a quiz and the card after it ask for the same sizes, so the photo is loaded once.
+ * @param {string} file name on Wikimedia Commons
+ */
+export const photoSources = (file) => ({
+  sizes: '(min-width: 800px) 360px, calc(100vw - 40px)',
+  srcset: [500, 960].map((width) => `${photoUrl(file, width)} ${width}w`).join(),
+});
+
+/**
  * The same for a file on Wikimedia Commons, across the whole card; one that fails to load disappears.
  * @param {string} file
  * @param {string} alt
@@ -44,8 +53,7 @@ function photo(file, alt) {
   const button = picture({
     onerror: () => button.remove(),
     alt,
-    sizes: '(min-width: 800px) 360px, calc(100vw - 40px)',
-    srcset: [500, 960].map((width) => `${photoUrl(file, width)} ${width}w`).join(),
+    ...photoSources(file),
   });
   button.classList.add('photo');
   button.dataset.file = file; // the viewer builds its own addresses from it
@@ -63,6 +71,23 @@ const renderProps = (rows) => el('dl', { className: 'props' }, ...rows
 /**
  * @typedef {{ title: string, subtitle: (Node | string)[], wiki?: string, body: Node[] }} Card wiki is the address of the article
  *
+ * @param {Card} card
+ * @returns {Node[]} the name, the line under it and the button of the article
+ */
+export function renderHeading({ title, subtitle, wiki }) {
+  const nodes = [el('div', { className: 'card-title' },
+    el('h1', { className: title.length > 24 ? 'long' : '' }, title),
+    el('p', {}, ...subtitle))];
+  if (wiki) {
+    const label = 'Статья в Википедии';
+    // Not draggable: see placeLink.
+    nodes.push(el('a', { className: 'card-wiki', href: wiki, draggable: false, target: '_blank', rel: 'noopener', ariaLabel: label, title: label },
+      el('span', { className: 'wiki-icon' }, 'W')));
+  }
+  return nodes;
+}
+
+/**
  * @param {import('./data.js').City} city
  * @param {import('./data.js').Country} country
  * @returns {Card}

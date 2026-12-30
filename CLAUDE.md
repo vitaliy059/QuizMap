@@ -12,7 +12,7 @@
 - список городов страны, отмеченных на карте;
 - интересные факты о стране — то, что не вошло в факты о городах.
 
-У известных стран фактов больше — это нормально. Есть квизы: страна на карте по флагу, гербу или столице; одна из восьми по очертанию, населению или валюте; микс и работа над ошибками.
+У известных стран фактов больше — это нормально. Есть квизы: страна на карте по флагу, гербу или столице; одна из восьми по очертанию, населению или валюте; город по достопримечательности; микс и работа над ошибками.
 
 Сайт — в первую очередь **под телефон**. Пользователь один — автор.
 
@@ -56,14 +56,14 @@ site/                 # публикуется как артефакт как е
   index.html
   css/                # style.css, quiz.css (экраны квиза), credits.css
   js/                 # main (связка, якорь), data, map, sheet (панель), card, search, player (гимн), links (внешние адреса), dom, credits, quiz (логика квиза), quiz-ui (экраны квиза)
-  data/               # world.topo.json, countries.json, cities.json, media.json, outlines.json (силуэты для квиза) — сгенерировано
+  data/               # world.topo.json, countries.json, cities.json, media.json, outlines.json (силуэты для квиза), quiz_sights.json (достопримечательности для квиза) — сгенерировано
   data/facts/         # сгенерировано: одиннадцать пачек фактов по регионам и index.json
   media/              # flags/, arms/ — скачано скриптом
 content/cities.csv    # отобранный руками список городов
 content/facts/<id>.json # факты и достопримечательности — написаны руками, по файлу на страну
 content/media_sources.json # откуда каждый флаг и герб, лицензия и автор
 content/sight_images.json  # сгенерировано: статья достопримечательности → имя файла фото на Commons
-tools/                # uv-проект: build_geo, build_outlines, build_countries, build_cities, build_media, build_images, fetch_sight_intros, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json, currency_quiz_names.json
+tools/                # uv-проект: build_geo, build_outlines, build_quiz_sights, build_countries, build_cities, build_media, build_images, fetch_sight_intros, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json, currency_quiz_names.json
 _docs/Plan.md         # план, форматы данных, разделение файлов между агентами
 _docs/Interface.md    # решения по интерфейсу
 _docs/Facts.md        # правила написания и проверки фактов
@@ -81,7 +81,8 @@ _docs/Facts.md        # правила написания и проверки ф
 - Гимн правится в `overrides.json`, объектом целиком. Название гимна берётся из карточки его статьи в русской Википедии, поправки — в `overrides.json`. Чтобы обновить гимны, удалить из кэша `wikidata_anthems.json` и `wikidata_anthem_articles_*`; фото городов — `cities_images_*`.
 - Вступления статей о достопримечательностях (материал для описаний): `uv run --directory tools fetch_sight_intros.py` → `tools/_cache/sight_intros.json`; первый прогон — больше получаса из-за лимитов Википедии. Текст с пометкой `[начало статьи]` — не вступление, а начало основного текста, может обрываться.
 - Записи гимнов берутся из Wikidata (P51), кэш — `anthem_audio_*`. Запись для страны, у которой её нет в Wikidata, задаётся в `overrides.json` полем `anthemAudio` — именем файла на Commons; адреса и длительность скрипт получает сам. `null` убирает неверную запись.
-- Факты: после любой правки в `content/facts/` — `uv run --directory tools build_facts.py`, затем `check_data.py` (он ловит устаревшие пачки).
+- Факты: после любой правки в `content/facts/` — `uv run --directory tools build_facts.py`, затем `build_quiz_sights.py` и `check_data.py` (он ловит устаревшие пачки и устаревший файл квиза).
+- Достопримечательности для квиза: `uv run --directory tools build_quiz_sights.py` → `site/data/quiz_sights.json`, 500 самых известных по числу языковых разделов Википедии. Кэш — `sight_items.json` и `sight_wikipedias.json`; чтобы пересчитать известность, удалить второй. Исключения и скрытые названия («•••ский Град») — таблицы в скрипте.
 - Ссылки в фактах: `uv run --directory tools check_fact_links.py` — с сетью, вручную перед публикацией фактов: проверяет, что статьи из `[[…]]`, `source` и `wiki` существуют. Кэш — `tools/_cache/fact_links_*`.
 - Ответы источников кэшируются в `tools/_cache/`. Файлы в корне кэша лежат в git (чтобы сборка шла из кэша и на другой машине), подпапки (`wiki/`, `media/`, `scratch_*`) — нет. Чтобы обновить цифры, удалить оттуда `wikidata_*`, `worldbank_*` и `cities_*`.
 - `tools/overrides.json` — ручные поправки поверх источников (привычные названия, выбор из нескольких столиц или валют), каждая с причиной.

@@ -1,12 +1,22 @@
 /**
  * @typedef {import('./data.js').Country} Country
- * @typedef {import('./data.js').Media} Media
+ * @typedef {import('./data.js').City} City
  * @typedef {{ mode: string, regions: string[] }} Settings
- * @typedef {{ kind: string, country: Country, options?: Country[] }} Question
- *   options are shuffled and include the right one; only for kinds answered by choice
+ * @typedef {object} QuizData
+ * @property {Country[]} countries
+ * @property {City[]} cities
+ * @property {Record<string, import('./data.js').Media>} media
+ * @property {Record<string, import('./data.js').Outline>} outlines a country without one is not asked about by its silhouette
+ * @property {import('./data.js').QuizSight[]} sights
+ * @typedef {object} Question
+ * @property {string} kind
+ * @property {Country} country what is asked about, or the country of the sight
+ * @property {Country | City} answer the city of the sight, otherwise the same country
+ * @property {import('./data.js').QuizSight} [sight] only for the kind "sight"
+ * @property {(Country | City)[]} [options] shuffled, with the right one among them; only for kinds answered by choice
  * @typedef {object} Quiz
  * @property {() => Question | null} next null when the deck is finished
- * @property {(countryId: string) => boolean} answer only the first answer to a question counts
+ * @property {(id: string) => boolean} answer only the first answer to a question counts
  * @property {{ right: number, total: number }} score live object
  * @property {number} size questions in the deck at the start
  */
@@ -28,6 +38,7 @@ export const KINDS = [
   { id: 'outline', name: 'Очертание', answer: 'choice' },
   { id: 'population', name: 'Население', answer: 'choice' },
   { id: 'currency', name: 'Валюта', answer: 'choice' },
+  { id: 'sight', name: 'Город по достопримечательности', answer: 'choice' },
 ];
 
 /** @type {{ id: string, name: string }[]} */
@@ -69,7 +80,7 @@ export function saveSettings({ mode, regions }) {
   save(SETTINGS_KEY, { mode, regions });
 }
 
-/** @returns {Record<string, number>} "<kind>:<countryId>" -> right answers in a row since the last error */
+/** @returns {Record<string, number>} "<kind>:<id of the country or the sight>" -> right answers in a row since the last error */
 const loadMistakes = () => load(MISTAKES_KEY);
 
 export const mistakeCount = () => Object.keys(loadMistakes()).length;
@@ -113,29 +124,46 @@ function isWrongOption(kind, country, right) {
   return true;
 }
 
+/** Grows as the cities get closer: the cosine of the angle between them, which is enough to compare distances. */
+function closeness(a, b) {
+  const [latA, latB, turn] = [a.lat, b.lat, a.lon - b.lon].map((degrees) => degrees * Math.PI / 180);
+  return Math.sin(latA) * Math.sin(latB) + Math.cos(latA) * Math.cos(latB) * Math.cos(turn);
+}
+
 /**
- * @param {Country[]} countries
- * @param {Record<string, Media>} media
+ * @param {QuizData} data
  * @param {Settings} settings
- * @param {(countryId: string) => boolean} hasOutline whether the silhouette of a country can be asked about
  * @returns {Quiz}
  */
-export function createQuiz(countries, media, { mode, regions }, hasOutline) {
+export function createQuiz({ countries, cities, media, outlines, sights }, { mode, regions }) {
   const states = countries.filter(({ kind }) => kind !== 'dependency');
   const onMistakes = mode === 'mistakes';
 
   const hasDatum = (kind, country) => {
-    if (kind === 'outline') return hasOutline(country.id);
+    if (kind === 'outline') return country.id in outlines;
     return Boolean(kind === 'flag' || kind === 'arms' ? media[country.id]?.[kind] : country[kind]);
   };
 
-  /** @type {Map<string, { kind: string, country: Country }>} by key in the mistakes list */
+  // Dependencies take part here: the question is about a city, whoever it belongs to.
+  function sightQuestions() {
+    const cityById = new Map(cities.map((city) => [city.id, city]));
+    const countryById = new Map(countries.map((country) => [country.id, country]));
+    return sights.map((sight) => {
+      const answer = cityById.get(sight.city);
+      return { kind: 'sight', country: countryById.get(answer.country), answer, sight };
+    });
+  }
+
+  /** @type {Map<string, Question>} by key in the mistakes list; options are picked when a question is asked */
   const questions = new Map();
   for (const { id: kind } of KINDS) {
     if (!onMistakes && mode !== 'mix' && mode !== kind) continue;
-    for (const country of states) {
-      if (!onMistakes && !regions.includes(country.region)) continue;
-      if (hasDatum(kind, country)) questions.set(`${kind}:${country.id}`, { kind, country });
+    const all = kind === 'sight'
+      ? sightQuestions()
+      : states.filter((country) => hasDatum(kind, country)).map((country) => ({ kind, country, answer: country }));
+    for (const question of all) {
+      if (!onMistakes && !regions.includes(question.country.region)) continue;
+      questions.set(`${kind}:${(question.sight ?? question.country).id}`, question);
     }
   }
 
@@ -144,15 +172,22 @@ export function createQuiz(countries, media, { mode, regions }, hasOutline) {
     save(MISTAKES_KEY, Object.fromEntries(Object.entries(loadMistakes()).filter(([key]) => questions.has(key))));
   }
 
-  function pickOptions(kind, right) {
+  function wrongCountries(kind, right) {
     const distance = ({ region }) => {
       if (region === right.region) return 0;
       return !onMistakes && regions.includes(region) ? 1 : 2;
     };
-    const wrong = shuffle(states.filter((country) => isWrongOption(kind, country, right)))
-      .sort((a, b) => distance(a) - distance(b))
-      .slice(0, OPTION_COUNT - 1);
-    return shuffle([right, ...wrong]);
+    return shuffle(states.filter((country) => isWrongOption(kind, country, right)))
+      .sort((a, b) => distance(a) - distance(b));
+  }
+
+  /** The nearest first, whatever regions are selected. */
+  const otherCities = (right) => cities.filter((city) => city !== right)
+    .sort((a, b) => closeness(right, b) - closeness(right, a));
+
+  function pickOptions({ kind, answer }) {
+    const wrong = kind === 'sight' ? otherCities(answer) : wrongCountries(kind, answer);
+    return shuffle([answer, ...wrong.slice(0, OPTION_COUNT - 1)]);
   }
 
   const deck = shuffle(onMistakes ? Object.keys(loadMistakes()) : questions.keys());
@@ -169,14 +204,14 @@ export function createQuiz(countries, media, { mode, regions }, hasOutline) {
       if (!deck.length) return null;
       currentKey = deck.pop();
       result = undefined;
-      const { kind, country } = questions.get(currentKey);
-      const byChoice = KINDS.find(({ id }) => id === kind).answer === 'choice';
-      return byChoice ? { kind, country, options: pickOptions(kind, country) } : { kind, country };
+      const question = questions.get(currentKey);
+      const byChoice = KINDS.find(({ id }) => id === question.kind).answer === 'choice';
+      return byChoice ? { ...question, options: pickOptions(question) } : question;
     },
 
-    answer(countryId) {
+    answer(id) {
       if (result === undefined) {
-        result = countryId === questions.get(currentKey).country.id;
+        result = id === questions.get(currentKey).answer.id;
         score.total += 1;
         if (result) score.right += 1;
         recordAnswer(currentKey, result);

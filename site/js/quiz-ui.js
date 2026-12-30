@@ -1,5 +1,5 @@
-import { compact, picture } from './card.js';
-import { loadOutlines } from './data.js';
+import { compact, photoSources, picture, renderHeading, sightCard } from './card.js';
+import { loadQuizData } from './data.js';
 import { el } from './dom.js';
 import { KINDS, MODES, REGIONS, createQuiz, currencyName, loadSettings, mistakeCount, saveSettings } from './quiz.js';
 
@@ -14,6 +14,7 @@ const QUESTIONS = {
   outline: 'Чьё это очертание?',
   population: 'В какой стране столько жителей?',
   currency: 'В какой стране эта валюта?',
+  sight: 'В каком городе?',
 };
 
 /** What an option tells about itself after the answer. */
@@ -27,16 +28,17 @@ const DETAILS = {
  * @param {HTMLElement} root
  * @param {object} options
  * @param {import('./data.js').Country[]} options.countries
+ * @param {import('./data.js').City[]} options.cities
  * @param {Record<string, import('./data.js').Media>} options.media
  * @param {ReturnType<typeof import('./map.js').createMap>} options.map
  * @param {() => void} options.onClose asks to leave the quiz
  */
-export function createQuizUi(root, { countries, media, map, onClose }) {
+export function createQuizUi(root, { countries, cities, media, map, onClose }) {
   const [panel, title, leave, prompt, body, feedback] = ['panel', 'title', 'leave', 'prompt', 'body', 'feedback']
     .map((name) => root.querySelector(`.quiz-${name}`));
   const settings = loadSettings();
-  /** @type {Record<string, import('./data.js').Outline>} loaded by the first game */
-  let outlines;
+  /** @type {import('./quiz.js').QuizData} complete when a game starts */
+  let data;
   /** @type {import('./quiz.js').Quiz} */
   let quiz;
   /** @type {import('./quiz.js').Question | null} */
@@ -47,7 +49,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
   /** Tells the map which part of it is not covered by the bars. Only for questions answered on the map. */
   const freeMap = (bottom = 0) => map.setInsets({ left: 0, bottom, top: panel.offsetHeight });
 
-  /** @param {'setup' | 'map' | 'choice' | 'result'} view */
+  /** @param {'setup' | 'map' | 'choice' | 'card' | 'result'} view */
   function show(view, promptNodes, bodyNodes) {
     clearTimeout(timer);
     if (viewBefore) {
@@ -63,6 +65,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
     body.replaceChildren(...bodyNodes);
     feedback.replaceChildren();
     root.scrollTop = 0;
+    body.scrollTop = 0; // the card scrolls on its own, above the button
     map.mark({});
   }
 
@@ -94,7 +97,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
         start.textContent = 'Загрузка…';
         failure.textContent = '';
         try {
-          outlines = await loadOutlines(); // which questions there are depends on them
+          data = { countries, cities, media, ...await loadQuizData() }; // which questions there are depends on it
           if (form.isConnected && !root.hidden) startGame(); // otherwise the quiz was left in the meantime
         } catch (error) {
           form.inert = false;
@@ -124,7 +127,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
   }
 
   function startGame() {
-    quiz = createQuiz(countries, media, settings, (id) => id in outlines);
+    quiz = createQuiz(data, settings);
     ask();
   }
 
@@ -134,15 +137,16 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
   }
 
   /** @param {import('./quiz.js').Question} question */
-  function renderPrompt({ kind, country }) {
+  function renderPrompt({ kind, country, sight }) {
     const large = (text) => el('strong', {}, text);
     switch (kind) {
       // The alt becomes the caption of the large picture, so it must not name the country.
       case 'flag': return picture({ className: 'flag', src: media[country.id].flag, alt: 'Флаг' });
       case 'arms': return picture({ className: 'arms', src: media[country.id].arms, alt: 'Герб' });
       case 'capital': return large(country.capital);
-      case 'outline': return renderOutline(outlines[country.id]);
+      case 'outline': return renderOutline(data.outlines[country.id]);
       case 'population': return large(`Население: ${compact(country.population.value)}`);
+      case 'sight': return [renderPhoto(sight.image), large(sight.masked ?? sight.name)];
       default: return large(currencyName(country.currency));
     }
   }
@@ -156,7 +160,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
     const { kind, options } = question;
     show(
       options ? 'choice' : 'map',
-      [renderPrompt(question), el('p', {}, QUESTIONS[kind])],
+      [renderPrompt(question), el('p', {}, QUESTIONS[kind])].flat(),
       options ? [el('div', { className: 'quiz-options' }, ...options.map(({ id, name }) => (
         el('button', { type: 'button', value: id, onclick: () => reply(id) }, name))))] : [],
     );
@@ -166,13 +170,18 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
 
   function reply(id) {
     if (!question) return;
-    const { kind, country, options } = question;
-    question = null;
+    const { kind, answer, options } = question;
     const right = quiz.answer(id);
+    if (kind === 'sight') {
+      showSight(question, options.find((city) => city.id === id));
+      question = null;
+      return;
+    }
+    question = null;
     showScore();
 
     // The right one goes last and wins when it is the one that was tapped.
-    const marks = { [id]: 'wrong', [country.id]: 'right' };
+    const marks = { [id]: 'wrong', [answer.id]: 'right' };
     if (options) {
       for (const [index, button] of body.querySelectorAll('button').entries()) {
         button.disabled = true;
@@ -184,21 +193,46 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
     }
 
     if (right) {
-      feedback.replaceChildren(el('p', {}, `Верно! Это ${country.name}`));
+      feedback.replaceChildren(el('p', {}, `Верно! Это ${answer.name}`));
       timer = setTimeout(ask, NEXT_DELAY);
       return;
     }
     const mistake = options
       ? 'Правильный ответ'
       : `Это ${countries.find((other) => other.id === id).name}\nВерно`;
-    const next = el('button', { type: 'button', className: 'quiz-primary', onclick: ask }, 'Дальше');
-    feedback.replaceChildren(el('p', {}, `${mistake}: ${country.name}`), next);
-    next.focus({ focusVisible: false }); // the ring on a button that nobody has touched looks like an error
+    offerNext(el('p', {}, `${mistake}: ${answer.name}`));
     if (!options) {
       viewBefore = map.view();
       freeMap(innerHeight - feedback.offsetTop);
-      map.flyTo(country.id);
+      map.flyTo(answer.id);
     }
+  }
+
+  function offerNext(...nodes) {
+    const next = el('button', { type: 'button', className: 'quiz-primary', onclick: ask }, 'Дальше');
+    feedback.replaceChildren(...nodes, next);
+    next.focus({ focusVisible: false }); // the ring on a button that nobody has touched looks like an error
+  }
+
+  /**
+   * The answer to a question about a sight, right or wrong, is its card: there is something to read, so nothing moves on by itself.
+   * @param {import('./quiz.js').Question} question
+   * @param {import('./data.js').City} chosen
+   */
+  function showSight({ country, answer, sight }, chosen) {
+    const card = sightCard(sight, country, answer);
+    // A link to a place would lead out of the game.
+    const heading = renderHeading({ ...card, subtitle: card.subtitle.map((part) => part.textContent ?? part) });
+    const mark = (className, { name }) => el('b', { className }, name);
+    show(
+      'card',
+      [el('p', {}, ...(chosen === answer
+        ? ['Верно! Это ', mark('right', answer)]
+        : ['Вы выбрали: ', mark('wrong', chosen), '\nПравильный ответ: ', mark('right', answer)]))],
+      [el('div', { className: 'card-heading' }, ...heading), ...card.body],
+    );
+    showScore();
+    offerNext();
   }
 
   function showResult() {
@@ -206,11 +240,13 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
     const onMistakes = settings.mode === 'mistakes';
     const mistakes = mistakeCount(); // one right answer does not take a question off the list
     const button = (text, onclick) => el('button', { type: 'button', className: 'quiz-primary', onclick }, text);
+    let note = quiz.size ? 'Вопросы закончились' : 'В выбранных регионах таких вопросов нет';
+    if (onMistakes) note = mistakes ? `В списке ошибок осталось: ${mistakes}` : 'Список ошибок пуст';
     show('result', [], [
-      el('h2', {}, `Верно ${right} из ${total}`),
-      el('p', {}, onMistakes ? (mistakes ? `В списке ошибок осталось: ${mistakes}` : 'Список ошибок пуст') : 'Вопросы закончились'),
-      // With no mistakes left there is nothing to repeat.
-      ...(onMistakes && !mistakes ? [] : [button('Ещё раз', startGame)]),
+      el('h2', {}, quiz.size ? `Верно ${right} из ${total}` : 'Вопросов нет'),
+      el('p', {}, note),
+      // With no mistakes left or no questions at all there is nothing to repeat.
+      ...(!quiz.size || (onMistakes && !mistakes) ? [] : [button('Ещё раз', startGame)]),
       button('К настройкам', showSetup),
     ]);
   }
@@ -222,7 +258,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
       root.hidden = false;
       map.setQuiz(true);
       showSetup();
-      loadOutlines(); // ahead of the game; a failure is reported when one is started
+      loadQuizData(); // ahead of the game; a failure is reported when one is started
     },
     close() {
       clearTimeout(timer);
@@ -234,6 +270,15 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
     /** A tap on a country of the map. */
     reply,
   };
+}
+
+/**
+ * Neither opens large nor has a description: both would name the city. The name is enough for a question without the photo.
+ * @param {string} file name on Wikimedia Commons
+ */
+function renderPhoto(file) {
+  const box = el('div', { className: 'quiz-photo' }, el('img', { alt: '', onerror() { box.hidden = true; }, ...photoSources(file) }));
+  return box;
 }
 
 /** @param {import('./data.js').Outline} outline */

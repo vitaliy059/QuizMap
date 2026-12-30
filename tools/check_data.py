@@ -4,6 +4,7 @@ import json
 import re
 import sys
 from collections import Counter
+from collections.abc import Iterator
 from itertools import pairwise
 from math import cos, hypot, inf, radians
 
@@ -27,6 +28,11 @@ MAX_TERMS = 2
 MAX_NOTE_LENGTH = 100
 # These resemble the country but are the whole name of the currency: there is nothing to drop.
 OWN_NAME_CURRENCIES = {"афгани", "боливиано", "леоне"}
+
+# Shared with build_quiz_sights.py, which cannot be imported here: it already depends on this file.
+QUIZ_SIZE = 500
+QUIZ_FIELDS = ("name", "wiki", "note", "description", "image")
+MASK = "•••"
 
 
 def load(name: str):
@@ -324,6 +330,35 @@ def check_packs() -> list[str]:
     return problems
 
 
+def city_sights() -> Iterator[tuple[str, dict]]:
+    """City id and published entry of every city sight."""
+    for path in sorted(PACKS.glob("*.json")):
+        if path.stem != "index":
+            for content in json.loads(path.read_text(encoding="utf-8")).values():
+                for city, sights in content.get("citySights", {}).items():
+                    for sight in sights:
+                        yield city, sight
+
+
+def check_quiz_sights(entries: list[dict]) -> list[str]:
+    """Compare the quiz deck with the published packs, which it copies."""
+    packed = {sight["id"]: {"city": city} | sight for city, sight in city_sights()}
+    ids = [entry.get("id") for entry in entries]
+    problems = [f"{len(entries)} sights instead of {QUIZ_SIZE}"] if len(entries) != QUIZ_SIZE else []
+    problems += [f"duplicate id {id_}" for id_, count in Counter(ids).items() if count > 1]
+    for id_, entry in zip(ids, entries):
+        problems += [f"{id_}: no {field}" for field in ("image", "wiki") if not entry.get(field)]
+        if "masked" in entry and (entry["masked"] == entry.get("name") or MASK not in entry["masked"]):
+            problems.append(f"{id_}: masked name hides nothing: {entry['masked']}")
+        if id_ not in packed:
+            problems.append(f"{id_}: no such city sight, run build_quiz_sights.py")
+        elif {key: value for key, value in entry.items() if key != "masked"} != {
+            key: packed[id_][key] for key in ("id", "city", *QUIZ_FIELDS) if key in packed[id_]
+        }:
+            problems.append(f"{id_}: out of date, run build_quiz_sights.py")
+    return [f"quiz_sights.json: {problem}" for problem in problems]
+
+
 def main() -> None:
     problems = []
     countries = load("countries.json")["countries"]
@@ -377,6 +412,9 @@ def main() -> None:
             if not (DATA.parent / path).is_file():
                 problems.append(f"media.json: {id_}: missing file {path}")
 
+    quiz_sights = load("quiz_sights.json")
+    problems += check_quiz_sights(quiz_sights)
+
     states = [country["id"] for country in countries if country.get("kind") != "dependency"]
     outlines = load("outlines.json")
     problems += check_outlines(outlines, states)
@@ -395,6 +433,7 @@ def main() -> None:
     print(f"anthem recordings: {len(recordings)} countries, {sum('mp3' in r for r in recordings)} with an MP3")
     print(f"city photos: {sum('image' in c for c in cities)} of {len(cities)}")
     print(facts_summary)
+    print(f"quiz sights: {len(quiz_sights)}, {sum('masked' in s for s in quiz_sights)} with a masked name")
     sys.exit(bool(problems))
 
 
