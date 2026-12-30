@@ -122,8 +122,8 @@ async function start() {
   function openViewer(event) {
     const button = event.target.closest('.picture');
     if (!button) return;
-    // The other photos of the same strip: the viewer flips through them as well.
-    viewed = [...(button.closest('.photos')?.children ?? [button])];
+    // Its neighbours, the other photos of a strip or the arms next to a flag: the viewer flips through them as well.
+    viewed = [...(button.closest('.photos, .media')?.children ?? [button])];
     for (const arrow of $('viewer').querySelectorAll('.flip')) arrow.hidden = viewed.length < 2;
     showInViewer(viewed.indexOf(button));
     // An entry of its own with the same anchor, so that "back" closes the picture and keeps what is under it.
