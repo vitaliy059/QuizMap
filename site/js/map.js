@@ -25,11 +25,6 @@ const LABEL_OFFSET = 8; // px from the centre of the marker
 const LABEL_HEIGHT = 14;
 const RELAYOUT_STEP = 1.1; // zoom ratio after which labels are placed again in the middle of a gesture
 const TINTS = 5;
-// In world units, see silhouette().
-const ISLAND_REACH = 6; // about 240 km at the equator: enough for Bornholm and between the islands of Cabo Verde
-const ISLAND_REACH_RATIO = 2; // to the square root of the area: takes in both halves of Malaysia, but not Svalbard
-const MIN_OUTLINE_POINTS = 25; // with fewer the shape is a crude polygon that nobody could recognise
-const MIN_OUTLINE_FILL = 0.01; // share of the frame that is land: with less there are only specks to see (the Marshall Islands)
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 
@@ -317,24 +312,6 @@ export function createMap(element, world, places, onSelect) {
       refresh();
     },
 
-    /** Whether a country can be recognised by its silhouette. */
-    hasOutline(/** @type {string} */ id) {
-      const geometry = silhouette(shapeById.get(id));
-      const points = d3.sum(geometry.coordinates.flat(), (ring) => ring.length - 1);
-      const [[x0, y0], [x1, y1]] = path.bounds(geometry);
-      return points >= MIN_OUTLINE_POINTS && path.area(geometry) >= MIN_OUTLINE_FILL * (x1 - x0) * (y1 - y0);
-    },
-
-    /**
-     * Silhouette of a country in world units, without its far-away parts.
-     * @param {string} id
-     * @returns {{ d: string, bounds: [[number, number], [number, number]] }}
-     */
-    shapeOf(id) {
-      const geometry = silhouette(shapeById.get(id));
-      return { d: path(geometry), bounds: path.bounds(geometry) };
-    },
-
     /** @param {{ left: number, bottom: number, top?: number }} value */
     setInsets({ left, bottom, top = SEARCH_BAR }) {
       // Moving anyway would cut off a flight that is under way.
@@ -368,40 +345,17 @@ export function createMap(element, world, places, onSelect) {
 function measure(feature, path) {
   const { type, coordinates } = feature.geometry;
   const polygons = (type === 'Polygon' ? [coordinates] : coordinates)
-    .map((polygon) => ({ type: 'Polygon', coordinates: polygon }))
-    .map((polygon) => ({ ...polygon, area: path.area(polygon), box: path.bounds(polygon) }))
-    .sort((a, b) => b.area - a.area);
-  const [main] = polygons;
-  const [[x0, y0], [x1, y1]] = main.box;
+    .map((polygon) => ({ type: 'Polygon', coordinates: polygon }));
+  const main = d3.greatest(polygons, (polygon) => path.area(polygon));
+  const [[x0, y0], [x1, y1]] = path.bounds(main);
   const size = Math.max(x1 - x0, y1 - y0);
-  const nearby = polygons.map(({ box }) => box).filter((box) => gap(box, main.box) < size / 2);
+  const nearby = polygons.map((polygon) => path.bounds(polygon)).filter(([[left, top], [right, bottom]]) => (
+    Math.hypot(Math.max(0, left - x1, x0 - right), Math.max(0, top - y1, y0 - bottom)) < size / 2));
   const bounds = [
     [d3.min(nearby, (box) => box[0][0]), d3.min(nearby, (box) => box[0][1])],
     [d3.max(nearby, (box) => box[1][0]), d3.max(nearby, (box) => box[1][1])],
   ];
-  return { polygons, bounds, center: path.centroid(main), size };
-}
-
-/** Distance between two boxes. */
-function gap([[ax0, ay0], [ax1, ay1]], [[bx0, by0], [bx1, by1]]) {
-  return Math.hypot(Math.max(0, ax0 - bx1, bx0 - ax1), Math.max(0, ay0 - by1, by0 - ay1));
-}
-
-/**
- * The polygons that make up a country as people picture it: grows from the largest one from neighbour
- * to neighbour, and the smaller an island is, the closer it has to be. Otherwise a few distant specks
- * (the Canaries, Juan Fernández) would shrink the country itself. The bounds from measure() do not fit
- * here: they leave out half of an archipelago, whose largest island is small.
- */
-function silhouette({ polygons: [main, ...others] }) {
-  const parts = [main];
-  let rest = others;
-  for (const part of parts) { // goes on over the parts added on the way
-    const isNear = ({ area, box }) => gap(box, part.box) <= Math.max(ISLAND_REACH, ISLAND_REACH_RATIO * Math.sqrt(area));
-    parts.push(...rest.filter(isNear));
-    rest = rest.filter((polygon) => !isNear(polygon));
-  }
-  return { type: 'MultiPolygon', coordinates: parts.map(({ coordinates }) => coordinates) };
+  return { bounds, center: path.centroid(main), size };
 }
 
 /** Greedy colouring: neighbours differ, and the choice is spread evenly over the palette. */

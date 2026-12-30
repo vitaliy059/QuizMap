@@ -131,13 +131,17 @@ name = "quizmap-tools"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "numpy" },
     { name = "pillow" },
+    { name = "shapely" },
     { name = "topojson" },
 ]
 
 [package.metadata]
 requires-dist = [
+    { name = "numpy", specifier = ">=2.5.5" },
     { name = "pillow", specifier = ">=13.0.0" },
+    { name = "shapely", specifier = ">=2.2" },
     { name = "topojson", specifier = ">=2.2" },
 ]
 

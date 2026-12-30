@@ -1,9 +1,10 @@
 import { compact, picture } from './card.js';
+import { loadOutlines } from './data.js';
 import { el } from './dom.js';
 import { KINDS, MODES, REGIONS, createQuiz, currencyName, loadSettings, mistakeCount, saveSettings } from './quiz.js';
 
 const NEXT_DELAY = 1200; // ms: long enough to notice what the right answer was
-const OUTLINE_PADDING = 0.04; // of the larger side
+const OUTLINE_PADDING = 20; // the larger side of an outline is 1000
 
 /** What is asked: the thing itself, then the words next to it. */
 const QUESTIONS = {
@@ -34,6 +35,8 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
   const [panel, title, leave, prompt, body, feedback] = ['panel', 'title', 'leave', 'prompt', 'body', 'feedback']
     .map((name) => root.querySelector(`.quiz-${name}`));
   const settings = loadSettings();
+  /** @type {Record<string, import('./data.js').Outline>} loaded by the first game */
+  let outlines;
   /** @type {import('./quiz.js').Quiz} */
   let quiz;
   /** @type {import('./quiz.js').Question | null} */
@@ -83,10 +86,22 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
       regions.disabled = settings.mode === 'mistakes';
       start.disabled = !regions.disabled && !settings.regions.length;
     }
+    const failure = el('p', { role: 'alert' });
     const form = el('form', {
-      onsubmit(event) {
+      async onsubmit(event) {
         event.preventDefault();
-        startGame();
+        form.inert = true;
+        start.textContent = 'Загрузка…';
+        failure.textContent = '';
+        try {
+          outlines = await loadOutlines(); // which questions there are depends on them
+          if (form.isConnected && !root.hidden) startGame(); // otherwise the quiz was left in the meantime
+        } catch (error) {
+          form.inert = false;
+          start.textContent = 'Начать';
+          failure.textContent = 'Не удалось загрузить квиз. Попробуйте ещё раз.';
+          throw error;
+        }
       },
       onchange() {
         const checked = (name) => [...form.querySelectorAll(`[name=${name}]:checked`)].map(({ value }) => value);
@@ -102,13 +117,14 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
     el('hr'),
     regions,
     el('hr'),
+    failure,
     start);
     update();
     show('setup', [], [form]);
   }
 
   function startGame() {
-    quiz = createQuiz(countries, media, settings, map.hasOutline);
+    quiz = createQuiz(countries, media, settings, (id) => id in outlines);
     ask();
   }
 
@@ -125,7 +141,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
       case 'flag': return picture({ className: 'flag', src: media[country.id].flag, alt: 'Флаг' });
       case 'arms': return picture({ className: 'arms', src: media[country.id].arms, alt: 'Герб' });
       case 'capital': return large(country.capital);
-      case 'outline': return renderOutline(map.shapeOf(country.id));
+      case 'outline': return renderOutline(outlines[country.id]);
       case 'population': return large(`Население: ${compact(country.population.value)}`);
       default: return large(currencyName(country.currency));
     }
@@ -206,6 +222,7 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
       root.hidden = false;
       map.setQuiz(true);
       showSetup();
+      loadOutlines(); // ahead of the game; a failure is reported when one is started
     },
     close() {
       clearTimeout(timer);
@@ -219,9 +236,9 @@ export function createQuizUi(root, { countries, media, map, onClose }) {
   };
 }
 
-function renderOutline({ d, bounds: [[x0, y0], [x1, y1]] }) {
-  const padding = OUTLINE_PADDING * Math.max(x1 - x0, y1 - y0);
-  const box = [x0 - padding, y0 - padding, x1 - x0 + 2 * padding, y1 - y0 + 2 * padding];
+/** @param {import('./data.js').Outline} outline */
+function renderOutline({ width, height, d }) {
+  const box = [-OUTLINE_PADDING, -OUTLINE_PADDING, width + 2 * OUTLINE_PADDING, height + 2 * OUTLINE_PADDING];
   return el('div', {
     className: 'quiz-outline',
     innerHTML: `<svg viewBox="${box.join(' ')}" role="img" aria-label="Очертание страны"><path d="${d}"/></svg>`,

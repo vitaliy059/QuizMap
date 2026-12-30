@@ -24,7 +24,7 @@
 - **Стек**: чистые HTML, CSS и ES-модули, без сборки и без фреймворка. Карта — D3 (`d3-geo`, `d3-zoom`, `topojson-client`) с CDN. Типы — через JSDoc.
 - **Язык контента и интерфейса** — только русский.
 - **Состав «стран»**: 193 члена ООН, Ватикан, Палестина, частично признанные государства и зависимые территории. У мелких территорий карточка короче, герба или гимна может не быть — поля необязательные.
-- **Границы** — по фактическому контролю (вариант Natural Earth по умолчанию), без ручной правки геоданных.
+- **Границы** — по фактическому контролю (вариант Natural Earth по умолчанию), без ручной правки геоданных. Карта — 1:50m; силуэты для квиза — отдельным файлом из 1:10m: карта в таком масштабе весила бы мегабайты.
 - **Цифры** берутся скриптами из открытых баз и хранятся с годом, к которому относятся. Население и ВВП — Всемирный банк, Wikidata только для тех, кого там нет: в Wikidata свежие значения неровные (Тунис 37 млн вместо 12). Столица, валюта, координаты — Wikidata.
 - **Население города** — в границах города, а не агломерации или провинции; где Wikidata даёт другое, стоит поправка, сверенная с Википедией. Исключения: Брюссель и Нью-Дели — весь столичный регион; города Китая — в административных границах, кроме Чунцина (городская застройка, 9,6М, а не 32М) и Лхасы.
 - **Территории без своего контура** в геоданных карточек не получают: Абхазия, Южная Осетия, Приднестровье, Гибралтар, Французская Гвиана и другие заморские департаменты, Шпицберген. Их города относятся к стране, в чьём контуре лежат (Гибралтар — к Великобритании), а сами территории упоминаются в её фактах.
@@ -56,14 +56,14 @@ site/                 # публикуется как артефакт как е
   index.html
   css/                # style.css, quiz.css (экраны квиза), credits.css
   js/                 # main (связка, якорь), data, map, sheet (панель), card, search, player (гимн), links (внешние адреса), dom, credits, quiz (логика квиза), quiz-ui (экраны квиза)
-  data/               # world.topo.json, countries.json, cities.json, media.json — сгенерировано
+  data/               # world.topo.json, countries.json, cities.json, media.json, outlines.json (силуэты для квиза) — сгенерировано
   data/facts/         # сгенерировано: одиннадцать пачек фактов по регионам и index.json
   media/              # flags/, arms/ — скачано скриптом
 content/cities.csv    # отобранный руками список городов
 content/facts/<id>.json # факты и достопримечательности — написаны руками, по файлу на страну
 content/media_sources.json # откуда каждый флаг и герб, лицензия и автор
 content/sight_images.json  # сгенерировано: статья достопримечательности → имя файла фото на Commons
-tools/                # uv-проект: build_geo, build_countries, build_cities, build_media, build_images, fetch_sight_intros, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json, currency_quiz_names.json
+tools/                # uv-проект: build_geo, build_outlines, build_countries, build_cities, build_media, build_images, fetch_sight_intros, build_facts, check_data, check_fact_links, overrides.json, city_overrides.json, currency_quiz_names.json
 _docs/Plan.md         # план, форматы данных, разделение файлов между агентами
 _docs/Interface.md    # решения по интерфейсу
 _docs/Facts.md        # правила написания и проверки фактов
@@ -75,6 +75,7 @@ _docs/Facts.md        # правила написания и проверки ф
 
 - Просмотр: конфигурация `quizmap` из `.claude/launch.json` (в git не идёт) либо `uv run --no-project python -m http.server 8137 --directory site`, затем http://localhost:8137. Системный `python` на этой машине — заглушка Windows Store, всё запускается через `uv`.
 - Данные, из корня репозитория: `uv run --directory tools build_geo.py`, `build_countries.py`, `build_cities.py`, `check_data.py`. Проверка данных — основной «тест» проекта, гоняется перед публикацией.
+- Силуэты для квиза: `uv run --directory tools build_outlines.py` → `site/data/outlines.json`. Исходник — Natural Earth 1:10m (13 МБ), лежит в `tools/_cache/natural_earth/` и в git не идёт: на новой машине первый прогон качает его из сети.
 - Флаги и гербы: `uv run --directory tools build_media.py` (первый прогон — около получаса из-за лимитов Commons, из кэша — секунды). Ручные поправки — `OVERRIDES` в скрипте.
 - Фото достопримечательностей: `uv run --directory tools build_images.py` (с сетью, несколько минут) — после добавления достопримечательностей, перед `build_facts.py`. Источников два: главное изображение статьи в русской Википедии, а где оно не годится — P18 из Wikidata. Ручные решения по отдельным фото — списки `KEEP` и `DROP` в скрипте, по именам файлов. Фото города правится полем `image` в `city_overrides.json` (`null` убирает фото).
 - Гимн правится в `overrides.json`, объектом целиком. Название гимна берётся из карточки его статьи в русской Википедии, поправки — в `overrides.json`. Чтобы обновить гимны, удалить из кэша `wikidata_anthems.json` и `wikidata_anthem_articles_*`; фото городов — `cities_images_*`.

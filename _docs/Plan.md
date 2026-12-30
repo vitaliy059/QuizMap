@@ -31,6 +31,7 @@ site/                 # публикуется как артефакт как е
     countries.json    # сгенерировано
     cities.json       # сгенерировано из content/cities.csv
     media.json        # сгенерировано: какие медиафайлы есть у страны
+    outlines.json     # сгенерировано: подробные силуэты стран для квиза
     facts/            # сгенерировано: пачки фактов по регионам и index.json
   media/
     flags/<id>.svg
@@ -43,7 +44,7 @@ tools/                # скрипты подготовки данных и ме
 _docs/
 ```
 
-`world.topo.json`, `countries.json`, `cities.json` и `media.json` грузятся при старте, факты и картинки — только при открытии карточки.
+`world.topo.json`, `countries.json`, `cities.json` и `media.json` грузятся при старте, факты и картинки — только при открытии карточки, `outlines.json` — при открытии квиза.
 
 ## Форматы данных
 
@@ -91,6 +92,8 @@ _docs/
 У города ещё необязательное `image` — имя файла на Wikimedia Commons без префикса `File:` (из Wikidata P18). У достопримечательности в опубликованной пачке фактов такое же необязательное `image` — его подставляет `build_facts.py` из `content/sight_images.json` («название статьи → имя файла»), в исходниках фактов его нет. Адрес картинки строится на странице: `https://commons.wikimedia.org/wiki/Special:FilePath/<имя>?width=N`.
 
 `site/data/credits.json` — список флагов и гербов для страницы «Источники»: `[{ "id": "kz", "kind": "flag", "file": "…", "url": "…", "license": "…", "author": "…" }]`.
+
+`outlines.json` — силуэты для вопроса «Очертание», из Natural Earth 1:10m: `{ "kz": { "width": 1000, "height": 549, "d": "M997 249l-4-1…z" } }`. `d` — один путь SVG в целых единицах внутри рамки `width` × `height` (большая сторона — 1000, фигура касается краёв), рисуется с `fill-rule: evenodd`; проекция — тот же Меркатор, что у карты. Только государства; у кого силуэт не узнать, того в файле нет. Правила — в [Interface.md](Interface.md), раздел «Квиз».
 
 `media.json` — `{ "kz": { "flag": "media/flags/kz.svg", "arms": "media/arms/kz.webp" } }`; чего у страны нет, того нет и в записи.
 

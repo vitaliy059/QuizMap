@@ -33,6 +33,7 @@
  *   id begins with the id of the country, wiki is the title of the Russian article, image is a file name on Wikimedia Commons
  * @typedef {{ country?: Fact[], cities?: Record<string, Fact[]>, sights?: Sight[], citySights?: Record<string, Sight[]> }} Facts
  * @typedef {{ flag?: string, arms?: string }} Media
+ * @typedef {{ width: number, height: number, d: string }} Outline silhouette of a country as one path that fills the box
  * @typedef {{ id: string, kind: 'flag' | 'arms', file: string, url: string, license: string, author?: string }} Credit
  */
 
@@ -67,23 +68,27 @@ export async function loadAtlas() {
   };
 }
 
-/** @type {Map<string, Promise<Record<string, Facts> | null>>} promises, so that two quick openings share a request */
-const packRequests = new Map();
+/** @type {Map<string, Promise<any>>} promises, so that two quick openings share a request */
+const requests = new Map();
 
-function loadPack(name) {
-  if (!packRequests.has(name)) {
-    const request = fetchJson(`data/facts/${name}.json`);
-    packRequests.set(name, request);
-    // A dropped connection must not leave the whole region without facts until a reload.
-    request.catch(() => packRequests.delete(name));
+/** For what is not needed at the start of the page. */
+function loadOnce(name) {
+  if (!requests.has(name)) {
+    const request = fetchJson(`data/${name}.json`);
+    requests.set(name, request);
+    // A dropped connection must not leave the page without the file until a reload.
+    request.catch(() => requests.delete(name));
   }
-  return packRequests.get(name);
+  return requests.get(name);
 }
+
+/** @returns {Promise<Record<string, Outline>>} by country id; states without a recognisable silhouette are absent */
+export const loadOutlines = () => loadOnce('outlines');
 
 /** @returns {Promise<Facts | null>} */
 export async function loadFacts(id) {
   const name = factPacks[id];
-  return (name && (await loadPack(name))?.[id]) || null;
+  return (name && (await loadOnce(`facts/${name}`))?.[id]) || null;
 }
 
 /**

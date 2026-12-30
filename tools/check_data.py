@@ -104,6 +104,17 @@ def check_quiz_currency(country: dict) -> list[str]:
     return problems
 
 
+def check_outlines(outlines: dict, states: list[str]) -> list[str]:
+    problems = [f"outlines.json: {id_} is not a state from countries.json" for id_ in sorted(outlines.keys() - set(states))]
+    for id_, outline in outlines.items():
+        sides = [outline.get("width"), outline.get("height")]
+        if any(type(side) is not int or side <= 0 for side in sides) or max(sides) != 1000:
+            problems.append(f"outlines.json: {id_}: sides must be positive whole numbers, the larger one 1000: {sides}")
+        if not isinstance(outline.get("d"), str) or not outline["d"].strip():
+            problems.append(f"outlines.json: {id_}: no path")
+    return problems
+
+
 def check_cities(cities: list[dict], countries: list[dict], topology: dict) -> tuple[list[str], list[str]]:
     rings = country_rings(topology)
     known = {country["id"] for country in countries}
@@ -366,12 +377,18 @@ def main() -> None:
             if not (DATA.parent / path).is_file():
                 problems.append(f"media.json: {id_}: missing file {path}")
 
+    states = [country["id"] for country in countries if country.get("kind") != "dependency"]
+    outlines = load("outlines.json")
+    problems += check_outlines(outlines, states)
+
     print("\n".join(problems) or f"OK: {len(ids)} countries, {len(shapes)} shapes, {len(cities)} cities")
     for warning in warnings:
         print(f"warning: {warning}")
     for field in ("capital", "currency", "population", "gdpPerCapita"):
         missing = [c["id"] for c in countries if field not in c]
         print(f"without {field} ({len(missing)}): {' '.join(missing)}")
+    shapeless = [id_ for id_ in states if id_ not in outlines]
+    print(f"states without a silhouette ({len(shapeless)}): {' '.join(shapeless)}")
     anthems = [c["anthem"] for c in countries if "anthem" in c]
     print(f"anthems: {len(anthems)} countries, {sum('wikidata' in a for a in anthems)} with an article")
     recordings = [a["audio"] for a in anthems if "audio" in a]
